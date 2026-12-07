@@ -450,7 +450,7 @@ for _, row in df.iterrows():
         g.add((ukr_NP2_form_uri, RDF.type, rcxn.SlotForm))
         g.add((ukr_NP2_form_uri, rcxn.hasSyntacticForm, cx.ukr_NounPhrase))
         if row['UA: Head of NP2'] != "Y":
-            ukr_NP2_head = f'head is "{row['PL: Head of NP2']}"'
+            ukr_NP2_head = f'head is "{row['UA: Head of NP2']}"'
             g.add((ukr_NP2_form_uri, RDFS.comment, Literal(ukr_NP2_head)))
         if row['UA: Case of NP2'] == "ACC.":
             ukr_NP2_case = "Accusative"

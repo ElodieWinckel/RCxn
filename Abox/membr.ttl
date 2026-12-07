@@ -1002,7 +1002,7 @@ membr:Project_Petrenko_F2603061532 a rsrch:Finding ;
         cx:engLME_SuperlativeConstruction .
 
 membr:Project_Petrenko_F2611031710 a rsrch:Finding ;
-    RDFS:label "Comparative concepts van partially be applied to the Russian Constructicon." ;
+    RDFS:label "Comparative concepts can partially be applied to the Russian Constructicon." ;
     rsrch:basedOn cx:rus_AdjNomCopNPNom .
 
 membr:Project_Prela a rsrch:Project ;
