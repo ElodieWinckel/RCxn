@@ -421,11 +421,13 @@ def custom_list_view():
     query_gesture = """
         PREFIX rcxn: <https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/rcxn#>
         PREFIX lg: <https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/lg#>
-        SELECT ?construction ?title ?language ?rq
+        SELECT ?construction ?title ?language ?rq ?annotator
         WHERE {
             ?construction a gest:GestureConstruction .
             ?construction rcxn:hasTitle ?title .
             ?construction lg:partOfLanguage ?language .
+            ?construction rcxn:hasMetadata ?meta .
+            ?meta rcxn:annotator ?annotator .
             ?finding rsrch:basedOn ?construction .
             ?rq rsrch:hasFindings ?finding .
         }
@@ -433,7 +435,7 @@ def custom_list_view():
 
     # Execute the SPARQL queries
     results_nongesture = g.query(query_nongesture)
-    #results_gesture = g.query(query_gesture)
+    results_gesture = g.query(query_gesture)
 
     # Prepare list of constructions to pass to html
     for row in results_nongesture:
@@ -458,31 +460,36 @@ def custom_list_view():
             'annotator_familyname': annotator_familyname,
             'annotator_givenname': annotator_givenname,
         })
-    #for row in results_gesture:
-    #    construction_uri = str(row.construction)
-    #    title = str(row.title)
-    #    variety_uri = row.language
-    #    if row.rq:
-    #        rq = g.value(row.rq, rsrch.projectName)
-    #    variety = str(next(ont.objects(subject=variety_uri, predicate=RDFS.label), ""))
-    #    macrolanguage_uri = get_macrolanguage(variety_uri, ont, lg.isVarietyOf)
-    #    macrolanguage_label = str(next(ont.objects(subject=macrolanguage_uri, predicate=RDFS.label), ""))
+
+    for row in results_gesture:
+        construction_uri = str(row.construction)
+        title = str(row.title)
+        variety_uri = row.language
+        rq = str(g.value(row.rq, rsrch.projectName))
+        annotator_familyname = str(g.value(row.annotator, FOAF.familyName))
+        annotator_givenname = str(g.value(row.annotator, FOAF.givenName))
+        variety = str(next(ont.objects(subject=variety_uri, predicate=RDFS.label), ""))
+        macrolanguage_uri = get_macrolanguage(variety_uri, ont, lg.isVarietyOf)
+        macrolanguage_label = str(next(ont.objects(subject=macrolanguage_uri, predicate=RDFS.label), ""))
 
         # Append construction details as dictionary
-        #constructions.append({
-        #    'uri': construction_uri,
-        #    'title': title,
-        #    'variety': variety,
-        #    'macrolanguage': macrolanguage_label,
-        #    'type': "gesture",
-        #    'rq': rq
-        #})
+        constructions.append({
+            'uri': construction_uri,
+            'title': title,
+            'variety': variety,
+            'macrolanguage': macrolanguage_label,
+            'type': "gesture",
+            'rq': rq,
+            'annotator_familyname': annotator_familyname,
+            'annotator_givenname': annotator_givenname,
+        })
 
     # Sorting in alphabetical order
     constructions = sorted(
         constructions,
         key=lambda x: (x['rq'].lower(), x['title'].lower())
     )
+    print(constructions)
 
     return render_template("app_entries/query.html", constructions=constructions)
 

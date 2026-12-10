@@ -69,7 +69,7 @@
 <body>
 <div id="panel">
   <h1>graph</h1>
-  <div class="sub">2 nodes / 1 links · colored by namespace</div>
+  <div class="sub">3 nodes / 2 links · colored by namespace</div>
   <div class="row grp" data-group="http://example.org/cx/" role="button" tabindex="0" aria-pressed="false"><span class="dot" style="background:#ca8a04"></span>http://example.org/cx/</div>
   <input id="q" placeholder="search labels…" aria-label="search node labels" autocomplete="off">
   <div class="row views">view
@@ -5530,9 +5530,9 @@ lodash-es/lodash.js:
    *)
 */</script>
 <script>
-const DATA = {"nodes": [{"id": "http://example.org/cx/eng_alotofPLUSNconstruction", "label": "eng_alotofPLUSNconstruction", "types": [], "file": "graph", "ns": "http://example.org/cx/", "group": "http://example.org/cx/", "definition": null, "alt": [], "props": {}, "sources": [], "x": 0.4, "y": 29.67, "z": -4.39, "x2": -9.06, "y2": 28.6}, {"id": "http://example.org/cx/eng_manyPLUSNcountCx", "label": "eng_manyPLUSNcountCx", "types": [], "file": "graph", "ns": "http://example.org/cx/", "group": "http://example.org/cx/", "definition": null, "alt": [], "props": {}, "sources": [], "x": -0.4, "y": -29.67, "z": 4.39, "x2": 9.06, "y2": -28.6}], "links": [{"source": "http://example.org/cx/eng_manyPLUSNcountCx", "target": "http://example.org/cx/eng_alotofPLUSNconstruction", "predicates": ["differentFormSimilarFunction"], "reverse": [], "files": ["graph"], "group": null}], "groups": ["http://example.org/cx/"], "color_by": "namespace", "graphs": {}};
+const DATA = {"nodes": [{"id": "http://example.org/cx/eng_alotofPLUSNconstruction", "label": "[a lot of + N] construction", "types": ["Construction"], "file": "graph", "ns": "http://example.org/cx/", "group": "http://example.org/cx/", "definition": null, "alt": [], "props": {}, "sources": []}, {"id": "http://example.org/cx/eng_many", "label": "many", "types": ["Construction"], "file": "graph", "ns": "http://example.org/cx/", "group": "http://example.org/cx/", "definition": null, "alt": [], "props": {}, "sources": []}, {"id": "http://example.org/cx/eng_manyPLUSNcountCx", "label": "[many + Ncount] construction", "types": ["Construction"], "file": "graph", "ns": "http://example.org/cx/", "group": "http://example.org/cx/", "definition": null, "alt": [], "props": {}, "sources": []}], "links": [{"source": "http://example.org/cx/eng_alotofPLUSNconstruction", "target": "http://example.org/cx/eng_manyPLUSNcountCx", "predicates": ["differentFormSimilarFunction"], "reverse": ["differentFormSimilarFunction"], "files": ["graph"], "group": null}, {"source": "http://example.org/cx/eng_many", "target": "http://example.org/cx/eng_manyPLUSNcountCx", "predicates": ["elementOf"], "reverse": [], "files": ["graph"], "group": null}], "groups": ["http://example.org/cx/"], "color_by": "namespace", "graphs": {}};
 const COLORS = {"http://example.org/cx/": "#ca8a04", "?": "#9ca3af"};
-const CONFIG = {"title": "graph", "colorBy": "namespace", "pinned": true, "labels": {"node": true, "edge": true}, "view": "3d"};
+const CONFIG = {"title": "graph", "colorBy": "namespace", "pinned": false, "labels": {"node": true, "edge": true}, "view": "3d"};
 // a legend selection keeps the group's own nodes, their direct neighbors, and
 // the endpoints of every edge the group asserts (settled behavior; a strict
 // isolation variant was tried and rejected)

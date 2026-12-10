@@ -5,13 +5,13 @@
 
   <h1>View by annotator and research Question</h1>
 
-  <!-- Creates one section (h2) per annotator family name -->
+  <!-- Creates one section per annotator (based on family name) -->
   {% for group in constructions|groupby('annotator_familyname') %}
     <h2 id="annotator_familyname-{{ loop.index }}" style="margin-top: 25px;">
       {{ group.list[0].annotator_givenname }} {{ group.grouper }}
     </h2>
 
-    <!-- Subsections (h3) for each unique research question (rq) within this family -->
+    <!-- Subsections (h3) for each unique research question within this section -->
     {% for rq_group in group.list|groupby('rq') %}
       <h4 id="rq-{{ rq_group.grouper|replace(' ', '-') }}" style="margin-top: 20px; margin-left: 20px;">
         Research question: {{ rq_group.grouper }}
