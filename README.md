@@ -35,7 +35,9 @@ A Flask-based web application for submitting, managing and displaying linguistic
 │   ├── __init__.py
 │   └── routes.py
 ├── instances/
-│   └── Submissions/       # Stores submitted .ttl files
+│   ├── ProjectSpec/       # Project-specific files and script; organized by contributor 
+│   │                      # (i.e., to transform tables into RDF)
+│   ├── Submissions/       # Stores submitted .ttl files
 │   └── user_graphs/       # RDF saved automatically upon submission; as backup
 ├── main_app/              # Flask app for the landing page
 │   ├── __init__.py
