@@ -46,7 +46,8 @@ A Flask-based web application for submitting, managing and displaying linguistic
 │   ├── css/               # Stylesheets
 │   ├── data/
 │   │   └── language_tree.json  # Language data
-│   └── js/                # JavaScript files
+│   ├── js/                # JavaScript files
+│   └── temp_graphs/       # HTML files for visualization of links; created by visitors
 ├── templates/             # HTML templates
 ├── app.py                 # Main Flask application
 ├── prep_a_box.py          # Module to update the A-box
