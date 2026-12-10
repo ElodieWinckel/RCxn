@@ -725,7 +725,8 @@ def construction_detail(uri):
     # Fetch the title to display
     title = g.value(entry_uri, rcxn.hasTitle)
 
-    # Create a subgraph for ttl3d visualization
+    # Create a subgraph for the visualization of links between constructions (ttl3d)
+    # TODO: This does not yet includes gesture constructions
     subgraph = Graph()
 
     # Add the current entry and its direct links
