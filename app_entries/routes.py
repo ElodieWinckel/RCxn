@@ -402,11 +402,13 @@ def custom_list_view():
     query_nongesture = """
     PREFIX rcxn: <https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/rcxn#>
     PREFIX lg: <https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/lg#>
-    SELECT ?construction ?title ?language ?rq
+    SELECT ?construction ?title ?language ?rq ?annotator
     WHERE {
         ?construction a rcxn:Construction .
         ?construction rcxn:hasTitle ?title .
         ?construction lg:partOfLanguage ?language .
+        ?construction rcxn:hasMetadata ?meta .
+        ?meta rcxn:annotator ?annotator .
         ?finding rsrch:basedOn ?construction .
         ?rq rsrch:hasFindings ?finding .
     }
@@ -435,6 +437,8 @@ def custom_list_view():
         title = str(row.title)
         variety_uri = row.language
         rq = str(g.value(row.rq, rsrch.projectName))
+        annotator_familyname = str(g.value(row.annotator, FOAF.familyName))
+        annotator_givenname = str(g.value(row.annotator, FOAF.givenName))
         variety = str(next(ont.objects(subject=variety_uri, predicate=RDFS.label), ""))
         macrolanguage_uri = get_macrolanguage(variety_uri, ont, lg.isVarietyOf)
         macrolanguage_label = str(next(ont.objects(subject=macrolanguage_uri, predicate=RDFS.label), ""))
@@ -446,7 +450,9 @@ def custom_list_view():
             'variety': variety,
             'macrolanguage': macrolanguage_label,
             'type': "nongesture",
-            'rq': rq
+            'rq': rq,
+            'annotator_familyname': annotator_familyname,
+            'annotator_givenname': annotator_givenname,
         })
     #for row in results_gesture:
     #    construction_uri = str(row.construction)

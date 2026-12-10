@@ -3,31 +3,38 @@
 
 <div class="container" style="max-width: 1000px; margin: auto;">
 
-  <h1>Constructions</h1>
+  <h1>View by annotator and research Question</h1>
 
-  <!-- creates one section (h3) per RQ -->
-  {% for group in constructions|groupby('rq') %}
-    <h3 id="rq-{{ loop.index }}" style="margin-top: 25px;">
-      {{ group.grouper }}
-    </h3>
+  <!-- Creates one section (h2) per annotator family name -->
+  {% for group in constructions|groupby('annotator_familyname') %}
+    <h2 id="annotator_familyname-{{ loop.index }}" style="margin-top: 25px;">
+      {{ group.list[0].annotator_givenname }} {{ group.grouper }}
+    </h2>
 
-  <!-- rows in two columns: one for variety, one for title -->
-  {% for c in group.list %}
-    <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 10px; padding: 4px 0;">
-      <div>{{ c.variety }}</div>
-      <div>
-        {% if c.type == 'gesture' %} <!-- gesture construction should use another template than non-gesture ones -->
-          <a href="{{ url_for('app_entries.gesture_construction_detail', uri=c.uri|replace('http://example.org/cx/', '')) }}">
-        {% else %}
-          <a href="{{ url_for('app_entries.construction_detail', uri=c.uri|replace('http://example.org/cx/', '')) }}">
-        {% endif %}
-          {{ c.title }}
-          </a>
-      </div>
-    </div>
-  {% endfor %}
+    <!-- Subsections (h3) for each unique research question (rq) within this family -->
+    {% for rq_group in group.list|groupby('rq') %}
+      <h4 id="rq-{{ rq_group.grouper|replace(' ', '-') }}" style="margin-top: 20px; margin-left: 20px;">
+        Research question: {{ rq_group.grouper }}
+      </h4>
 
-  {% endfor %} <!-- end of "for group in constructions|groupby('rq')" -->
+      <!-- Rows in two columns: one for variety, one for title -->
+      {% for c in rq_group.list %}
+        <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 10px; padding: 4px 0; margin-left: 30px;">
+          <div>{{ c.variety }}</div>
+          <div>
+            {% if c.type == 'gesture' %}
+              <a href="{{ url_for('app_entries.gesture_construction_detail', uri=c.uri|replace('http://example.org/cx/', '')) }}">
+            {% else %}
+              <a href="{{ url_for('app_entries.construction_detail', uri=c.uri|replace('http://example.org/cx/', '')) }}">
+            {% endif %}
+              {{ c.title }}
+              </a>
+          </div>
+        </div>
+      {% endfor %}
+    {% endfor %}
+
+  {% endfor %} <!-- end of "for group in constructions|groupby('annotator_familyname')" -->
 
 </div>
 
