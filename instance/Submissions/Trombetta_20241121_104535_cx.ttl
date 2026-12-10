@@ -79,7 +79,11 @@ cx:lat_linkingclicheieinCaesarsandTacitusworks a rcxn:Construction ;
 
 cx:lat_linkingclicheieinCaesarsandTacitusworks_MD a rcxn:Metadata ;
     rcxn:annotator membr:Trombetta ;
-    dcterm:created "2024-11-21"^^xsd:date .
+    dcterm:created "2024-11-21"^^xsd:date ;
+    dcterm:references cx:lat_linkingclicheieinCaesarsandTacitusworks_Sources .
+
+cx:lat_linkingclicheieinCaesarsandTacitusworks_Sources a dcmitype:Collection ;
+    dcterm:hasPart references:08c9d8b7-af8413-45e16f-746e5f49b3f9-5 .
 
 cx:itaStoria_RelativeTopicShiftConstruction_1 a rcxn:SlotObligatory ;
     rcxn:hasSlots cx:itaStoria_RelativeTopicShiftConstruction_1_slots ;
@@ -157,14 +161,17 @@ cx:itaStoria_RelativeTopicShiftConstruction_4_slots a rdf:Seq ;
 
 cx:itaStoria_RelativeTopicShiftConstruction_Sources a dcmitype:Collection ;
     dcterm:hasPart references:08c9d8b7-af8413-45e16f-746e5f49b3f9-5 ,
-     references:08c9d8b7-af8413-45e16f-746e5f49b3f9-6 ,
-    references:08c9d8b7-af8413-45e16f-746e5f49b3f9-7 .
+        references:08c9d8b7-af8413-45e16f-746e5f49b3f9-6 ,
+        references:08c9d8b7-af8413-45e16f-746e5f49b3f9-7 ,
+        references:08c9d8b7-af8413-45e16f-746e5f49b3f9-8 .
 
 references:08c9d8b7-af8413-45e16f-746e5f49b3f9-5 evid:biblio "Longrée, Dominique & Sylvie Mellet. 2017. A Text Structure Indicator and two Topological Methods: New Ways for Studying Latin Historic Narratives. Digital Scholarship in the Humanities fqw021. https://doi.org/10.1093/llc/fqw021." .
 
 references:08c9d8b7-af8413-45e16f-746e5f49b3f9-6 evid:biblio "Pier Vincenzo Mengaldo. 2015. Sintassi e narrazione nella “Storia d’Italia” di Guicciardini: effetti di legato e di staccato. Lingua e Stile (2). 209–224. https://doi.org/10.1417/81352." .
 
 references:08c9d8b7-af8413-45e16f-746e5f49b3f9-7 evid:biblio "Nencioni, Giovanni. 1983. La lingua del Guicciardini. In Leo S. Olschki (ed.), Francesco Guicciardini, 1483-1983: nel V centenario della nascita, 215–270. Istituto Nazionale di Studi sul Rinascimento Studi e testi." .
+
+references:08c9d8b7-af8413-45e16f-746e5f49b3f9-8 evid:biblio "Trombetta, Chiara. 2025. Constructions beyond the sentence: text-structuring in (esp.) sixteenth-century historiographical texts. Unpublished PhD thesis, Friedrich-Alexander Universität Erlangen/Nurnberg." .
 
 cx:ita_NounPhrase a rcxn:Construction ;
     rcxn:hasTitle "Noun Phrase" ;

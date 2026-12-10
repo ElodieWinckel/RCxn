@@ -489,7 +489,6 @@ def custom_list_view():
         constructions,
         key=lambda x: (x['rq'].lower(), x['title'].lower())
     )
-    print(constructions)
 
     return render_template("app_entries/query.html", constructions=constructions)
 
