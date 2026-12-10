@@ -1,20 +1,20 @@
-    {% extends "base.html" %}
+{% extends "base.html" %}
 
-    {% block title %}Research Constructicon{% endblock %}
+{% block title %}Research Constructicon{% endblock %}
 
-    {% block content %}
+{% block content %}
 
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, Helvetica, sans-serif;
-            background-color: white;
-        }
-
-        html, body {
-        height: 100%;
+<style>
+    body {
         margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: white;
     }
+
+    html, body {
+    height: 100%;
+    margin: 0;
+}
 
     body {
         display: flex;
@@ -23,6 +23,7 @@
 
         .page-content {
         flex: 1;
+        padding: 0;
     }
 
         /* Top navigation bar */
@@ -58,16 +59,20 @@
 
         /* Intro text */
         .intro {
-            padding: 20px 40px;
-            max-width: 800px;
+            padding: 10px 0;
+            max-width: none;
             font-size: 18px;
             line-height: 1.6;
         }
 
         /* CTA section */
         .cta {
-            padding: 60px 40px;
+            padding: 20px 0;
             text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: auto;
         }
 
         .cta-button {
@@ -115,7 +120,7 @@
         .footer a:hover {
             text-decoration: underline;
         }
-    </style>
+</style>
 
     <div class="page-content">
 
@@ -168,16 +173,16 @@
             <a href="https://github.com/ElodieWinckel/RCxn">Github repository</a>, and in the following publications:
             <ul>
                 <li>Winckel, Elodie. 2025. Defining relationships in the constructional network: A Semantic Web ontology
-                    for Construction Grammar. Lexicographica 41(1). 299–317.
+                    for Construction Grammar. <i>Lexicographica</i> 41(1). 299–317.
                     <a href="https://doi.org/10.1515/lex-2025-0012">https://doi.org/10.1515/lex-2025-0012</a>.
                 <li> Winckel, Elodie, Peter Uhrig & Stephanie Evert. 2026.
                     A Linguistic Ontology for Constructicography: The Research Constructicon and its Ontology Modules.
-                    In Proceedings of the 10th Workshop on Linked Data in Linguistics (LDL-2026) @ LREC 2026, 87–96.
+                    In <i>Proceedings of the 10th Workshop on Linked Data in Linguistics (LDL-2026) @ LREC 2026</i>, 87–96.
                     Palma, Mallorca, Spain.
                     <a href="https://doi.org/10.63317/2nov6en9xhep">https://doi.org/10.63317/2nov6en9xhep</a>.
                 <li>Winckel, Elodie, Peter Uhrig and Stephanie Evert. accepted.
                     Introducing the Research Constructicon as a knowledge graph database for Construction Grammar.
-                    Proceedings of Konferenz zur Verarbeitung natürlicher Sprache 2026.</li>
+                    <i>Proceedings of Konferenz zur Verarbeitung natürlicher Sprache 2026</i>.</li>
             </ul>
         </p>
     </div>

@@ -1,20 +1,20 @@
-    {% extends "base.html" %}
+{% extends "base.html" %}
 
-    {% block title %}Comparative concepts project{% endblock %}
+{% block title %}Research Constructicon{% endblock %}
 
-    {% block content %}
+{% block content %}
 
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, Helvetica, sans-serif;
-            background-color: white;
-        }
-
-        html, body {
-        height: 100%;
+<style>
+    body {
         margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: white;
     }
+
+    html, body {
+    height: 100%;
+    margin: 0;
+}
 
     body {
         display: flex;
@@ -23,6 +23,7 @@
 
         .page-content {
         flex: 1;
+        padding: 0;
     }
 
         /* Top navigation bar */
@@ -58,16 +59,20 @@
 
         /* Intro text */
         .intro {
-            padding: 20px 40px;
-            max-width: 800px;
+            padding: 10px 0;
+            max-width: none;
             font-size: 18px;
             line-height: 1.6;
         }
 
         /* CTA section */
         .cta {
-            padding: 60px 40px;
+            padding: 20px 0;
             text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: auto;
         }
 
         .cta-button {
@@ -93,12 +98,6 @@
         margin-top: 5px;
     }
 
-    .cta-button .line3 {
-        display: block;
-        font-size: 20px;
-        margin-top: 5px;
-    }
-
     .cta-button:hover {
         background-color: #00509e;
     }
@@ -121,13 +120,13 @@
         .footer a:hover {
             text-decoration: underline;
         }
-    </style>
+</style>
 
     <div class="page-content">
 
     <!-- Top bar -->
     <div class="topbar">
-        <a href="{{ url_for('app_form.online_form') }}">Submit a construction</a>
+        <a href="{{ url_for('app_entries.list_view') }}">Research Constructicon</a>
         <a href="{{ url_for('app_compcon.list_view') }}">Comparative concepts</a>
         <a href="https://www.cxg.phil.fau.eu/">Dimensions of Constructional Space</a>
     </div>
@@ -172,7 +171,7 @@
     <div class="intro">
         <p>
 
-      CC-project webpage is hosted by the <a href = "https://bdlweb.phil.uni-erlangen.de/RCxn/">Research Constructicon</a>,
+      The CC-project webpage is hosted by the <a href = "https://bdlweb.phil.uni-erlangen.de/RCxn/">Research Constructicon</a>,
           a web application that serves as database connecting the contributions of the Research Training Group
           <i><a href="https://www.cxg.phil.fau.eu/">Dimensions of Constructional Space</a></i> at FAU Erlangen-Nürnberg.
 
