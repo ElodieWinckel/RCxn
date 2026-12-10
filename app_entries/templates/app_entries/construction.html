@@ -458,6 +458,25 @@ container.appendChild(table);
             </tr>
         {% endfor %}
     </table>
+
+<h3>Graph</h3>
+
+<div>
+    This interactive graph shows the construction "<strong>{{ title }}</strong>" and the constructions it is linked to.
+    This visualization only shows relationships within two hops from the main construction.
+</div>
+
+
+<div class="graph-container">
+    <iframe
+        src="{{ graph_url }}"
+        width="100%"
+        height="600px"
+        style="border: 1px solid #ccc; border-radius: 5px;"
+        title="Related Constructions Graph">
+        Your browser does not support iframes.
+    </iframe>
+</div>
     {% endif %}
 
 

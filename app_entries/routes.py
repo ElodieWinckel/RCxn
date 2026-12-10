@@ -3,6 +3,7 @@ import re
 from flask import render_template, Response
 from rdflib import Graph, URIRef, Literal, Namespace, RDF, RDFS, FOAF, SKOS, DCTERMS
 from collections import defaultdict
+import ttl3d
 
 # Load the graphs and namespaces defined in graph_loader.py
 from graph_loader import (g, ont, casa, cx, compcon, evid, frac, gest, lg, links, membr, olia, oliatop, rcxn, rsrch)
@@ -724,6 +725,89 @@ def construction_detail(uri):
     # Fetch the title to display
     title = g.value(entry_uri, rcxn.hasTitle)
 
+    # Create a subgraph for ttl3d visualization
+    subgraph = Graph()
+
+    # Add the current entry and its direct links
+    # First, add all triples where entry_uri is the subject
+    for predicate, obj in g.predicate_objects(subject=entry_uri):
+        # Add type to the subgraph
+        if str(predicate) == str(RDF.type):
+            subgraph.add((entry_uri, predicate, obj))
+        # And add the title of the construction (we pretend it's a label)
+        if str(predicate) == str(rcxn.hasTitle):
+            subgraph.add((entry_uri, RDFS.label, obj))
+        # And add triplets for links
+        if str(predicate).startswith("https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/links-1.1#"):
+            subgraph.add((entry_uri, predicate, obj))
+
+            # Add all triples for the object entry
+            for pred, obj2 in g.predicate_objects(subject=obj):
+                # Add type to the subgraph
+                if str(pred) == str(RDF.type):
+                    subgraph.add((obj, pred, obj2))
+                # And add the title of the construction (we pretend it's a label)
+                if str(pred) == str(rcxn.hasTitle):
+                    subgraph.add((obj, RDFS.label, obj2))
+                # And add triplets for links
+                if str(pred).startswith("https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/links-1.1#"):
+                    subgraph.add((obj, pred, obj2))
+
+                    # Add all triples for the second object entry
+                    for pred2, obj3 in g.predicate_objects(subject=obj2):
+                        # Add type to the subgraph
+                        if str(pred2) == str(RDF.type):
+                            subgraph.add((obj2, pred2, obj3))
+                        # And add the title of the construction (we pretend it's a label)
+                        if str(pred2) == str(rcxn.hasTitle):
+                            subgraph.add((obj2, RDFS.label, obj3))
+                        # And add triplets for links
+                        if str(pred2).startswith("https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/links-1.1#"):
+                            subgraph.add((obj2, pred2, obj3))
+                            subgraph.add((obj3, RDF.type, rcxn.Construction))
+                            title_obj3 = g.value(obj3, rcxn.hasTitle)
+                            subgraph.add((obj3, RDFS.label, title_obj3))
+
+    # Add the constructions that are an element of this one
+    for element in g.subjects(predicate=URIRef("https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/links-1.1#elementOf"), object=entry_uri):
+        subgraph.add((element, URIRef("https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/links-1.1#elementOf"), entry_uri))
+        subgraph.add((element, RDF.type, rcxn.Construction))
+        title_element = g.value(element, rcxn.hasTitle)
+        subgraph.add((element, RDFS.label, title_element))
+
+    # Generate a temporary HTML file for the graph
+    try:
+        # Try to use ttl3d if available
+        html_content = ttl3d.to_html(subgraph,
+                                     view="3d",
+                                     color_by="namespace",
+                                     layout="force")
+        # Create the filename
+        safe_uri = uri.replace("/", "_").replace(":", "_").replace(".", "_")
+        temp_html_path = f"static/temp_graphs/graph_{safe_uri}.html"
+        # Save the HTML content to a temporary file
+        with open(temp_html_path, "w", encoding="utf-8") as f:
+            f.write(html_content)
+        # Create a URL for the temporary file
+        graph_url = f"/static/temp_graphs/graph_{safe_uri}.html"
+
+    except Exception as e:
+        # Fallback: create a simple placeholder
+        html_content = f"""
+            <div style="border: 1px solid #ccc; padding: 10px; margin: 10px; text-align: center;">
+                <p>Graph visualization would appear here</p>
+                <p>Subgraph contains: <strong>{len(subgraph)} triples</strong></p>
+            </div>
+            """
+        # Create a filename
+        safe_uri = uri.replace("/", "_").replace(":", "_").replace(".", "_")
+        temp_html_path = f"static/temp_graphs/graph_{safe_uri}.html"
+        # Save the placeholder to a temporary file
+        with open(temp_html_path, "w", encoding="utf-8") as f:
+            f.write(html_content)
+        # Create a URL for the temporary file
+        graph_url = f"/static/temp_graphs/graph_{safe_uri}.html"
+
     return render_template("app_entries/construction.html",
                            title=title,
                            description=grouped_triples.items(),
@@ -735,7 +819,8 @@ def construction_detail(uri):
                            research_data=research_data,
                            references=references,
                            colloprofiles=colloprofiles,
-                           gesture_title=gesture_title)
+                           gesture_title=gesture_title,
+                           graph_url=graph_url)
 
 ###################################################
 ### CREATE GESTURE CONSTRUCTION ENTRIES
@@ -857,8 +942,6 @@ def gesture_construction_detail(uri):
                            phase_table=phase_table,
                            metadata=metadata,
                            research=research)
-
-
 
 ###################################################
 ### CONSTRUCTION ENTRIES: DOWNLOAD RDF GRAPH
