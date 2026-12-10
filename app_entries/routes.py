@@ -395,6 +395,9 @@ def project_list_view():
 ###################################################
 
 @app_entries_blueprint.route("/query/")
+# TODO: Eventually, this page could be a quesrry page where visitor can enter they research criteria (look for a specific research question, a specific annotator, etc.)
+# Since I'm not sure yet how to best do it (and what filter would make sense beyond research question and annotator, the current implementation is displaying a simple list organized by contributor/annotator.
+# NB: First, it was organized by research question, but the result was messy. The current display seems to be the best one.
 def custom_list_view():
     constructions = []
 
