@@ -19,6 +19,10 @@ def impressum():
 def cc_project():
     return render_template("cc-project.html")
 
+@main_blueprint.route("/transliteration_russian")
+def transliteration_russian():
+    return render_template("transliteration_russian.html")
+
 @main_blueprint.route("/stats")
 def stats():
 

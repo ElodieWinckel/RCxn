@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+
+{% block title %}Быстрая транслитерация v. 0.2 beta{% endblock %}
+
+{% block content %}
+<div style="max-width: 900px; margin: 40px auto; padding: 0 20px; font-family: Arial, Helvetica, sans-serif; line-height: 1.6;">
+	<h1>Быстрая транслитерация v. 0.2 beta</h1>
+		<p>Транслитерирует русский текст латинскими буквами в зависимости от выбранного стандарта.</p>
+		<form id="form">
+			<h2>Выбери стандарт</h2>
+			<select id="standart">
+				<option value="science" selected>Научная</option>
+				<option value="iso9a">ISO 9:1995. Система A</option>
+				<option value="iso9b">ISO 9:1995. Система B</option>
+				<option value="brit">Британский стандарт (1958)</option>
+				<option value="deutch">Немецкая</option>
+				<option value="polish">Польская</option>
+			</select>
+			<h2>Введи текст на русском языке</h2>
+			<textarea id="input" placeholder="Текст для транслитерации"></textarea>
+			<h2>Результат транслитерации</h2>
+			<textarea id="output" disabled></textarea>
+		</form>
+		<script>
+			const standart = document.getElementById( 'standart' );
+			const input = document.getElementById( 'input' );
+			const output = document.getElementById( 'output' );
+
+			[ 'input', 'change' ].forEach( event => {
+				input.addEventListener( event, translit );
+			} );
+			standart.addEventListener( 'change', translit );
+
+			async function translit(){
+				const alphabet = {
+					rus: [ 'а', 'б', 'в', 'г', 'д', 'е', 'ё', 'ж', 'з', 'и', 'й', 'к', 'л', 'м', 'н', 'о', 'п', 'р', 'с', 'т', 'у', 'ф', 'х', 'ц', 'ч', 'ш', 'щ', 'ъ', 'ы', 'ь', 'э', 'ю', 'я' ],
+					science: [ 'a', 'b', 'v', 'g', 'd', 'e', 'ë', 'ž', 'z', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'r', 's', 't', 'u', 'f', 'x', 'c', 'č', 'š', 'šč', 'ʺ', 'y', 'ʹ', 'è', 'ju', 'ja' ],
+					iso9a: [ 'a', 'b', 'v', 'g', 'd', 'e', 'ë', 'ž', 'z', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'r', 's', 't', 'u', 'f', 'h', 'c', 'č', 'š', 'ŝ', 'ʺ', 'y', 'ʹ', 'è', 'û', 'â' ],
+					iso9b: [ 'a', 'b', 'v', 'g', 'd', 'e', 'yo', 'zh', 'z', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'r', 's', 't', 'u', 'f', 'x', 'c', 'ch', 'sh', 'shh', 'ʺ', 'y‵', 'ʹ', 'e‵', 'yu', 'ya' ],
+					brit: [ 'a', 'b', 'v', 'g', 'd', 'e', 'yo', 'zh', 'z', 'i', 'y', 'k', 'l', 'm', 'n', 'o', 'p', 'r', 's', 't', 'u', 'f', 'kh', 'ts', 'ch', 'sh', 'shch', 'ʺ', 'ȳ', 'ʹ', 'é', 'yu', 'ya' ],
+					deutch: [ 'a', 'b', 'w', 'g', 'd', 'e', 'jo', 'sch', 's', 'i', 'i', 'k', 'l', 'm', 'n', 'o', 'p', 'r', 's', 't', 'u', 'f', 'ch', 'z', 'tsch', 'sch', 'schtsch', '', 'y', ' ', 'e', 'ju', 'ja' ],
+					polish: [ 'a', 'b', 'w', 'g', 'd', 'e', 'io', 'ż', 'z', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'r', 's', 't', 'u', 'f', 'ch', 'c', 'cz', 'sz', 'szcz', '', 'y', '\'', 'e', 'ju', 'ja' ]
+				}
+
+				output.value = strReplace( alphabet.rus, alphabet[standart.value], input.value );
+			}
+
+			function strReplace( search, replace, subject ) {
+				const from = Array.isArray( search ) ? search : [ search ];
+				const to = Array.isArray( replace ) ? replace : [ replace ];
+
+				const map = {};
+
+				from.forEach( ( item, i ) => {
+						map[ item ] = to[ i ] ?? '';
+						map[ item.toUpperCase() ] = ( to[ i ] ?? '' ).toUpperCase();
+				});
+
+				const regex = new RegExp(
+						from.map( item => item.replace( /[.*+?^${}()|[\]\\]/g, '\\$&' ) ).join( '|' ),
+						'gi'
+				);
+
+				return subject.replace( regex, match => {
+					const result = map[ match.toLowerCase() ] ?? '';
+					return match === match.toUpperCase()
+							? result.charAt( 0 ).toUpperCase() + result.slice( 1 )
+							: result;
+				} );
+			}
+		</script>
+
+{% endblock %}
