@@ -55,7 +55,13 @@
         "id": "deuNHD",
         "text": "New High German (1650 onwards)",
         "children": [
-          {"id":  "deuPRE", "text": "Present Day German (1950 onwards)"},
+          {
+            "id":  "deuPRE",
+            "text": "Present Day German (1950 onwards)",
+            "children":  [
+              {"id": "deuPREWr", "text": "Written Present Day German" }
+
+            ]},
           {"id": "deuStdHigh", "text": "Standard High German"},
           {"id":  "deuSpo", "text": "Spoken High German"},
           {"id": "deuWrSt20", "text": "Written Standard German of the 20th century"}

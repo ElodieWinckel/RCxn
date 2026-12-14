@@ -29257,7 +29257,7 @@ cx:deuPRE_NPagreementsingulardativemasculineANDneuter a rcxn:Construction ;
     evid:basedOnStudy cx:Kligge_20261214_629470,
         cx:Kligge_20261214_629471,
         cx:Kligge_20261214_629472 ;
-    lg:partOfLanguage lg:deuPRE ;
+    lg:partOfLanguage lg:deuPREWr ;
     rcxn:hasConstructionMeaning cx:deuPRE_NPagreementsingulardativemasculineANDneuter_Meaning ;
     rcxn:hasMetadata cx:deuPRE_NPagreementsingulardativemasculineANDneuter_MD ;
     rcxn:hasSlots cx:deuPRE_NPagreementsingulardativemasculineANDneuter_slots ;

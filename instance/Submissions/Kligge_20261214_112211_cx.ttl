@@ -15,7 +15,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 cx:deuPRE_NPagreementsingulardativemasculineANDneuter a rcxn:Construction ;
-    lg:partOfLanguage lg:deuPRE ;
+    lg:partOfLanguage lg:deuPREWr ;
     rcxn:hasConstructionMeaning cx:deuPRE_NPagreementsingulardativemasculineANDneuter_Meaning ;
     rcxn:hasMetadata cx:deuPRE_NPagreementsingulardativemasculineANDneuter_MD ;
     rcxn:hasSlots cx:deuPRE_NPagreementsingulardativemasculineANDneuter_slots ;
