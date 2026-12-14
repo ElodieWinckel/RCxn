@@ -1018,7 +1018,7 @@ membr:Project_Ramezani a rsrch:Project ;
     rsrch:projectName "Representation and processing of constructions in the brain"@en .
 
 membr:Project_Ramezani_250214_F250218 a rsrch:Finding ;
-    RDFS:label "So far we have results from LLM analysis that can significantly recognize and differentiate between argument structure constructions." ;
+    RDFS:label "The construction samples used in the computational models and the human EEG study showed both similarities and differences. In both, the focus was on English Argument Structure Constructions (ASCs), examining how different construction types are represented and processed. The LSTM and BERT models captured constructional information from linguistic input, with representations emerging across different levels of abstraction. The human EEG study showed that these constructional patterns were also reflected in distinct neural activity during processing. Overall, the findings suggest that constructional representations emerge through learning in both artificial and biological systems, although they are observed through different measures." ;
     rsrch:basedOn cx:engLME_Argumentstructureconstruction,
         cx:engLME_Ditransitiveconstruction,
         cx:engLME_Resultativeconstruction,

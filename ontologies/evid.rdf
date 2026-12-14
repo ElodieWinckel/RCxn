@@ -8,10 +8,10 @@
      xmlns:rcxn="https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/rcxn#"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
     <owl:Ontology rdf:about="https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/evid#"/>
-    
 
 
-    <!-- 
+
+    <!--
     ///////////////////////////////////////////////////////////////////////////////////////
     //
     // Object Properties
@@ -19,7 +19,7 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
-    
+
 
 
     <!-- https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/evid#basedOnStudy -->
@@ -30,7 +30,7 @@
         <rdfs:comment xml:lang="en">Establishes a connection between a construction and a linguistic study whose results informed the construction’s description.</rdfs:comment>
         <rdfs:label xml:lang="en">based on</rdfs:label>
     </owl:ObjectProperty>
-    
+
 
 
     <!-- https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/evid#biblio -->
@@ -45,7 +45,7 @@
         <rdfs:comment xml:lang="en">The bibliographic entry that informed the construction entry.</rdfs:comment>
         <rdfs:label xml:lang="en">Bibliographic entry</rdfs:label>
     </owl:ObjectProperty>
-    
+
 
 
     <!-- https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/evid#colloprofile -->
@@ -56,7 +56,7 @@
         <rdfs:comment xml:lang="en">Describes the colloprofile of a construction element. If the construction element is a slot that can be filled by various formal realizations, the colloprofile enumerates the (most frequent) realizations along with their respective frequencies.</rdfs:comment>
         <rdfs:label xml:lang="en">Colloprofile</rdfs:label>
     </owl:ObjectProperty>
-    
+
 
 
     <!-- https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/evid#filler -->
@@ -71,7 +71,7 @@
         <rdfs:comment xml:lang="en">A potential filler (i.e., formal realization) of a slot. A bag of fillers builds the colloprofile of the slot.</rdfs:comment>
         <rdfs:label xml:lang="en">Filler</rdfs:label>
     </owl:ObjectProperty>
-    
+
 
 
     <!-- https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/evid#publishedIn -->
@@ -87,7 +87,7 @@
         <rdfs:comment xml:lang="en">Relates a linguistic study to the bibliographic entry that reports it.</rdfs:comment>
         <rdfs:label xml:lang="en">Publication</rdfs:label>
     </owl:ObjectProperty>
-    
+
 
 
     <!-- https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/evid#relevantFor -->
@@ -97,7 +97,7 @@
         <rdfs:comment xml:lang="en">Establishes a connection between the linguistic study and the construction or phenomenon it aims to explore.</rdfs:comment>
         <rdfs:label xml:lang="en">Relevant construction</rdfs:label>
     </owl:ObjectProperty>
-    
+
 
 
     <!-- https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/evid#repository -->
@@ -113,7 +113,7 @@
         <rdfs:comment xml:lang="en">Relates a linguistic study to the online repository which contains research data, material and/or other research resources.</rdfs:comment>
         <rdfs:label xml:lang="en">Repository</rdfs:label>
     </owl:ObjectProperty>
-    
+
 
 
     <!-- https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/evid#summary -->
@@ -129,10 +129,10 @@
         <rdfs:comment xml:lang="en">Describes the content (method, results) of a linguistic study.</rdfs:comment>
         <rdfs:label xml:lang="en">Summary</rdfs:label>
     </owl:ObjectProperty>
-    
 
 
-    <!-- 
+
+    <!--
     ///////////////////////////////////////////////////////////////////////////////////////
     //
     // Classes
@@ -140,13 +140,13 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
-    
+
 
 
     <!-- http://www.w3.org/1999/02/22-rdf-syntax-ns#Bag -->
 
     <owl:Class rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#Bag"/>
-    
+
 
 
     <!-- https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/evid#BehavioralExperiment -->
@@ -156,7 +156,24 @@
         <rdfs:comment xml:lang="en">An empirical study in linguistics that uses controlled, systematic tasks to investigate linguistic behavior in human participants.</rdfs:comment>
         <rdfs:label xml:lang="en">Behavioral experiment</rdfs:label>
     </owl:Class>
-    
+
+
+    <!-- https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/evid#EEGStudy -->
+
+    <owl:Class rdf:about="https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/evid#EEGStudy">
+        <rdfs:subClassOf rdf:resource="https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/evid#Study"/>
+        <rdfs:comment xml:lang="en">An empirical study in linguistics that uses electroencephalography (EEG) to investigate neural activity in human participants.</rdfs:comment>
+        <rdfs:label xml:lang="en">EEG study</rdfs:label>
+    </owl:Class>
+
+
+    <!-- https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/evid#LLMStudy -->
+
+    <owl:Class rdf:about="https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/evid#LLMStudy">
+        <rdfs:subClassOf rdf:resource="https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/evid#Study"/>
+        <rdfs:comment xml:lang="en">An empirical study in linguistics that uses large language models (LLMs) to investigate linguistic behavior, language understanding, or language generation in computational systems.</rdfs:comment>
+        <rdfs:label xml:lang="en">LLM study</rdfs:label>
+    </owl:Class>
 
 
     <!-- https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/evid#Study -->
@@ -165,7 +182,7 @@
         <rdfs:comment xml:lang="en">An empirical study to investigate a linguistic phenomenon. It addresses a specific research question (or set of closely related questions) under a specific methodology.</rdfs:comment>
         <rdfs:label xml:lang="en">Study</rdfs:label>
     </owl:Class>
-    
+
 
 
     <!-- https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/rcxn#Slot -->

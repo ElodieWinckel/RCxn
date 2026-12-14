@@ -1,0 +1,105 @@
+@prefix RDFS: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix cx: <http://example.org/cx/> .
+@prefix dcmitype: <http://purl.org/dc/dcmitype/> .
+@prefix dcterm: <http://purl.org/dc/terms/> .
+@prefix evid: <https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/evid#> .
+@prefix lg: <https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/lg#> .
+@prefix links: <https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/links-1.1#> .
+@prefix membr: <https://bdlweb.phil.uni-erlangen.de/RCxn/Abox/membr#> .
+@prefix olia: <http://purl.org/olia/olia.owl#> .
+@prefix rcxn: <https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/rcxn#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix references: <https://bdlweb.phil.uni-erlangen.de/RCxn/Abox/references#> .
+@prefix rsrch: <https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/rsrch#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+membr:Project_Kligge rsrch:hasFindings membr:Project_Kligge_F2612141300 .
+
+cx:deu_Noun links:elementOf cx:engLME_Argumentstructureconstruction .
+
+cx:engLME_Argumentstructureconstruction_1 a rcxn:SlotObligatory ;
+    olia:hasCase olia:DativeCase ;
+    rcxn:hasSlotForm cx:engLME_Argumentstructureconstruction_1_Form .
+
+cx:engLME_Argumentstructureconstruction_1_Form a rcxn:SlotForm ;
+    rcxn:hasSyntacticForm cx:deu_Adjective,
+        cx:eng_Determiner .
+
+cx:engLME_Argumentstructureconstruction_2 a rcxn:SlotObligatory ;
+    rcxn:hasSlotForm cx:engLME_Argumentstructureconstruction_2_Form .
+
+cx:engLME_Argumentstructureconstruction_2_Form a rcxn:SlotForm ;
+    rcxn:hasStem cx:deu_InflectionalSuffixconstruction ;
+    rcxn:hasSurfaceForm "-em" .
+
+cx:engLME_Argumentstructureconstruction_3 a rcxn:SlotObligatory ;
+    olia:hasCase olia:DativeCase ;
+    rcxn:hasSlotForm cx:engLME_Argumentstructureconstruction_3_Form .
+
+cx:engLME_Argumentstructureconstruction_3_Form a rcxn:SlotForm ;
+    rcxn:hasStem cx:deu_Adjective .
+
+cx:engLME_Argumentstructureconstruction_4 a rcxn:SlotObligatory ;
+    rcxn:hasSlotForm cx:engLME_Argumentstructureconstruction_4_Form .
+
+cx:engLME_Argumentstructureconstruction_4_Form a rcxn:SlotForm ;
+    rcxn:hasStem cx:deu_InflectionalSuffixconstruction ;
+    rcxn:hasSurfaceForm "-em" .
+
+cx:engLME_Argumentstructureconstruction_5 a rcxn:SlotObligatory ;
+    olia:hasCase olia:DativeCase ;
+    rcxn:hasSlotForm cx:engLME_Argumentstructureconstruction_5_Form .
+
+cx:engLME_Argumentstructureconstruction_5_Form a rcxn:SlotForm ;
+    rcxn:hasStem cx:deu_Noun .
+
+cx:engLME_Argumentstructureconstruction_MD a rcxn:Metadata ;
+    dcterm:created "2026-12-14"^^xsd:date ;
+    dcterm:references cx:engLME_Argumentstructureconstruction_Sources ;
+    rcxn:annotator membr:Kligge .
+
+cx:engLME_Argumentstructureconstruction_Meaning a rcxn:ConstructionMeaning .
+
+cx:engLME_Argumentstructureconstruction_Sources a dcmitype:Collection ;
+    dcterm:hasPart references:78be3a92-40bc-4b21-805f-e3e430fb2a5d,
+        references:8e590c0a-06eb-4b3f-93ba-cf261bbc0a16,
+        references:c3ef4a2c-f0a4-4a1c-ac9a-c71847816d57 .
+
+cx:engLME_Argumentstructureconstruction_slots a rdf:Seq ;
+    rdf:_1 cx:engLME_Argumentstructureconstruction_1 ;
+    rdf:_2 cx:engLME_Argumentstructureconstruction_2 ;
+    rdf:_3 cx:engLME_Argumentstructureconstruction_3 ;
+    rdf:_4 cx:engLME_Argumentstructureconstruction_4 ;
+    rdf:_5 cx:engLME_Argumentstructureconstruction_5 .
+
+cx:eng_Determiner a rcxn:Construction ;
+    lg:partOfLanguage lg:eng ;
+    links:elementOf cx:engLME_Argumentstructureconstruction ;
+    rcxn:hasMetadata cx:eng_Determiner_MD ;
+    rcxn:hasTitle "Determiner" .
+
+cx:eng_Determiner_MD a rcxn:Metadata ;
+    dcterm:created "2026-12-14"^^xsd:date ;
+    rcxn:annotator membr:Kligge .
+
+membr:Project_Kligge_F2612141300 a rsrch:Finding ;
+    RDFS:label "PLACEHOLDER" ;
+    rsrch:basedOn cx:engLME_Argumentstructureconstruction .
+
+references:78be3a92-40bc-4b21-805f-e3e430fb2a5d evid:biblio "Ramezani, Pegah, Thomas Kinfe, Andreas Maier, Achim Schilling & Patrick Krauss. 2026. Convergent representations of linguistic constructions in human and artificial neural systems. Frontiers in Language Sciences. Frontiers 5. https://doi.org/10.3389/flang.2026.1846406." .
+
+references:8e590c0a-06eb-4b3f-93ba-cf261bbc0a16 evid:biblio "Ramezani, Pegah, Achim Schilling & Patrick Krauss. 2025. Analysis of argument structure constructions in a deep recurrent language model. Frontiers in Computational Neuroscience. Frontiers 19. https://doi.org/10.3389/fncom.2025.1474860." .
+
+references:c3ef4a2c-f0a4-4a1c-ac9a-c71847816d57 evid:biblio "Ramezani, P., Krauß, P., & Schilling, A. (2025). Analysis of argument structure constructions in the large language model BERT. Frontiers in Computational Neuroscience, 19. https://doi.org/10.3389/frai.2025.1477246." .
+
+cx:deu_Adjective links:elementOf cx:engLME_Argumentstructureconstruction .
+
+cx:deu_InflectionalSuffixconstruction links:elementOf cx:engLME_Argumentstructureconstruction .
+
+cx:engLME_Argumentstructureconstruction a rcxn:Construction ;
+    lg:partOfLanguage lg:engLME ;
+    rcxn:hasConstructionMeaning cx:engLME_Argumentstructureconstruction_Meaning ;
+    rcxn:hasMetadata cx:engLME_Argumentstructureconstruction_MD ;
+    rcxn:hasSlots cx:engLME_Argumentstructureconstruction_slots ;
+    rcxn:hasTitle "Argumentstructureconstruction" .
+
