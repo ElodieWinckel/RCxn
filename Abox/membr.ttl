@@ -929,7 +929,12 @@ membr:Project_Kissane a rsrch:Project ;
     rsrch:projectName "Form and meaning as factors in the identification and learning of constructional slots – English phrasal verbs and verb-preposition combinations"@en .
 
 membr:Project_Kligge a rsrch:Project ;
+    rsrch:hasFindings membr:Project_Kligge_F2612141138 ;
     rsrch:projectName "Representation and acquisition of agreement relations in a usage-based framework"@en .
+
+membr:Project_Kligge_F2612141138 a rsrch:Finding ;
+    RDFS:label "PLACEHOLDER" ;
+    rsrch:basedOn cx:deuPRE_NPagreementsingulardativemasculineANDneuter .
 
 membr:Project_Lee a rsrch:Project ;
     rsrch:hasResearchQuestion membr:Project_Lee_241202 ;
