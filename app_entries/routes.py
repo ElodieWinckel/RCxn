@@ -796,7 +796,10 @@ def construction_detail(uri):
         with open(temp_html_path, "w", encoding="utf-8") as f:
             f.write(html_content)
         # Create a URL for the temporary file
-        graph_url = f"/static/temp_graphs/graph_{safe_uri}.html"
+        if os.path.exists("/data/www/RCxn"):
+            graph_url = f"https://bdlweb.phil.uni-erlangen.de/RCxn/static/temp_graphs/graph_{safe_uri}.html" # path for production
+        else:
+            graph_url = f"/static/temp_graphs/graph_{safe_uri}.html" # path for development
 
     except Exception as e:
         # Fallback: create a simple placeholder
@@ -813,7 +816,10 @@ def construction_detail(uri):
         with open(temp_html_path, "w", encoding="utf-8") as f:
             f.write(html_content)
         # Create a URL for the temporary file
-        graph_url = f"/static/temp_graphs/graph_{safe_uri}.html"
+        if os.path.exists("/data/www/RCxn"):
+            graph_url = f"https://bdlweb.phil.uni-erlangen.de/RCxn/static/temp_graphs/graph_{safe_uri}.html"  # path for production
+        else:
+            graph_url = f"/static/temp_graphs/graph_{safe_uri}.html"  # path for development
 
     return render_template("app_entries/construction.html",
                            title=title,
