@@ -69,12 +69,35 @@ def create_abox_from_submissions():
         graph_references.bind(prefix, ns)
 
     # Function to add a user to the graph
-    def add_user(last_name, first_name, project_name, homepage):
-        # Remove all blank spaces from the last name
+    def add_member(last_name, first_name, homepage):
+        # Clean last name in order to obtain a valid IRI
         last_name_cleaned = last_name.replace(" ", "")
         last_name_cleaned = last_name_cleaned.replace("-", "")
         last_name_cleaned = last_name_cleaned.replace("ß", "ss")
         last_name_cleaned = last_name_cleaned.replace("á", "a")
+        last_name_cleaned = last_name_cleaned.replace("ą", "a")
+        last_name_cleaned = last_name_cleaned.replace("é", "e")
+        last_name_cleaned = last_name_cleaned.replace("ü", "ue")
+
+        # Create a URI for the user based on their last name
+        user_uri = membr[last_name_cleaned]
+
+        # Add RDF triples related to researcher to the graph
+        g.add((user_uri, RDF.type, FOAF.Person))
+        g.add((user_uri, FOAF.familyName, Literal(last_name)))
+        g.add((user_uri, FOAF.givenName, Literal(first_name)))
+        g.add((user_uri, FOAF.homepage, URIRef(homepage)))
+
+    def add_contributor(last_name, first_name, project_name, homepage):
+        # create member
+        add_member(last_name, first_name, homepage)
+
+        # Clean last name in order to obtain a valid IRI
+        last_name_cleaned = last_name.replace(" ", "")
+        last_name_cleaned = last_name_cleaned.replace("-", "")
+        last_name_cleaned = last_name_cleaned.replace("ß", "ss")
+        last_name_cleaned = last_name_cleaned.replace("á", "a")
+        last_name_cleaned = last_name_cleaned.replace("ą", "a")
         last_name_cleaned = last_name_cleaned.replace("é", "e")
         last_name_cleaned = last_name_cleaned.replace("ü", "ue")
 
@@ -83,194 +106,225 @@ def create_abox_from_submissions():
         # Create a URI for the projects based on the last name of the researcher
         project_uri = membr[f'Project_{last_name_cleaned}']
 
-        # Add RDF triples to the graph
-        # related to researcher
-        g.add((user_uri, RDF.type, FOAF.Person))
-        g.add((user_uri, FOAF.familyName, Literal(last_name)))
-        g.add((user_uri, FOAF.givenName, Literal(first_name)))
-        g.add((user_uri, FOAF.currentProject, project_uri))
-        g.add((user_uri, FOAF.homepage, URIRef(homepage)))
-        # related to projects
+        # Add RDF triples related to project to the graph
         g.add((project_uri, RDF.type, rsrch.Project))
-        g.add((project_uri, rsrch.projectName, Literal(project_name, lang = "en")))
+        g.add((user_uri, FOAF.currentProject, project_uri))
+        g.add((project_uri, rsrch.projectName, Literal(project_name, lang="en")))
 
     ################################
-    # ADD RTG members to the graph
+    # ADD RTG doctoral candidates to the graph
     #################################
 
-    # Add RTG members to the graph
-    add_user("Alhabyan",
+    add_contributor("Alhabyan",
              "Raghad",
              "Valency, preposition governing, and phrasal verbs in Arabic and Semitic",
              "https://www.cxg.phil.fau.eu/faudir/raghad-alhabyan/")
-    add_user("Badawi",
+    add_contributor("Badawi",
              "Soran",
              "Corpus-based measures of constructionhood",
              "https://www.cxg.phil.fau.eu/faudir/soran-badawi/")
-    add_user("Bayer",
+    add_contributor("Bayer",
              "Nadine",
              "Differential argument marking in Arabic",
              "https://www.cxg.phil.fau.eu/person/nadine-bayer/")
-    add_user("Benito Fernandez",
+    add_contributor("Benito Fernandez",
              "Elba",
              "Spanish quotative constructions in oral narratives — an Interactional Construction Grammar approach",
              "https://www.cxg.phil.fau.eu/faudir/elba-benito-fernandez/")
-    add_user("Blake",
+    add_contributor("Blake",
              "Ashley",
              "Project Blake",
              "https://www.cxg.phil.fau.eu/person/ashley-blake/")
-    add_user("Boos",
+    add_contributor("Boos",
              "Julia",
              "Entrenchment meets literacy: How the development of reading ability affects child and adult language processing",
              "https://www.cxg.phil.fau.eu/faudir/julia-boos/")
-    add_user("De la Garza",
+    add_contributor("De la Garza",
              "Vania",
              "Project De la Garza",
              "https://www.cxg.phil.fau.eu/person/vania-de-la-garza/")
-    add_user("Dell'Erba",
+    add_contributor("Dell'Erba",
          "Andrea",
          "Pseudo-coordination with motion verbs in the Romance Languages: a CxG-Perspective",
          "https://www.cxg.phil.fau.eu/faudir/andrea-dellerba/")
-    add_user("Fernández Santos",
+    add_contributor("Fernández Santos",
              "Sara",
              "Artificial language learning as a window to the early entrenchment of constructions",
              "https://www.cxg.phil.fau.eu/faudir/sara-fernandez-santos/")
-    add_user("Fokashchuk",
+    add_contributor("Fokashchuk",
              "Iryna",
              "Functions and cognitive semantics of prepositions in complex constructions",
              "https://www.cxg.phil.fau.eu/faudir/iryna-fokashchuk/")
-    add_user("Führer",
+    add_contributor("Führer",
              "Bastian",
              "German verbs with particles or prefixes in language change: Form, meaning, and syntax",
              "https://www.cxg.phil.fau.eu/faudir/bastian-fuhrer/")
-    add_user("Garibyan",
+    add_contributor("Garibyan",
              "Armine",
              "Project Garibyan",
              "https://www.cxg.phil.fau.eu/faudir/armine-garibyan/")
-    add_user("Gedik",
+    add_contributor("Gedik",
              "Tan Arda",
              "Project Gedik",
              "https://www.cxg.phil.fau.eu/faudir/tan-arda-gedik/")
-    add_user("Gromadsky",
+    add_contributor("Gromadsky",
              "Dmitry",
              "Constructions in communication",
              "https://www.cxg.phil.fau.eu/faudir/dmitry-gromadsky/")
-    add_user("Grose-Hodge",
+    add_contributor("Grose-Hodge",
              "Magdalena",
              "Project Grose-Hodge",
              "https://www.cxg.phil.fau.eu/faudir/magdalena-grose-hodge/")
-    add_user("Hutta",
+    add_contributor("Hutta",
              "Sophie",
              "Project Hutta",
              "https://www.cxg.phil.fau.eu/faudir/sophie-hutta/")
-    add_user("Iabdounane",
+    add_contributor("Iabdounane",
              "Yassine",
              "Multimodal constructional space",
              "https://www.cxg.phil.fau.eu/faudir/yassine-iabdounane/")
-    add_user("Immertreu",
+    add_contributor("Immertreu",
              "Mathis",
              "Multimodal cognitive maps for cross-domain constructional networks",
              "https://www.cxg.phil.fau.eu/faudir/mathis-immertreu/")
-    add_user("Kashigin",
+    add_contributor("Kashigin",
              "Kyra",
              "Contrastive Construction Grammar: The interaction of argument-structure constructions and sentence-type constructions in english, Dutch and German",
              "https://www.cxg.phil.fau.eu/faudir/kyra-kashigin/")
-    add_user("Kassler",
+    add_contributor("Kassler",
              "Annika",
              "Project Kassler",
              "https://www.cxg.phil.fau.eu/faudir/annika-kassler/")
-    add_user("Kenanidis",
+    add_contributor("Kenanidis",
              "Panagiotis",
              "Project Kenanidis",
              "https://www.cxg.phil.fau.eu/faudir/panagiotis-kenanidis/")
-    add_user("Keßler",
+    add_contributor("Keßler",
              "Florian",
              "Chinese Mathematics",
              "https://www.cxg.phil.fau.eu/faudir/florian-kesler/")
-    add_user("Khanoub",
+    add_contributor("Khanoub",
              "Rania",
              "Competition and change in Modern English quantifier constructions",
              "https://www.cxg.phil.fau.eu/faudir/rania-khanoub/")
-    add_user("Kissane",
+    add_contributor("Kissane",
              "Hassane",
              "Form and meaning as factors in the identification and learning of constructional slots – English phrasal verbs and verb-preposition combinations",
              "https://www.cxg.phil.fau.eu/faudir/hassane-kissane/")
-    add_user("Kligge",
+    add_contributor("Kligge",
              "Hendrik",
              "Representation and acquisition of agreement relations in a usage-based framework",
              "https://www.cxg.phil.fau.eu/faudir/hendrik-kligge/")
-    add_user("Lee",
+    add_contributor("Lee",
              "Dongeun",
              "Project Lee",
              "https://www.cxg.phil.fau.eu/faudir/dongeun-lee/")
-    add_user("Makhanina",
+    add_contributor("Makhanina",
              "Asia",
              "Representation and acquisition of idiomatic constructions in L1 and L2 learners",
              "https://www.cxg.phil.fau.eu/faudir/asia-makhanina/")
-    add_user("Montevecchio",
+    add_contributor("Montevecchio",
              "Paolo",
              "A constructional account of Prepositions and Prepositional Phrases in Early and Late Modern English",
              "https://www.cxg.phil.fau.eu/faudir/paolo-montevecchio/")
-    add_user("Patel",
+    add_contributor("Patel",
              "Malin",
              "Corpus evidence for delineating constructions",
              "https://www.cxg.phil.fau.eu/faudir/malin-patel/")
-    add_user("Petrenko",
+    add_contributor("Petrenko",
              "Elizaveta",
              "Comparing constructions cross-linguistically — Connecting constructicons",
              "https://www.cxg.phil.fau.eu/faudir/elizaveta-petrenko/")
-    add_user("Prela",
+    add_contributor("Prela",
              "Leonarda",
              "Project Prela",
              "https://www.cxg.phil.fau.eu/faudir/leonarda-prela/")
-    add_user("Ramezani",
+    add_contributor("Ramezani",
              "Pegah",
              "Representation and processing of constructions in the brain",
              "https://www.cxg.phil.fau.eu/faudir/pegah-ramezani/")
-    add_user("Rastegar",
+    add_contributor("Rastegar",
              "Aria",
              "Representation and acquisition of idiomatic constructions in L1 and L2 learners",
              "https://www.cxg.phil.fau.eu/faudir/aria-rastegar/")
-    add_user("Rohwedder",
+    add_contributor("Rohwedder",
              "Paul",
              "Project Rohwedder",
              "https://www.cxg.phil.fau.eu/faudir/paul-rohwedder/")
-    add_user("Legouté",
+    add_contributor("Legouté",
              "Anne Sherley",
              "Multifunctionality in Haitian Creole: New insights from a Construction Grammar perspective",
              "https://www.cxg.phil.fau.eu/faudir/anne-sherley-legoute/")
-    add_user("Schmechel",
+    add_contributor("Schmechel",
              "Dennis",
              "A constructional approach to prepositions and prepositional phrases in Old English",
              "https://www.cxg.phil.fau.eu/faudir/dennis-schmechel/")
-    add_user("Senger",
+    add_contributor("Senger",
              "Lena",
              "Individual language change across the lifespan",
              "https://www.cxg.phil.fau.eu/faudir/lena-senger/")
-    add_user("Stampfer",
+    add_contributor("Stampfer",
              "Veronika",
              "Semantically related argument structures in the history of English",
              "https://www.cxg.phil.fau.eu/faudir/veronika-stampfer/")
-    add_user("Trombetta",
+    add_contributor("Trombetta",
              "Chiara",
              "Constructions beyond the sentence: text-structuring in (esp.) sixteenth-century historiographical texts",
              "https://www.cxg.phil.fau.eu/faudir/chiara-trombetta/")
-    add_user("Tzimas",
+    add_contributor("Tzimas",
              "Theocharis",
              "Subject-inversion throughout Early Modern English: changing relations in individual and communal constructions",
              "https://www.cxg.phil.fau.eu/faudir/theocharis-tzimas/")
-    add_user("Wright",
+    add_contributor("Wright",
              "Richenda",
              "Project Wright",
              "https://www.cxg.phil.fau.eu/faudir/richenda-wright/")
-    add_user("Weigelt",
+    add_contributor("Weigelt",
              "Lina",
              "Project Weigelt",
              "https://www.cxg.phil.fau.eu/faudir/lina-weigelt/")
-    add_user("Winckel",
+    add_contributor("Winckel",
              "Elodie",
              "Building a Research Constructicon",
              "https://www.cxg.phil.fau.eu/faudir/dr-elodie-winckel/")
+
+    ################################
+    # ADD RTG PIs to the graph
+    #################################
+
+    add_member("Dąbrowska",
+               "Ewa",
+               "https://www.cxg.phil.fau.eu/faudir/prof-dr-ewa-dabrowska/")
+    add_member("Edzard",
+               "Lutz",
+               "https://www.cxg.phil.fau.eu/faudir/prof-dr-lutz-edzard/")
+    add_member("Evert",
+               "Stephanie",
+               "https://www.cxg.phil.fau.eu/faudir/prof-dr-stephanie-evert/")
+    add_member("Fesenmeier",
+               "Ludwig",
+               "https://www.cxg.phil.fau.eu/faudir/prof-dr-ludwig-fesenmeier/")
+    add_member("Habermann",
+               "Mechthild",
+               "https://www.cxg.phil.fau.eu/faudir/prof-dr-mechthild-habermann/")
+    add_member("Herbst",
+               "Thomas",
+               "https://www.cxg.phil.fau.eu/faudir/prof-dr-thomas-herbst/")
+    add_member("Jansen",
+               "Silke",
+               "https://www.cxg.phil.fau.eu/faudir/prof-dr-silke-jansen/")
+    add_member("Krauß",
+               "Patrick",
+               "https://www.cxg.phil.fau.eu/faudir/pd-dr-habil-patrick-krauss/")
+    add_member("Piske",
+               "Thorsten",
+               "https://www.cxg.phil.fau.eu/faudir/prof-dr-thorsten-piske/")
+    add_member("Sommerer",
+               "Lotte",
+               "https://www.cxg.phil.fau.eu/faudir/prof-dr-lotte-sommerer/")
+    add_member("Uhrig",
+               "Peter",
+               "https://www.cxg.phil.fau.eu/faudir/prof-dr-peter-uhrig/")
 
     ####################################################
     # Make useful inferences (e.g., for mirror links)

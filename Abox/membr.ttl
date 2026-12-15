@@ -48,6 +48,11 @@ membr:Boos a FOAF:Person ;
     FOAF:givenName "Julia" ;
     FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/julia-boos/> .
 
+membr:Dabrowska a FOAF:Person ;
+    FOAF:familyName "Dąbrowska" ;
+    FOAF:givenName "Ewa" ;
+    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-ewa-dabrowska/> .
+
 membr:DelaGarza a FOAF:Person ;
     FOAF:currentProject membr:Project_DelaGarza ;
     FOAF:familyName "De la Garza" ;
@@ -60,11 +65,26 @@ membr:DelaGarza a FOAF:Person ;
     FOAF:givenName "Andrea" ;
     FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/andrea-dellerba/> .
 
+membr:Edzard a FOAF:Person ;
+    FOAF:familyName "Edzard" ;
+    FOAF:givenName "Lutz" ;
+    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-lutz-edzard/> .
+
+membr:Evert a FOAF:Person ;
+    FOAF:familyName "Evert" ;
+    FOAF:givenName "Stephanie" ;
+    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-stephanie-evert/> .
+
 membr:FernandezSantos a FOAF:Person ;
     FOAF:currentProject membr:Project_FernandezSantos ;
     FOAF:familyName "Fernández Santos" ;
     FOAF:givenName "Sara" ;
     FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/sara-fernandez-santos/> .
+
+membr:Fesenmeier a FOAF:Person ;
+    FOAF:familyName "Fesenmeier" ;
+    FOAF:givenName "Ludwig" ;
+    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-ludwig-fesenmeier/> .
 
 membr:Fokashchuk a FOAF:Person ;
     FOAF:currentProject membr:Project_Fokashchuk ;
@@ -104,6 +124,16 @@ membr:GroseHodge a FOAF:Person ;
     FOAF:givenName "Magdalena" ;
     FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/magdalena-grose-hodge/> .
 
+membr:Habermann a FOAF:Person ;
+    FOAF:familyName "Habermann" ;
+    FOAF:givenName "Mechthild" ;
+    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-mechthild-habermann/> .
+
+membr:Herbst a FOAF:Person ;
+    FOAF:familyName "Herbst" ;
+    FOAF:givenName "Thomas" ;
+    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-thomas-herbst/> .
+
 membr:Hutta a FOAF:Person ;
     FOAF:currentProject membr:Project_Hutta,
         membr:Project_Hutta_2610271233 ;
@@ -122,6 +152,11 @@ membr:Immertreu a FOAF:Person ;
     FOAF:familyName "Immertreu" ;
     FOAF:givenName "Mathis" ;
     FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/mathis-immertreu/> .
+
+membr:Jansen a FOAF:Person ;
+    FOAF:familyName "Jansen" ;
+    FOAF:givenName "Silke" ;
+    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-silke-jansen/> .
 
 membr:Kashigin a FOAF:Person ;
     FOAF:currentProject membr:Project_Kashigin ;
@@ -167,6 +202,11 @@ membr:Kligge a FOAF:Person ;
     FOAF:givenName "Hendrik" ;
     FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/hendrik-kligge/> .
 
+membr:Krauss a FOAF:Person ;
+    FOAF:familyName "Krauß" ;
+    FOAF:givenName "Patrick" ;
+    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/pd-dr-habil-patrick-krauss/> .
+
 membr:Lee a FOAF:Person ;
     FOAF:currentProject membr:Project_Lee ;
     FOAF:familyName "Lee" ;
@@ -203,6 +243,11 @@ membr:Petrenko a FOAF:Person ;
     FOAF:familyName "Petrenko" ;
     FOAF:givenName "Elizaveta" ;
     FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/elizaveta-petrenko/> .
+
+membr:Piske a FOAF:Person ;
+    FOAF:familyName "Piske" ;
+    FOAF:givenName "Thorsten" ;
+    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-thorsten-piske/> .
 
 membr:Prela a FOAF:Person ;
     FOAF:currentProject membr:Project_Prela ;
@@ -676,6 +721,11 @@ membr:Senger a FOAF:Person ;
     FOAF:givenName "Lena" ;
     FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/lena-senger/> .
 
+membr:Sommerer a FOAF:Person ;
+    FOAF:familyName "Sommerer" ;
+    FOAF:givenName "Lotte" ;
+    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-lotte-sommerer/> .
+
 membr:Stampfer a FOAF:Person ;
     FOAF:currentProject membr:Project_Stampfer ;
     FOAF:familyName "Stampfer" ;
@@ -693,6 +743,11 @@ membr:Tzimas a FOAF:Person ;
     FOAF:familyName "Tzimas" ;
     FOAF:givenName "Theocharis" ;
     FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/theocharis-tzimas/> .
+
+membr:Uhrig a FOAF:Person ;
+    FOAF:familyName "Uhrig" ;
+    FOAF:givenName "Peter" ;
+    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-peter-uhrig/> .
 
 membr:Weigelt a FOAF:Person ;
     FOAF:currentProject membr:Project_Weigelt ;
