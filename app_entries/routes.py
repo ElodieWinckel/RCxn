@@ -1,10 +1,9 @@
 from . import app_entries_blueprint
 import re
-from flask import render_template, Response
+from flask import render_template, Response, url_for
 from rdflib import Graph, URIRef, Literal, Namespace, RDF, RDFS, FOAF, SKOS, DCTERMS
 from collections import defaultdict
 import ttl3d
-import os
 
 # Load the graphs and namespaces defined in graph_loader.py
 from graph_loader import (g, ont, casa, cx, compcon, evid, frac, gest, lg, links, membr, olia, oliatop, rcxn, rsrch)
@@ -792,12 +791,15 @@ def construction_detail(uri):
                                      layout="force")
         # Create the filename
         safe_uri = uri.replace("/", "_").replace(":", "_").replace(".", "_")
-        temp_html_path = f"static/temp_graphs/graph_{safe_uri}.html"
+        temp_html_path = f"app_entries/templates/temp_graphs/graph_{safe_uri}.html"
         # Save the HTML content to a temporary file
         with open(temp_html_path, "w", encoding="utf-8") as f:
             f.write(html_content)
         # Create a URL for the temporary file
-        graph_url = f"/static/temp_graphs/graph_{safe_uri}.html"
+        graph_url = url_for(
+            'app_entries.graph_viz',
+            uri=f'temp_graphs/graph_{safe_uri}.html'
+        )
 
     except Exception as e:
         # Fallback: create a simple placeholder
@@ -809,12 +811,17 @@ def construction_detail(uri):
             """
         # Create a filename
         safe_uri = uri.replace("/", "_").replace(":", "_").replace(".", "_")
-        temp_html_path = f"static/temp_graphs/graph_{safe_uri}.html"
+        temp_html_path = f"app_entries/templates/temp_graphs/graph_{safe_uri}.html"
         # Save the placeholder to a temporary file
         with open(temp_html_path, "w", encoding="utf-8") as f:
             f.write(html_content)
         # Create a URL for the temporary file
-        graph_url = f"/static/temp_graphs/graph_{safe_uri}.html"
+        graph_url = url_for(
+            'app_entries.graph_viz',
+            uri=f'temp_graphs/graph_{safe_uri}.html'
+        )
+
+    print(graph_url)
 
     return render_template("app_entries/construction.html",
                            title=title,
@@ -829,6 +836,10 @@ def construction_detail(uri):
                            colloprofiles=colloprofiles,
                            gesture_title=gesture_title,
                            graph_url=graph_url)
+
+@app_entries_blueprint.route("/graph/<path:uri>", endpoint='graph_viz')
+def graph_viz(uri):
+    return render_template(uri)
 
 ###################################################
 ### CREATE GESTURE CONSTRUCTION ENTRIES
