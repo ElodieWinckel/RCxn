@@ -786,19 +786,19 @@ def construction_detail(uri):
     try:
         # Try to use ttl3d if available
         html_content = ttl3d.to_html(subgraph,
-                                     view="3d",
+                                     view="2d",
                                      color_by="namespace",
                                      layout="force")
         # Create the filename
-        safe_uri = uri.replace("/", "_").replace(":", "_").replace(".", "_")
-        temp_html_path = f"app_entries/templates/temp_graphs/graph_{safe_uri}.html"
+        graph_name = uri.replace("http://example.org/cx/", "")
+        temp_html_path = f"app_entries/templates/temp_graphs/graph_{graph_name}.html"
         # Save the HTML content to a temporary file
         with open(temp_html_path, "w", encoding="utf-8") as f:
             f.write(html_content)
         # Create a URL for the temporary file
         graph_url = url_for(
             'app_entries.graph_viz',
-            uri=f'temp_graphs/graph_{safe_uri}.html'
+            uri=f'temp_graphs/graph_{graph_name}.html'
         )
 
     except Exception as e:
@@ -810,18 +810,16 @@ def construction_detail(uri):
             </div>
             """
         # Create a filename
-        safe_uri = uri.replace("/", "_").replace(":", "_").replace(".", "_")
-        temp_html_path = f"app_entries/templates/temp_graphs/graph_{safe_uri}.html"
+        graph_name = uri.replace("http://example.org/cx/", "")
+        temp_html_path = f"app_entries/templates/temp_graphs/graph_{graph_name}.html"
         # Save the placeholder to a temporary file
         with open(temp_html_path, "w", encoding="utf-8") as f:
             f.write(html_content)
         # Create a URL for the temporary file
         graph_url = url_for(
             'app_entries.graph_viz',
-            uri=f'temp_graphs/graph_{safe_uri}.html'
+            uri=f'temp_graphs/graph_{graph_name}.html'
         )
-
-    print(graph_url)
 
     return render_template("app_entries/construction.html",
                            title=title,
@@ -836,6 +834,12 @@ def construction_detail(uri):
                            colloprofiles=colloprofiles,
                            gesture_title=gesture_title,
                            graph_url=graph_url)
+
+###################################################
+### PATH FOR NETWORK VISUALIZATION
+###################################################
+
+# This html path is called by construction.html
 
 @app_entries_blueprint.route("/graph/<path:uri>", endpoint='graph_viz')
 def graph_viz(uri):
