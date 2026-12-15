@@ -798,7 +798,7 @@ def construction_detail(uri):
             f.write(html_content)
         # Create a URL for the temporary file
         if os.path.exists("/data/www/RCxn"):
-            graph_url = f"https://bdlweb.phil.uni-erlangen.de/RCxn/static/temp_graphs/graph_{safe_uri}.html" # path for production
+            graph_url = f"static/temp_graphs/graph_{safe_uri}.html" # path for production
         else:
             graph_url = f"/static/temp_graphs/graph_{safe_uri}.html" # path for development
 
@@ -818,7 +818,7 @@ def construction_detail(uri):
             f.write(html_content)
         # Create a URL for the temporary file
         if os.path.exists("/data/www/RCxn"):
-            graph_url = f"https://bdlweb.phil.uni-erlangen.de/RCxn/static/temp_graphs/graph_{safe_uri}.html"  # path for production
+            graph_url = f"static/temp_graphs/graph_{safe_uri}.html"  # path for production
         else:
             graph_url = f"/static/temp_graphs/graph_{safe_uri}.html"  # path for development
 
