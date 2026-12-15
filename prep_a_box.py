@@ -131,18 +131,10 @@ def create_abox_from_submissions():
              "Elba",
              "Spanish quotative constructions in oral narratives — an Interactional Construction Grammar approach",
              "https://www.cxg.phil.fau.eu/faudir/elba-benito-fernandez/")
-    add_contributor("Blake",
-             "Ashley",
-             "Project Blake",
-             "https://www.cxg.phil.fau.eu/person/ashley-blake/")
     add_contributor("Boos",
              "Julia",
              "Entrenchment meets literacy: How the development of reading ability affects child and adult language processing",
              "https://www.cxg.phil.fau.eu/faudir/julia-boos/")
-    add_contributor("De la Garza",
-             "Vania",
-             "Project De la Garza",
-             "https://www.cxg.phil.fau.eu/person/vania-de-la-garza/")
     add_contributor("Dell'Erba",
          "Andrea",
          "Pseudo-coordination with motion verbs in the Romance Languages: a CxG-Perspective",
@@ -159,22 +151,10 @@ def create_abox_from_submissions():
              "Bastian",
              "German verbs with particles or prefixes in language change: Form, meaning, and syntax",
              "https://www.cxg.phil.fau.eu/faudir/bastian-fuhrer/")
-    add_contributor("Garibyan",
-             "Armine",
-             "Project Garibyan",
-             "https://www.cxg.phil.fau.eu/faudir/armine-garibyan/")
-    add_contributor("Gedik",
-             "Tan Arda",
-             "Project Gedik",
-             "https://www.cxg.phil.fau.eu/faudir/tan-arda-gedik/")
     add_contributor("Gromadsky",
              "Dmitry",
              "Constructions in communication",
              "https://www.cxg.phil.fau.eu/faudir/dmitry-gromadsky/")
-    add_contributor("Grose-Hodge",
-             "Magdalena",
-             "Project Grose-Hodge",
-             "https://www.cxg.phil.fau.eu/faudir/magdalena-grose-hodge/")
     add_contributor("Hutta",
              "Sophie",
              "Project Hutta",
@@ -191,10 +171,6 @@ def create_abox_from_submissions():
              "Kyra",
              "Contrastive Construction Grammar: The interaction of argument-structure constructions and sentence-type constructions in english, Dutch and German",
              "https://www.cxg.phil.fau.eu/faudir/kyra-kashigin/")
-    add_contributor("Kassler",
-             "Annika",
-             "Project Kassler",
-             "https://www.cxg.phil.fau.eu/faudir/annika-kassler/")
     add_contributor("Kenanidis",
              "Panagiotis",
              "Project Kenanidis",
@@ -275,10 +251,6 @@ def create_abox_from_submissions():
              "Theocharis",
              "Subject-inversion throughout Early Modern English: changing relations in individual and communal constructions",
              "https://www.cxg.phil.fau.eu/faudir/theocharis-tzimas/")
-    add_contributor("Wright",
-             "Richenda",
-             "Project Wright",
-             "https://www.cxg.phil.fau.eu/faudir/richenda-wright/")
     add_contributor("Weigelt",
              "Lina",
              "Project Weigelt",
