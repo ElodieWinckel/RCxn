@@ -4,6 +4,7 @@ from flask import render_template, Response
 from rdflib import Graph, URIRef, Literal, Namespace, RDF, RDFS, FOAF, SKOS, DCTERMS
 from collections import defaultdict
 import ttl3d
+import os
 
 # Load the graphs and namespaces defined in graph_loader.py
 from graph_loader import (g, ont, casa, cx, compcon, evid, frac, gest, lg, links, membr, olia, oliatop, rcxn, rsrch)
