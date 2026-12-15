@@ -34,12 +34,6 @@ membr:BenitoFernandez a FOAF:Person ;
     FOAF:givenName "Elba" ;
     FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/elba-benito-fernandez/> .
 
-membr:Blake a FOAF:Person ;
-    FOAF:currentProject membr:Project_Blake ;
-    FOAF:familyName "Blake" ;
-    FOAF:givenName "Ashley" ;
-    FOAF:homepage <https://www.cxg.phil.fau.eu/person/ashley-blake/> .
-
 membr:Boos a FOAF:Person ;
     FOAF:currentProject membr:Project_Boos,
         membr:Project_Boos_2611051416,
@@ -52,12 +46,6 @@ membr:Dabrowska a FOAF:Person ;
     FOAF:familyName "Dąbrowska" ;
     FOAF:givenName "Ewa" ;
     FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-ewa-dabrowska/> .
-
-membr:DelaGarza a FOAF:Person ;
-    FOAF:currentProject membr:Project_DelaGarza ;
-    FOAF:familyName "De la Garza" ;
-    FOAF:givenName "Vania" ;
-    FOAF:homepage <https://www.cxg.phil.fau.eu/person/vania-de-la-garza/> .
 
 <https://bdlweb.phil.uni-erlangen.de/RCxn/Abox/membr#Dell'Erba> a FOAF:Person ;
     FOAF:currentProject <https://bdlweb.phil.uni-erlangen.de/RCxn/Abox/membr#Project_Dell'Erba> ;
@@ -98,18 +86,7 @@ membr:Fuehrer a FOAF:Person ;
     FOAF:givenName "Bastian" ;
     FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/bastian-fuhrer/> .
 
-membr:Garibyan a FOAF:Person ;
-    FOAF:currentProject membr:Project_Garibyan,
-        membr:Project_Winckel_2601131454 ;
-    FOAF:familyName "Garibyan" ;
-    FOAF:givenName "Armine" ;
-    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/armine-garibyan/> .
-
-membr:Gedik a FOAF:Person ;
-    FOAF:currentProject membr:Project_Gedik ;
-    FOAF:familyName "Gedik" ;
-    FOAF:givenName "Tan Arda" ;
-    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/tan-arda-gedik/> .
+membr:Garibyan FOAF:currentProject membr:Project_Winckel_2601131454 .
 
 membr:Gromadsky a FOAF:Person ;
     FOAF:currentProject membr:Project_Gromadsky,
@@ -117,12 +94,6 @@ membr:Gromadsky a FOAF:Person ;
     FOAF:familyName "Gromadsky" ;
     FOAF:givenName "Dmitry" ;
     FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/dmitry-gromadsky/> .
-
-membr:GroseHodge a FOAF:Person ;
-    FOAF:currentProject membr:Project_GroseHodge ;
-    FOAF:familyName "Grose-Hodge" ;
-    FOAF:givenName "Magdalena" ;
-    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/magdalena-grose-hodge/> .
 
 membr:Habermann a FOAF:Person ;
     FOAF:familyName "Habermann" ;
@@ -163,12 +134,6 @@ membr:Kashigin a FOAF:Person ;
     FOAF:familyName "Kashigin" ;
     FOAF:givenName "Kyra" ;
     FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/kyra-kashigin/> .
-
-membr:Kassler a FOAF:Person ;
-    FOAF:currentProject membr:Project_Kassler ;
-    FOAF:familyName "Kassler" ;
-    FOAF:givenName "Annika" ;
-    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/annika-kassler/> .
 
 membr:Kenanidis a FOAF:Person ;
     FOAF:currentProject membr:Project_Kenanidis ;
@@ -688,6 +653,8 @@ membr:Project_Fokashchuk_241210_F250218 rsrch:basedOn cx:deu_Abstimmungauf,
         cx:ukr_ZvorotnyyvplyvnaPLUSACC,
         cx:ukr_pravonaPLUSACC .
 
+membr:Project_Garibyan rsrch:hasResearchQuestion membr:Project_Winckel_2601131454 .
+
 membr:Ramezani a FOAF:Person ;
     FOAF:currentProject membr:Project_Ramezani ;
     FOAF:familyName "Ramezani" ;
@@ -762,12 +729,6 @@ membr:Winckel a FOAF:Person ;
     FOAF:givenName "Elodie" ;
     FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/dr-elodie-winckel/> .
 
-membr:Wright a FOAF:Person ;
-    FOAF:currentProject membr:Project_Wright ;
-    FOAF:familyName "Wright" ;
-    FOAF:givenName "Richenda" ;
-    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/richenda-wright/> .
-
 membr:Project_Alhabyan a rsrch:Project ;
     rsrch:hasResearchQuestion membr:Project_Alhabyan_2611021636 ;
     rsrch:projectName "Valency, preposition governing, and phrasal verbs in Arabic and Semitic"@en .
@@ -815,9 +776,6 @@ membr:Project_BenitoFernandez_2610301550_F2610301550 a rsrch:Finding ;
     RDFS:label "" ;
     rsrch:basedOn cx:spa_Decirquotativeconstruction .
 
-membr:Project_Blake a rsrch:Project ;
-    rsrch:projectName "Project Blake"@en .
-
 membr:Project_Boos a rsrch:Project ;
     rsrch:hasResearchQuestion membr:Project_Boos_2611051416,
         membr:Project_Boos_2611051450 ;
@@ -830,9 +788,6 @@ membr:Project_Boos_2611051416_F2611051416 a rsrch:Finding ;
 membr:Project_Boos_2611051450_F2611051450 a rsrch:Finding ;
     RDFS:label "Research shows that object relative clauses are typically more difficult to process than subject relative clauses in right-branching languages like Spanish. In spoken language, object relatives follow a fairly stereotypical pattern: the second NP (Element 5) typically realised as a pronoun and the head NP (Element 1), i.e. the object of the relative clause, is usually an inanimate object. These factors can facilitate object relative clause processing. Object relatives, however, remain difficult to interpret when the two noun phrases semantically compete for subject/object interpretation. " ;
     rsrch:basedOn cx:spa_Objectrelativeclause .
-
-membr:Project_DelaGarza a rsrch:Project ;
-    rsrch:projectName "Project De la Garza"@en .
 
 <https://bdlweb.phil.uni-erlangen.de/RCxn/Abox/membr#Project_Dell'Erba> a rsrch:Project ;
     rsrch:projectName "Pseudo-coordination with motion verbs in the Romance Languages: a CxG-Perspective"@en .
@@ -872,13 +827,6 @@ membr:Project_Fuehrer_F2512191440 a rsrch:Finding ;
     RDFS:label "directional information seemingly two times present, thus redundant" ;
     rsrch:basedOn cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit .
 
-membr:Project_Garibyan a rsrch:Project ;
-    rsrch:hasResearchQuestion membr:Project_Winckel_2601131454 ;
-    rsrch:projectName "Project Garibyan"@en .
-
-membr:Project_Gedik a rsrch:Project ;
-    rsrch:projectName "Project Gedik"@en .
-
 membr:Project_Gromadsky a rsrch:Project ;
     rsrch:hasResearchQuestion membr:Project_Gromadsky_2611031634 ;
     rsrch:projectName "Constructions in communication"@en .
@@ -886,9 +834,6 @@ membr:Project_Gromadsky a rsrch:Project ;
 membr:Project_Gromadsky_2611031634_F2611031634 a rsrch:Finding ;
     RDFS:label "To signal that a referent does not match the canonical meaning of a word, interlocutors tend to use that word as a modifier of the general noun thing (occasionally type), as in a monster thing or a styrofoam thing." ;
     rsrch:basedOn cx:engUkSpo_Xthingconstruction .
-
-membr:Project_GroseHodge a rsrch:Project ;
-    rsrch:projectName "Project Grose-Hodge"@en .
 
 membr:Project_Hutta a rsrch:Project ;
     rsrch:hasResearchQuestion membr:Project_Hutta_2610271233 ;
@@ -946,9 +891,6 @@ membr:Project_Kashigin a rsrch:Project ;
 membr:Project_Kashigin_F2611032248 a rsrch:Finding ;
     RDFS:label "" ;
     rsrch:basedOn cx:nld_DitransitiveConstructionOBJNP .
-
-membr:Project_Kassler a rsrch:Project ;
-    rsrch:projectName "Project Kassler"@en .
 
 membr:Project_Kenanidis a rsrch:Project ;
     rsrch:projectName "Project Kenanidis"@en .
@@ -1160,9 +1102,6 @@ membr:Project_Winckel_F2511281100 a rsrch:Finding ;
         cx:eng_AdjectivePredicativeconstruction,
         cx:eng_Keepacoolheadconstruction,
         cx:eng_coolconstruction .
-
-membr:Project_Wright a rsrch:Project ;
-    rsrch:projectName "Project Wright"@en .
 
 membr:Project_Alhabyan_2611021636 a rsrch:Project ;
     rsrch:hasFindings membr:Project_Alhabyan_2611021636_F2611021636 ;
