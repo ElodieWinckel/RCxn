@@ -24,7 +24,7 @@
 
 [MODULE Research (rsrch)](#module-research-\(rsrch\))
 
-[Research Question](#research-question)
+[Research Question](#heading=h.yl2e7bgz0t67)
 
 [Findings](#findings)
 
@@ -288,30 +288,14 @@ Prefix (rsrch): https\://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/rsrch\#
 
 This module uses RDF Schema (rdfs; label) and Friend-of-a-friend (foaf; Person, Project).
 
-| Class rsrch\#Member |  |
+| Property rsrch\#supervisor |  |
 | :---- | :---- |
-| definition | Member of the research group and/or contributors to the Constructicon. |
-| subclass of | foaf:Person |
+| definition | Links a (PhD) supervisor to the (PhD) project is supervises. |
+| domain (subject) | foaf:Person |
+| range (object) | rsrch\#Project |
+| label | Supervisor |
 
-| Class rsrch\#Researcher |  |
-| :---- | :---- |
-| definition | PhD student researcher working in the research group. |
-| subclass of | rcxn\#Member |
-| disjoint with | PI, PostDoc |
-
-| Class rsrch\#PostDoc |  |
-| :---- | :---- |
-| definition | Post-doctoral researcher working in the research group. |
-| subclass of | rcxn\#Member |
-| disjoint with | Researcher |
-
-| Class rsrch\#PI |  |
-| :---- | :---- |
-| definition | Researchers supervising or otherwise involved in a research project. |
-| subclass of | rcxn\#Member |
-| disjoint with | Researcher |
-
-## Research Question {#research-question}
+## Research Question
 
 | Class rsrch\#Project |  |
 | :---- | :---- |
