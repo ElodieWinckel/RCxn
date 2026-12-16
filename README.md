@@ -27,7 +27,7 @@ A Flask-based web application for submitting, managing and displaying linguistic
 │   ├── __init__.py
 │   └── routes.py
 ├── app_entries/           # Flask app for construction entries
-│   ├── templates          # HTML for construction entries
+│   ├── templates          # HTML for construction, including network visualizations
 │   ├── __init__.py
 │   └── routes.py
 ├── app_form/              # Flask app for the submission form
@@ -48,8 +48,7 @@ A Flask-based web application for submitting, managing and displaying linguistic
 │   ├── css/               # Stylesheets
 │   ├── data/
 │   │   └── language_tree.json  # Language data
-│   ├── js/                # JavaScript files
-│   └── temp_graphs/       # HTML files for visualization of links; created by visitors
+│   └── js/                # JavaScript files
 ├── templates/             # HTML templates
 ├── app.py                 # Main Flask application
 ├── prep_a_box.py          # Module to update the A-box
