@@ -12,60 +12,60 @@
 
 membr:Project_Fuehrer rsrch:hasFindings membr:Project_Fuehrer_F2512191344 .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit> a rcxn:Construction ;
-    cx:hasExample <http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_Ex_A> ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit a rcxn:Construction ;
+    cx:hasExample cx:gmh12C_PraefixverbkonstruktionTaetigkeit_Ex_A ;
     RDFS:comment "1 csv file with all the data from the 12th century" ;
     lg:partOfLanguage lg:gmh12C ;
-    links:inheritsFrom cx:gmh12C_Präfixverbkonstruktion ;
-    rcxn:hasConstructionMeaning <http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_Meaning> ;
-    rcxn:hasMetadata <http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_MD> ;
-    rcxn:hasSlots <http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_slots> ;
+    links:inheritsFrom cx:gmh12C_Praefixverbkonstruktion ;
+    rcxn:hasConstructionMeaning cx:gmh12C_PraefixverbkonstruktionTaetigkeit_Meaning ;
+    rcxn:hasMetadata cx:gmh12C_PraefixverbkonstruktionTaetigkeit_MD ;
+    rcxn:hasSlots cx:gmh12C_PraefixverbkonstruktionTaetigkeit_slots ;
     rcxn:hasTitle "Präfixverbkonstruktion (Tätigkeit)" .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_1> a rcxn:SlotObligatory ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_1 a rcxn:SlotObligatory ;
     cx:WordOrder "1st" ;
-    cx:hasIndex <http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_1_Index> ;
+    cx:hasIndex cx:gmh12C_PraefixverbkonstruktionTaetigkeit_1_Index ;
     cx:hasTranslation "'I'" ;
     olia:hasCase olia:Nominative ;
     olia:hasSemanticRole olia:ActorMacroRole ;
-    rcxn:hasSlotForm <http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_1_Form> ;
+    rcxn:hasSlotForm cx:gmh12C_PraefixverbkonstruktionTaetigkeit_1_Form ;
     rcxn:hasSyntacticFunction "Subject" .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_1_Form> a rcxn:SlotForm ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_1_Form a rcxn:SlotForm ;
     rcxn:hasStem cx:gmh_ich .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_1_Index> a cx:Individual ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_1_Index a cx:Individual ;
     olia:hasAnimacy olia:Animate ;
     olia:hasNumber olia:Singular .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_2> a rcxn:SlotObligatory ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_2 a rcxn:SlotObligatory ;
     cx:WordOrder "2nd" ;
     cx:hasTranslation "dt. 'durch'", "eng. 'through'" ;
-    rcxn:hasSlotForm <http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_2_Form> ;
+    rcxn:hasSlotForm cx:gmh12C_PraefixverbkonstruktionTaetigkeit_2_Form ;
     rcxn:hasSyntacticFunction "Verb" .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_2_Form> a rcxn:SlotForm ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_2_Form a rcxn:SlotForm ;
     rcxn:hasSurfaceForm "durc" .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_3> a rcxn:SlotObligatory ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_3 a rcxn:SlotObligatory ;
     cx:WordOrder "3rd" ;
-    cx:hasIndex <http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_3_Index> ;
+    cx:hasIndex cx:gmh12C_PraefixverbkonstruktionTaetigkeit_3_Index ;
     cx:hasTranslation "'to go'" ;
-    rcxn:hasSlotForm <http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_3_Form> ;
+    rcxn:hasSlotForm cx:gmh12C_PraefixverbkonstruktionTaetigkeit_3_Form ;
     rcxn:hasSyntacticFunction "Verb" .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_3_Form> a rcxn:SlotForm ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_3_Form a rcxn:SlotForm ;
     rcxn:hasStem cx:gmh_gan ;
     rcxn:hasSurfaceForm "ginc" .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_3_Index> a cx:Event ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_3_Index a cx:Event ;
     olia:hasModality olia:IndicativeVerb ;
     cx:hasPerson cx:first ;
     olia:hasNumber olia:Singular ;
     olia:hasTense olia:Past ;
     olia:hasVoice olia:ActiveVoice .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_Ex_A> a cx:Example ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_Ex_A a cx:Example ;
     cx:hasAnnotatedText "[ich]1 [durc]2 [ginc]3 in miner unſculde hercē mineſ in mitten huſeſ mineſ [TP h/55va,6]" ;
     cx:hasGlosses "I through went in my innocence heart's mine in middle house's mine" ;
     cx:hasText "ich durc ginc in miner unſculde hercē mineſ in mitten huſeſ mineſ [TP h/55va,6]" ;
@@ -73,21 +73,21 @@ membr:Project_Fuehrer rsrch:hasFindings membr:Project_Fuehrer_F2512191344 .
     cx:hasTransliteration "ich durc ginc in miner unschulde herce mines in mitten huses mines" ;
     RDFS:comment "Source: Trierer Interlinearversion zum Psalter: 55va,6; see https://www.linguistics.rub.de/rem/pub/texts//M188_dipl.pdf" .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_MD> a rcxn:Metadata ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_MD a rcxn:Metadata ;
     rcxn:annotator membr:Fuehrer ;
     dcterm:created "2025-12-19"^^xsd:date .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_Meaning> a rcxn:ConstructionMeaning ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_Meaning a rcxn:ConstructionMeaning ;
     rcxn:hasMeaning "local-concrete" .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_slots> a rdf:Seq ;
-    rdf:_1 <http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_1> ;
-    rdf:_2 <http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_2> ;
-    rdf:_3 <http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit_3> .
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_slots a rdf:Seq ;
+    rdf:_1 cx:gmh12C_PraefixverbkonstruktionTaetigkeit_1 ;
+    rdf:_2 cx:gmh12C_PraefixverbkonstruktionTaetigkeit_2 ;
+    rdf:_3 cx:gmh12C_PraefixverbkonstruktionTaetigkeit_3 .
 
 membr:Project_Fuehrer_F2512191344 a rsrch:Finding ;
     RDFS:label "none" ;
-    rsrch:basedOn <http://example.org/cx/gmh12C_PräfixverbkonstruktionTätigkeit> .
+    rsrch:basedOn cx:gmh12C_PraefixverbkonstruktionTaetigkeit .
 
 cx:gmh_ich a rcxn:Construction ;
     rcxn:hasTitle "ich" ;

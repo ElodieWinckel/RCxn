@@ -12,56 +12,56 @@
 
 membr:Project_Fuehrer rsrch:hasFindings membr:Project_Fuehrer_F2512191334 .
 
-cx:gmh12C_Präfixverbkonstruktion a rcxn:Construction ;
-    links:inheritedBy <http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung> ;
-    rcxn:hasMetadata cx:gmh12C_Präfixverbkonstruktion_MD ;
+cx:gmh12C_Praefixverbkonstruktion a rcxn:Construction ;
+    links:inheritedBy cx:gmh12C_PraefixverbkonstruktionHandlung ;
+    rcxn:hasMetadata cx:gmh12C_Praefixverbkonstruktion_MD ;
     lg:partOfLanguage lg:gmh12C ;
     rcxn:hasTitle "Präfixverbkonstruktion" .
 
-cx:gmh12C_Präfixverbkonstruktion_MD a rcxn:Metadata ;
+cx:gmh12C_Praefixverbkonstruktion_MD a rcxn:Metadata ;
     rcxn:annotator membr:Fuehrer ;
     dcterm:created "2025-12-19"^^xsd:date .
 
-cx:gmh_Prefix links:elementOf <http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung> .
+cx:gmh_Prefix links:elementOf cx:gmh12C_PraefixverbkonstruktionHandlung .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_1> a rcxn:SlotOptional ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_1 a rcxn:SlotOptional ;
     olia:hasCase olia:Nominative ;
     olia:hasSemanticRole olia:ActorMacroRole ;
-    rcxn:hasSlotForm <http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_1_Form> ;
+    rcxn:hasSlotForm cx:gmh12C_PraefixverbkonstruktionHandlung_1_Form ;
     rcxn:hasSyntacticFunction "Subject" .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_1_Form> a rcxn:SlotForm ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_1_Form a rcxn:SlotForm ;
     rcxn:hasSyntacticForm cx:gmh_NounPhrase .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_2> a rcxn:SlotObligatory ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_2 a rcxn:SlotObligatory ;
     cx:WordOrder "2nd" ;
     cx:hasTranslation "dt. 'durch'", "eng. 'through'" ;
-    rcxn:hasSlotForm <http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_2_Form> ;
+    rcxn:hasSlotForm cx:gmh12C_PraefixverbkonstruktionHandlung_2_Form ;
     rcxn:hasSyntacticFunction "Verb" .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_2_Form> a rcxn:SlotForm ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_2_Form a rcxn:SlotForm ;
     rcxn:hasStem cx:gmh_durh ;
     rcxn:hasSurfaceForm "durch", "durh", "dur", "thurh" ;
     rcxn:hasSyntacticForm cx:gmh_Prefix .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_3> a rcxn:SlotObligatory ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_3 a rcxn:SlotObligatory ;
     cx:WordOrder "3rd" ;
-    rcxn:hasSlotForm <http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_3_Form> ;
+    rcxn:hasSlotForm cx:gmh12C_PraefixverbkonstruktionHandlung_3_Form ;
     rcxn:hasSyntacticFunction "Verb" .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_3_Form> a rcxn:SlotForm ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_3_Form a rcxn:SlotForm ;
     rcxn:hasStem cx:gmh_æhten, cx:gmh_bizen, cx:gmh_dringen, cx:gmh_gan, cx:gmh_houwen, cx:gmh_leiten, cx:gmh_riten, cx:gmh_stechen, cx:gmh_varn .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_4> a rcxn:SlotObligatory ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_4 a rcxn:SlotObligatory ;
     olia:hasCase olia:Accusative ;
     olia:hasSemanticRole olia:Location, olia:UndergoerMacro ;
-    rcxn:hasSlotForm <http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_4_Form> ;
+    rcxn:hasSlotForm cx:gmh12C_PraefixverbkonstruktionHandlung_4_Form ;
     rcxn:hasSyntacticFunction "Accusative Object" .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_4_Form> a rcxn:SlotForm ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_4_Form a rcxn:SlotForm ;
     rcxn:hasSyntacticForm cx:gmh_NounPhrase .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_Ex_A> a cx:Example ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_Ex_A a cx:Example ;
     cx:hasAnnotatedText "[ſi]1 [durh]2 [hiwen]3 [daz wal]4 " ;
     cx:hasGlosses "they through punched the battlefield" ;
     cx:hasText "ſi durh hiwen daz wal " ;
@@ -69,7 +69,7 @@ cx:gmh_Prefix links:elementOf <http://example.org/cx/gmh12C_Präfixverbkonstrukt
     cx:hasTransliteration "si durh hiwen daz wal" ;
     RDFS:comment "Source: Jüngere Judith: 0a,415; see https://www.linguistics.rub.de/rem/pub/texts//M119_dipl.pdf" .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_Ex_B> a cx:Example ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_Ex_B a cx:Example ;
     cx:hasAnnotatedText "[ſi]1 giengen ûz unt [durh]2 [giengen]3 [div caſtel]4 brediginde vnt heilinde allen thalbin " ;
     cx:hasGlosses "they went out and through went the castle preaching and healing to all directions" ;
     cx:hasText "ſi giengen ûz unt durh giengen div caſtel brediginde vnt heilinde allen thalbin " ;
@@ -77,42 +77,41 @@ cx:gmh_Prefix links:elementOf <http://example.org/cx/gmh12C_Präfixverbkonstrukt
     cx:hasTransliteration "si giengen uz und durh giengen div castel brediginde unt heilinde allen thalbin" ;
     RDFS:comment "Source: Wien-Münchner Evangelienübersetzung: 48ba,14; see https://www.linguistics.rub.de/rem/pub/texts//M067_dipl.pdf" .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_Ex_C> a cx:Example ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_Ex_C a cx:Example ;
     cx:hasAnnotatedText "got uir lazin hat in. [durch]2[ethint]3 [in]4 un̄ begrifet in" ;
     cx:hasGlosses "god left him. chase him and get him" ;
     cx:hasText "got uir lazin hat in. durchethint in un̄ begrifet in" ;
     cx:hasTranslation "'God left him. Chase him down and get him!'" ;
     RDFS:comment "Source: Trierer Interlinearversion zum Psalter: 28va,9; see https://www.linguistics.rub.de/rem/pub/texts//M188_dipl.pdf" .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_MD> a rcxn:Metadata ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_MD a rcxn:Metadata ;
     rcxn:annotator membr:Fuehrer ;
     dcterm:created "2025-12-19"^^xsd:date .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_Meaning> a rcxn:ConstructionMeaning ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_Meaning a rcxn:ConstructionMeaning ;
     rcxn:hasMeaning "local-concrete, local-abstract, intensifying" .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_slots> a rdf:Seq ;
-    rdf:_1 <http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_1> ;
-    rdf:_2 <http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_2> ;
-    rdf:_3 <http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_3> ;
-    rdf:_4 <http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_4> .
+cx:gmh12C_PraefixverbkonstruktionHandlung_slots a rdf:Seq ;
+    rdf:_1 cx:gmh12C_PraefixverbkonstruktionHandlung_1 ;
+    rdf:_2 cx:gmh12C_PraefixverbkonstruktionHandlung_2 ;
+    rdf:_3 cx:gmh12C_PraefixverbkonstruktionHandlung_3 ;
+    rdf:_4 cx:gmh12C_PreafixverbkonstruktionHandlung_4 .
 
 membr:Project_Fuehrer_F2512191334 a rsrch:Finding ;
     RDFS:label """Subject is mostly animate (~85%), and sometimes inanimate (~15%).\r
 Accusative object can fluctuate between a locality and things/persons, thus altering the interpretation of the construct.\r
 Intensifying function occurs when there's already a directional element present in the base verb.""" ;
-    rsrch:basedOn <http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung> .
+    rsrch:basedOn cx:gmh12C_PraefixverbkonstruktionHandlung .
 
-<http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung> a rcxn:Construction ;
-    cx:hasExample <http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_Ex_A>,
-        <http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_Ex_B>,
-        <http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_Ex_C> ;
-    RDFS:comment "1 csv file with all the data from the 12th century" ;
+cx:gmh12C_PraefixverbkonstruktionHandlung a rcxn:Construction ;
+    cx:hasExample cx:gmh12C_PraefixverbkonstruktionHandlung_Ex_A,
+        cx:gmh12C_PraefixverbkonstruktionHandlung_Ex_B,
+        cx:gmh12C_PraefixverbkonstruktionHandlung_Ex_C ;
     lg:partOfLanguage lg:gmh12C ;
-    links:inheritsFrom cx:gmh12C_Präfixverbkonstruktion ;
-    rcxn:hasConstructionMeaning <http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_Meaning> ;
-    rcxn:hasMetadata <http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_MD> ;
-    rcxn:hasSlots <http://example.org/cx/gmh12C_PräfixverbkonstruktionHandlung_slots> ;
+    links:inheritsFrom cx:gmh12C_Praefixverbkonstruktion ;
+    rcxn:hasConstructionMeaning cx:gmh12C_PraefixverbkonstruktionHandlung_Meaning ;
+    rcxn:hasMetadata cx:gmh12C_PraefixverbkonstruktionHandlung_MD ;
+    rcxn:hasSlots cx:gmh12C_PraefixverbkonstruktionHandlung_slots ;
     rcxn:hasTitle "Präfixverbkonstruktion (Handlung)" .
 
 cx:gmh_æhten a rcxn:Construction ;

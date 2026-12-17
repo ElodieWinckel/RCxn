@@ -201,6 +201,13 @@ cx:eng_thing_MD a rcxn:Metadata ;
     DCTERMS:created "2026-11-03"^^xsd:date ;
     rcxn:annotator membr:Gromadsky .
 
+cx:gmh12C_PraefixverbkonstruktionHandlung_4 a rcxn:SlotObligatory ;
+    olia:hasCase olia:Accusative ;
+    olia:hasSemanticRole olia:Location,
+        olia:UndergoerMacro ;
+    rcxn:hasSlotForm cx:gmh12C_PraefixverbkonstruktionHandlung_4_Form ;
+    rcxn:hasSyntacticFunction "Accusative Object" .
+
 cx:itaStoria_RelativeTopicShiftConstruction_2_Form a rcxn:SlotForm ;
     rcxn:hasSurfaceForm "Il quale" .
 
@@ -13994,23 +14001,23 @@ cx:eng_wrath_MD a rcxn:Metadata ;
     DCTERMS:created "2026-12-07"^^xsd:date ;
     rcxn:annotator membr:Fokashchuk .
 
-cx:gmh12C_PräfixverbkonstruktionHandlung_1 a rcxn:SlotOptional ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_1 a rcxn:SlotOptional ;
     olia:hasCase olia:Nominative ;
     olia:hasSemanticRole olia:ActorMacroRole ;
-    rcxn:hasSlotForm cx:gmh12C_PräfixverbkonstruktionHandlung_1_Form ;
+    rcxn:hasSlotForm cx:gmh12C_PraefixverbkonstruktionHandlung_1_Form ;
     rcxn:hasSyntacticFunction "Subject" .
 
-cx:gmh12C_PräfixverbkonstruktionHandlung_1_Form a rcxn:SlotForm ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_1_Form a rcxn:SlotForm ;
     rcxn:hasSyntacticForm cx:gmh_NounPhrase .
 
-cx:gmh12C_PräfixverbkonstruktionHandlung_2 a rcxn:SlotObligatory ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_2 a rcxn:SlotObligatory ;
     cx:WordOrder "2nd" ;
     cx:hasTranslation "dt. 'durch'",
         "eng. 'through'" ;
-    rcxn:hasSlotForm cx:gmh12C_PräfixverbkonstruktionHandlung_2_Form ;
+    rcxn:hasSlotForm cx:gmh12C_PraefixverbkonstruktionHandlung_2_Form ;
     rcxn:hasSyntacticFunction "Verb" .
 
-cx:gmh12C_PräfixverbkonstruktionHandlung_2_Form a rcxn:SlotForm ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_2_Form a rcxn:SlotForm ;
     rcxn:hasStem cx:gmh_durh ;
     rcxn:hasSurfaceForm "dur",
         "durch",
@@ -14018,12 +14025,12 @@ cx:gmh12C_PräfixverbkonstruktionHandlung_2_Form a rcxn:SlotForm ;
         "thurh" ;
     rcxn:hasSyntacticForm cx:gmh_Prefix .
 
-cx:gmh12C_PräfixverbkonstruktionHandlung_3 a rcxn:SlotObligatory ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_3 a rcxn:SlotObligatory ;
     cx:WordOrder "3rd" ;
-    rcxn:hasSlotForm cx:gmh12C_PräfixverbkonstruktionHandlung_3_Form ;
+    rcxn:hasSlotForm cx:gmh12C_PraefixverbkonstruktionHandlung_3_Form ;
     rcxn:hasSyntacticFunction "Verb" .
 
-cx:gmh12C_PräfixverbkonstruktionHandlung_3_Form a rcxn:SlotForm ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_3_Form a rcxn:SlotForm ;
     rcxn:hasStem cx:gmh_bizen,
         cx:gmh_dringen,
         cx:gmh_gan,
@@ -14034,17 +14041,10 @@ cx:gmh12C_PräfixverbkonstruktionHandlung_3_Form a rcxn:SlotForm ;
         cx:gmh_varn,
         cx:gmh_æhten .
 
-cx:gmh12C_PräfixverbkonstruktionHandlung_4 a rcxn:SlotObligatory ;
-    olia:hasCase olia:Accusative ;
-    olia:hasSemanticRole olia:Location,
-        olia:UndergoerMacro ;
-    rcxn:hasSlotForm cx:gmh12C_PräfixverbkonstruktionHandlung_4_Form ;
-    rcxn:hasSyntacticFunction "Accusative Object" .
-
-cx:gmh12C_PräfixverbkonstruktionHandlung_4_Form a rcxn:SlotForm ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_4_Form a rcxn:SlotForm ;
     rcxn:hasSyntacticForm cx:gmh_NounPhrase .
 
-cx:gmh12C_PräfixverbkonstruktionHandlung_Ex_A a cx:Example ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_Ex_A a cx:Example ;
     cx:hasAnnotatedText "[ſi]1 [durh]2 [hiwen]3 [daz wal]4 " ;
     cx:hasGlosses "they through punched the battlefield" ;
     cx:hasText "ſi durh hiwen daz wal " ;
@@ -14052,7 +14052,7 @@ cx:gmh12C_PräfixverbkonstruktionHandlung_Ex_A a cx:Example ;
     cx:hasTransliteration "si durh hiwen daz wal" ;
     RDFS:comment "Source: Jüngere Judith: 0a,415; see https://www.linguistics.rub.de/rem/pub/texts//M119_dipl.pdf" .
 
-cx:gmh12C_PräfixverbkonstruktionHandlung_Ex_B a cx:Example ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_Ex_B a cx:Example ;
     cx:hasAnnotatedText "[ſi]1 giengen ûz unt [durh]2 [giengen]3 [div caſtel]4 brediginde vnt heilinde allen thalbin " ;
     cx:hasGlosses "they went out and through went the castle preaching and healing to all directions" ;
     cx:hasText "ſi giengen ûz unt durh giengen div caſtel brediginde vnt heilinde allen thalbin " ;
@@ -14060,71 +14060,71 @@ cx:gmh12C_PräfixverbkonstruktionHandlung_Ex_B a cx:Example ;
     cx:hasTransliteration "si giengen uz und durh giengen div castel brediginde unt heilinde allen thalbin" ;
     RDFS:comment "Source: Wien-Münchner Evangelienübersetzung: 48ba,14; see https://www.linguistics.rub.de/rem/pub/texts//M067_dipl.pdf" .
 
-cx:gmh12C_PräfixverbkonstruktionHandlung_Ex_C a cx:Example ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_Ex_C a cx:Example ;
     cx:hasAnnotatedText "got uir lazin hat in. [durch]2[ethint]3 [in]4 un̄ begrifet in" ;
     cx:hasGlosses "god left him. chase him and get him" ;
     cx:hasText "got uir lazin hat in. durchethint in un̄ begrifet in" ;
     cx:hasTranslation "'God left him. Chase him down and get him!'" ;
     RDFS:comment "Source: Trierer Interlinearversion zum Psalter: 28va,9; see https://www.linguistics.rub.de/rem/pub/texts//M188_dipl.pdf" .
 
-cx:gmh12C_PräfixverbkonstruktionHandlung_MD a rcxn:Metadata ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_MD a rcxn:Metadata ;
     DCTERMS:created "2025-12-19"^^xsd:date ;
     rcxn:annotator membr:Fuehrer .
 
-cx:gmh12C_PräfixverbkonstruktionHandlung_Meaning a rcxn:ConstructionMeaning ;
+cx:gmh12C_PraefixverbkonstruktionHandlung_Meaning a rcxn:ConstructionMeaning ;
     rcxn:hasMeaning "local-concrete, local-abstract, intensifying" .
 
-cx:gmh12C_PräfixverbkonstruktionHandlung_slots a RDF:Seq ;
-    RDF:_1 cx:gmh12C_PräfixverbkonstruktionHandlung_1 ;
-    RDF:_2 cx:gmh12C_PräfixverbkonstruktionHandlung_2 ;
-    RDF:_3 cx:gmh12C_PräfixverbkonstruktionHandlung_3 ;
-    RDF:_4 cx:gmh12C_PräfixverbkonstruktionHandlung_4 .
+cx:gmh12C_PraefixverbkonstruktionHandlung_slots a RDF:Seq ;
+    RDF:_1 cx:gmh12C_PraefixverbkonstruktionHandlung_1 ;
+    RDF:_2 cx:gmh12C_PraefixverbkonstruktionHandlung_2 ;
+    RDF:_3 cx:gmh12C_PraefixverbkonstruktionHandlung_3 ;
+    RDF:_4 cx:gmh12C_PreafixverbkonstruktionHandlung_4 .
 
-cx:gmh12C_PräfixverbkonstruktionTätigkeit_1 a rcxn:SlotObligatory ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_1 a rcxn:SlotObligatory ;
     cx:WordOrder "1st" ;
-    cx:hasIndex cx:gmh12C_PräfixverbkonstruktionTätigkeit_1_Index ;
+    cx:hasIndex cx:gmh12C_PraefixverbkonstruktionTaetigkeit_1_Index ;
     cx:hasTranslation "'I'" ;
     olia:hasCase olia:Nominative ;
     olia:hasSemanticRole olia:ActorMacroRole ;
-    rcxn:hasSlotForm cx:gmh12C_PräfixverbkonstruktionTätigkeit_1_Form ;
+    rcxn:hasSlotForm cx:gmh12C_PraefixverbkonstruktionTaetigkeit_1_Form ;
     rcxn:hasSyntacticFunction "Subject" .
 
-cx:gmh12C_PräfixverbkonstruktionTätigkeit_1_Form a rcxn:SlotForm ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_1_Form a rcxn:SlotForm ;
     rcxn:hasStem cx:gmh_ich .
 
-cx:gmh12C_PräfixverbkonstruktionTätigkeit_1_Index a cx:Individual ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_1_Index a cx:Individual ;
     olia:hasAnimacy olia:Animate ;
     olia:hasNumber olia:Singular .
 
-cx:gmh12C_PräfixverbkonstruktionTätigkeit_2 a rcxn:SlotObligatory ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_2 a rcxn:SlotObligatory ;
     cx:WordOrder "2nd" ;
     cx:hasTranslation "dt. 'durch'",
         "eng. 'through'" ;
-    rcxn:hasSlotForm cx:gmh12C_PräfixverbkonstruktionTätigkeit_2_Form ;
+    rcxn:hasSlotForm cx:gmh12C_PraefixverbkonstruktionTaetigkeit_2_Form ;
     rcxn:hasSyntacticFunction "Verb" .
 
-cx:gmh12C_PräfixverbkonstruktionTätigkeit_2_Form a rcxn:SlotForm ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_2_Form a rcxn:SlotForm ;
     rcxn:hasSurfaceForm "durc" .
 
-cx:gmh12C_PräfixverbkonstruktionTätigkeit_3 a rcxn:SlotObligatory ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_3 a rcxn:SlotObligatory ;
     cx:WordOrder "3rd" ;
-    cx:hasIndex cx:gmh12C_PräfixverbkonstruktionTätigkeit_3_Index ;
+    cx:hasIndex cx:gmh12C_PraefixverbkonstruktionTaetigkeit_3_Index ;
     cx:hasTranslation "'to go'" ;
-    rcxn:hasSlotForm cx:gmh12C_PräfixverbkonstruktionTätigkeit_3_Form ;
+    rcxn:hasSlotForm cx:gmh12C_PraefixverbkonstruktionTaetigkeit_3_Form ;
     rcxn:hasSyntacticFunction "Verb" .
 
-cx:gmh12C_PräfixverbkonstruktionTätigkeit_3_Form a rcxn:SlotForm ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_3_Form a rcxn:SlotForm ;
     rcxn:hasStem cx:gmh_gan ;
     rcxn:hasSurfaceForm "ginc" .
 
-cx:gmh12C_PräfixverbkonstruktionTätigkeit_3_Index a cx:Event ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_3_Index a cx:Event ;
     cx:hasPerson cx:first ;
     olia:hasModality olia:IndicativeVerb ;
     olia:hasNumber olia:Singular ;
     olia:hasTense olia:Past ;
     olia:hasVoice olia:ActiveVoice .
 
-cx:gmh12C_PräfixverbkonstruktionTätigkeit_Ex_A a cx:Example ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_Ex_A a cx:Example ;
     cx:hasAnnotatedText "[ich]1 [durc]2 [ginc]3 in miner unſculde hercē mineſ in mitten huſeſ mineſ [TP h/55va,6]" ;
     cx:hasGlosses "I through went in my innocence heart's mine in middle house's mine" ;
     cx:hasText "ich durc ginc in miner unſculde hercē mineſ in mitten huſeſ mineſ [TP h/55va,6]" ;
@@ -14132,84 +14132,84 @@ cx:gmh12C_PräfixverbkonstruktionTätigkeit_Ex_A a cx:Example ;
     cx:hasTransliteration "ich durc ginc in miner unschulde herce mines in mitten huses mines" ;
     RDFS:comment "Source: Trierer Interlinearversion zum Psalter: 55va,6; see https://www.linguistics.rub.de/rem/pub/texts//M188_dipl.pdf" .
 
-cx:gmh12C_PräfixverbkonstruktionTätigkeit_MD a rcxn:Metadata ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_MD a rcxn:Metadata ;
     DCTERMS:created "2025-12-19"^^xsd:date ;
     rcxn:annotator membr:Fuehrer .
 
-cx:gmh12C_PräfixverbkonstruktionTätigkeit_Meaning a rcxn:ConstructionMeaning ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_Meaning a rcxn:ConstructionMeaning ;
     rcxn:hasMeaning "local-concrete" .
 
-cx:gmh12C_PräfixverbkonstruktionTätigkeit_slots a RDF:Seq ;
-    RDF:_1 cx:gmh12C_PräfixverbkonstruktionTätigkeit_1 ;
-    RDF:_2 cx:gmh12C_PräfixverbkonstruktionTätigkeit_2 ;
-    RDF:_3 cx:gmh12C_PräfixverbkonstruktionTätigkeit_3 .
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit_slots a RDF:Seq ;
+    RDF:_1 cx:gmh12C_PraefixverbkonstruktionTaetigkeit_1 ;
+    RDF:_2 cx:gmh12C_PraefixverbkonstruktionTaetigkeit_2 ;
+    RDF:_3 cx:gmh12C_PraefixverbkonstruktionTaetigkeit_3 .
 
-cx:gmh12C_Präfixverbkonstruktion_MD a rcxn:Metadata ;
+cx:gmh12C_Praefixverbkonstruktion_MD a rcxn:Metadata ;
     DCTERMS:created "2025-12-19"^^xsd:date ;
     rcxn:annotator membr:Fuehrer .
 
-cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_1 a rcxn:SlotObligatory ;
+cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_1 a rcxn:SlotObligatory ;
     cx:WordOrder "1st" ;
     olia:hasSemanticRole olia:ActorMacroRole ;
-    rcxn:hasSlotForm cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_1_Form ;
+    rcxn:hasSlotForm cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_1_Form ;
     rcxn:hasSyntacticFunction "Subject" .
 
-cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_1_Form a rcxn:SlotForm ;
+cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_1_Form a rcxn:SlotForm ;
     rcxn:hasSyntacticForm cx:gmh_NounPhrase .
 
-cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_2 a rcxn:SlotObligatory ;
+cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_2 a rcxn:SlotObligatory ;
     cx:WordOrder "2nd" ;
     cx:hasTranslation "dt. 'durch'",
         "eng. 'through'" ;
-    rcxn:hasSlotForm cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_2_Form ;
+    rcxn:hasSlotForm cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_2_Form ;
     rcxn:hasSyntacticFunction "Verb" .
 
-cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_2_Form a rcxn:SlotForm ;
+cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_2_Form a rcxn:SlotForm ;
     rcxn:hasStem cx:gmh_durh ;
     rcxn:hasSurfaceForm "durch" ;
     rcxn:hasSyntacticForm cx:gmh_Prefix .
 
-cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_3 a rcxn:SlotObligatory ;
+cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_3 a rcxn:SlotObligatory ;
     cx:WordOrder "3rd" ;
     cx:hasTranslation "'to break'",
         "'to drive'" ;
-    rcxn:hasSlotForm cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_3_Form ;
+    rcxn:hasSlotForm cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_3_Form ;
     rcxn:hasSyntacticFunction "Verb" .
 
-cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_3_Form a rcxn:SlotForm ;
+cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_3_Form a rcxn:SlotForm ;
     rcxn:hasStem cx:gmh_brechen,
         cx:gmh_varn ;
     rcxn:hasSyntacticForm cx:gmh_Verb .
 
-cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_4 a rcxn:SlotObligatory ;
+cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_4 a rcxn:SlotObligatory ;
     cx:WordOrder "4th" ;
     cx:hasTranslation "'into the earth'",
         "'into the fighting hordes'",
         "'through fire and water'" ;
     olia:hasSemanticRole olia:DirectionRole ;
-    rcxn:hasSlotForm cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_4_Form ;
+    rcxn:hasSlotForm cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_4_Form ;
     rcxn:hasSyntacticFunction "Adverbial" .
 
-cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_4_Form a rcxn:SlotForm ;
+cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_4_Form a rcxn:SlotForm ;
     rcxn:hasSurfaceForm "durch daz fur un̄ daz wazer",
         "in die erdᵉn",
         "indi ſcar " .
 
-cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_Ex_A a cx:Example ;
+cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_Ex_A a cx:Example ;
     cx:hasAnnotatedText "[Wir]1 [durch]2 [furen]3 [durch daz fur un̄ daz wazer]4 " ;
     cx:hasGlosses "we through went through the fire and the water" ;
     cx:hasText "Wir durch furen durch daz fur un̄ daz wazer " ;
     cx:hasTranslation "'we went through fire and water'" ;
     RDFS:comment "Source: Trierer Interlinearversion zum Psalter: 23ra, 6; see https://www.linguistics.rub.de/rem/pub/texts//M188_dipl.pdf" .
 
-cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_Ex_B a cx:Example ;
+cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_Ex_B a cx:Example ;
     cx:hasAnnotatedText "[zunge ire]1 [durch]2 [fur]3 [in die erdᵉn]4" ;
     cx:hasGlosses "tongue their through went in the earth" ;
     cx:hasText "zunge ire durch fur in die erdᵉn" ;
     cx:hasTranslation "'their tongue went into the ground'" ;
     RDFS:comment "Source: Trierer Interlinearversion zum Psalter: 30va, 11; see https://www.linguistics.rub.de/rem/pub/texts//M188_dipl.pdf" .
 
-cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_Ex_C a cx:Example ;
+cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_Ex_C a cx:Example ;
     cx:hasAnnotatedText "[er]1 [durch]2 [prach]3 [indi ſcar]4" ;
     cx:hasGlosses "he through broke into the hordes" ;
     cx:hasText "er durch prach indi ſcar" ;
@@ -14217,32 +14217,32 @@ cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_Ex_C a cx:Example ;
     cx:hasTransliteration "er durch prach indi scar" ;
     RDFS:comment "Source: Kaiserchronik A [V]: 0a, 7074; see https://www.linguistics.rub.de/rem/pub/texts//M121Y_dipl.pdf" .
 
-cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_MD a rcxn:Metadata ;
+cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_MD a rcxn:Metadata ;
     DCTERMS:created "2025-12-19"^^xsd:date ;
     rcxn:annotator membr:Fuehrer .
 
-cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_Meaning a rcxn:ConstructionMeaning ;
+cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_Meaning a rcxn:ConstructionMeaning ;
     rcxn:hasMeaning "local-concrete" .
 
-cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_slots a RDF:Seq ;
-    RDF:_1 cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_1 ;
-    RDF:_2 cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_2 ;
-    RDF:_3 cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_3 ;
-    RDF:_4 cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_4 .
+cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_slots a RDF:Seq ;
+    RDF:_1 cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_1 ;
+    RDF:_2 cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_2 ;
+    RDF:_3 cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_3 ;
+    RDF:_4 cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_4 .
 
 cx:gmh_Verb a rcxn:Construction ;
     lg:partOfLanguage lg:gmh ;
-    links:elementOf cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit ;
+    links:elementOf cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit ;
     rcxn:hasTitle "Verb" .
 
 cx:gmh_bizen a rcxn:Construction ;
     lg:partOfLanguage lg:gmh ;
-    links:elementOf cx:gmh12C_PräfixverbkonstruktionHandlung ;
+    links:elementOf cx:gmh12C_PraefixverbkonstruktionHandlung ;
     rcxn:hasTitle "bîzen" .
 
 cx:gmh_brechen a rcxn:Construction ;
     lg:partOfLanguage lg:gmh ;
-    links:elementOf cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit ;
+    links:elementOf cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit ;
     rcxn:hasConstructionMeaning cx:gmh_brechen_Meaning ;
     rcxn:hasTitle "brëchen" .
 
@@ -14251,7 +14251,7 @@ cx:gmh_brechen_Meaning a rcxn:ConstructionMeaning ;
 
 cx:gmh_dringen a rcxn:Construction ;
     lg:partOfLanguage lg:gmh ;
-    links:elementOf cx:gmh12C_PräfixverbkonstruktionHandlung ;
+    links:elementOf cx:gmh12C_PraefixverbkonstruktionHandlung ;
     rcxn:hasTitle "dringen" .
 
 cx:gmh_durh_Meaning a rcxn:ConstructionMeaning ;
@@ -14260,12 +14260,12 @@ cx:gmh_durh_Meaning a rcxn:ConstructionMeaning ;
 
 cx:gmh_houwen a rcxn:Construction ;
     lg:partOfLanguage lg:gmh ;
-    links:elementOf cx:gmh12C_PräfixverbkonstruktionHandlung ;
+    links:elementOf cx:gmh12C_PraefixverbkonstruktionHandlung ;
     rcxn:hasTitle "houwen" .
 
 cx:gmh_ich a rcxn:Construction ;
     lg:partOfLanguage lg:gmh ;
-    links:elementOf cx:gmh12C_PräfixverbkonstruktionTätigkeit ;
+    links:elementOf cx:gmh12C_PraefixverbkonstruktionTaetigkeit ;
     rcxn:hasConstructionMeaning cx:gmh_ich_Meaning ;
     rcxn:hasTitle "ich" .
 
@@ -14274,17 +14274,17 @@ cx:gmh_ich_Meaning a rcxn:ConstructionMeaning ;
 
 cx:gmh_leiten a rcxn:Construction ;
     lg:partOfLanguage lg:gmh ;
-    links:elementOf cx:gmh12C_PräfixverbkonstruktionHandlung ;
+    links:elementOf cx:gmh12C_PraefixverbkonstruktionHandlung ;
     rcxn:hasTitle "leiten" .
 
 cx:gmh_riten a rcxn:Construction ;
     lg:partOfLanguage lg:gmh ;
-    links:elementOf cx:gmh12C_PräfixverbkonstruktionHandlung ;
+    links:elementOf cx:gmh12C_PraefixverbkonstruktionHandlung ;
     rcxn:hasTitle "rîten" .
 
 cx:gmh_stechen a rcxn:Construction ;
     lg:partOfLanguage lg:gmh ;
-    links:elementOf cx:gmh12C_PräfixverbkonstruktionHandlung ;
+    links:elementOf cx:gmh12C_PraefixverbkonstruktionHandlung ;
     rcxn:hasTitle "stëchen" .
 
 cx:gmh_varn_Meaning a rcxn:ConstructionMeaning ;
@@ -14292,7 +14292,7 @@ cx:gmh_varn_Meaning a rcxn:ConstructionMeaning ;
 
 cx:gmh_æhten a rcxn:Construction ;
     lg:partOfLanguage lg:gmh ;
-    links:elementOf cx:gmh12C_PräfixverbkonstruktionHandlung ;
+    links:elementOf cx:gmh12C_PraefixverbkonstruktionHandlung ;
     rcxn:hasTitle "æhten" .
 
 cx:hat_InvariableSyntacticMorpheme a rcxn:Construction ;
@@ -24299,27 +24299,27 @@ cx:eng_view a rcxn:Construction ;
 
 cx:gmh_Prefix a rcxn:Construction ;
     lg:partOfLanguage lg:gmh ;
-    links:elementOf cx:gmh12C_PräfixverbkonstruktionHandlung,
-        cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit ;
+    links:elementOf cx:gmh12C_PraefixverbkonstruktionHandlung,
+        cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit ;
     rcxn:hasTitle "Prefix" .
 
 cx:gmh_durh a rcxn:Construction ;
     lg:partOfLanguage lg:gmh ;
-    links:elementOf cx:gmh12C_PräfixverbkonstruktionHandlung,
-        cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit ;
+    links:elementOf cx:gmh12C_PraefixverbkonstruktionHandlung,
+        cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit ;
     rcxn:hasConstructionMeaning cx:gmh_durh_Meaning ;
     rcxn:hasTitle "durh" .
 
 cx:gmh_gan a rcxn:Construction ;
     lg:partOfLanguage lg:gmh ;
-    links:elementOf cx:gmh12C_PräfixverbkonstruktionHandlung,
-        cx:gmh12C_PräfixverbkonstruktionTätigkeit ;
+    links:elementOf cx:gmh12C_PraefixverbkonstruktionHandlung,
+        cx:gmh12C_PraefixverbkonstruktionTaetigkeit ;
     rcxn:hasTitle "gân" .
 
 cx:gmh_varn a rcxn:Construction ;
     lg:partOfLanguage lg:gmh ;
-    links:elementOf cx:gmh12C_PräfixverbkonstruktionHandlung,
-        cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit ;
+    links:elementOf cx:gmh12C_PraefixverbkonstruktionHandlung,
+        cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit ;
     rcxn:hasConstructionMeaning cx:gmh_varn_Meaning ;
     rcxn:hasTitle "varn" .
 
@@ -24416,28 +24416,28 @@ cx:eng_ditransitive_construction_obj_inf a rcxn:Construction ;
     rcxn:hasSlots cx:eng_ditransitive_construction_obj_inf_slots ;
     rcxn:hasTitle "Ditransitive Construction (Obj: INF)" .
 
-cx:gmh12C_Präfixverbkonstruktion a rcxn:Construction ;
+cx:gmh12C_Praefixverbkonstruktion a rcxn:Construction ;
     lg:partOfLanguage lg:gmh12C ;
-    links:inheritedBy cx:gmh12C_PräfixverbkonstruktionHandlung,
-        cx:gmh12C_PräfixverbkonstruktionTätigkeit,
-        cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit ;
-    rcxn:hasMetadata cx:gmh12C_Präfixverbkonstruktion_MD ;
+    links:inheritedBy cx:gmh12C_PraefixverbkonstruktionHandlung,
+        cx:gmh12C_PraefixverbkonstruktionTaetigkeit,
+        cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit ;
+    rcxn:hasMetadata cx:gmh12C_Praefixverbkonstruktion_MD ;
     rcxn:hasTitle "Präfixverbkonstruktion" .
 
-cx:gmh12C_PräfixverbkonstruktionTätigkeit a rcxn:Construction ;
-    cx:hasExample cx:gmh12C_PräfixverbkonstruktionTätigkeit_Ex_A ;
+cx:gmh12C_PraefixverbkonstruktionTaetigkeit a rcxn:Construction ;
+    cx:hasExample cx:gmh12C_PraefixverbkonstruktionTaetigkeit_Ex_A ;
     RDFS:comment "1 csv file with all the data from the 12th century" ;
     lg:partOfLanguage lg:gmh12C ;
-    links:inheritsFrom cx:gmh12C_Präfixverbkonstruktion ;
-    rcxn:hasConstructionMeaning cx:gmh12C_PräfixverbkonstruktionTätigkeit_Meaning ;
-    rcxn:hasMetadata cx:gmh12C_PräfixverbkonstruktionTätigkeit_MD ;
-    rcxn:hasSlots cx:gmh12C_PräfixverbkonstruktionTätigkeit_slots ;
+    links:inheritsFrom cx:gmh12C_Praefixverbkonstruktion ;
+    rcxn:hasConstructionMeaning cx:gmh12C_PraefixverbkonstruktionTaetigkeit_Meaning ;
+    rcxn:hasMetadata cx:gmh12C_PraefixverbkonstruktionTaetigkeit_MD ;
+    rcxn:hasSlots cx:gmh12C_PraefixverbkonstruktionTaetigkeit_slots ;
     rcxn:hasTitle "Präfixverbkonstruktion (Tätigkeit)" .
 
 cx:gmh_NounPhrase a rcxn:Construction ;
     lg:partOfLanguage lg:gmh ;
-    links:elementOf cx:gmh12C_PräfixverbkonstruktionHandlung,
-        cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit ;
+    links:elementOf cx:gmh12C_PraefixverbkonstruktionHandlung,
+        cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit ;
     rcxn:hasTitle "Noun Phrase" .
 
 cx:itaStoria_RelativeTopicShiftConstruction_1_Form a rcxn:SlotForm ;
@@ -29341,16 +29341,16 @@ cx:eng_ditransitive_construction_obj_np a rcxn:Construction ;
     rcxn:hasSlots cx:eng_ditransitive_construction_obj_np_slots ;
     rcxn:hasTitle "Ditransitive Construction (Obj: NP)" .
 
-cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit a rcxn:Construction ;
-    cx:hasExample cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_Ex_A,
-        cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_Ex_B,
-        cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_Ex_C ;
+cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit a rcxn:Construction ;
+    cx:hasExample cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_Ex_A,
+        cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_Ex_B,
+        cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_Ex_C ;
     RDFS:comment "1 csv file with all the data from the 12th century" ;
     lg:partOfLanguage lg:gmh12C ;
-    links:inheritsFrom cx:gmh12C_Präfixverbkonstruktion ;
-    rcxn:hasConstructionMeaning cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_Meaning ;
-    rcxn:hasMetadata cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_MD ;
-    rcxn:hasSlots cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit_slots ;
+    links:inheritsFrom cx:gmh12C_Praefixverbkonstruktion ;
+    rcxn:hasConstructionMeaning cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_Meaning ;
+    rcxn:hasMetadata cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_MD ;
+    rcxn:hasSlots cx:gmh12C_PraefixverbkonstruktionlokalistischeTaetigkeit_slots ;
     rcxn:hasTitle "Präfixverbkonstruktion (lokalistische Tätigkeit)" .
 
 cx:pol_odpowiedźnaPLUSACC a rcxn:Construction ;
@@ -29891,16 +29891,15 @@ cx:engEME_TheFVIconstruction a rcxn:Construction ;
     rcxn:hasSlots cx:engEME_TheFVIconstruction_slots ;
     rcxn:hasTitle "The FVI construction" .
 
-cx:gmh12C_PräfixverbkonstruktionHandlung a rcxn:Construction ;
-    cx:hasExample cx:gmh12C_PräfixverbkonstruktionHandlung_Ex_A,
-        cx:gmh12C_PräfixverbkonstruktionHandlung_Ex_B,
-        cx:gmh12C_PräfixverbkonstruktionHandlung_Ex_C ;
-    RDFS:comment "1 csv file with all the data from the 12th century" ;
+cx:gmh12C_PraefixverbkonstruktionHandlung a rcxn:Construction ;
+    cx:hasExample cx:gmh12C_PraefixverbkonstruktionHandlung_Ex_A,
+        cx:gmh12C_PraefixverbkonstruktionHandlung_Ex_B,
+        cx:gmh12C_PraefixverbkonstruktionHandlung_Ex_C ;
     lg:partOfLanguage lg:gmh12C ;
-    links:inheritsFrom cx:gmh12C_Präfixverbkonstruktion ;
-    rcxn:hasConstructionMeaning cx:gmh12C_PräfixverbkonstruktionHandlung_Meaning ;
-    rcxn:hasMetadata cx:gmh12C_PräfixverbkonstruktionHandlung_MD ;
-    rcxn:hasSlots cx:gmh12C_PräfixverbkonstruktionHandlung_slots ;
+    links:inheritsFrom cx:gmh12C_Praefixverbkonstruktion ;
+    rcxn:hasConstructionMeaning cx:gmh12C_PraefixverbkonstruktionHandlung_Meaning ;
+    rcxn:hasMetadata cx:gmh12C_PraefixverbkonstruktionHandlung_MD ;
+    rcxn:hasSlots cx:gmh12C_PraefixverbkonstruktionHandlung_slots ;
     rcxn:hasTitle "Präfixverbkonstruktion (Handlung)" .
 
 cx:deu_XanY a rcxn:Construction ;
