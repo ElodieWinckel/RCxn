@@ -375,7 +375,6 @@ def project_list_view():
 def custom_list_view():
     constructions = []
 
-    # SPARQL queries to get the title for each construction
     query_nongesture = """
     PREFIX rcxn: <https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/rcxn#>
     PREFIX lg: <https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/lg#>
@@ -421,6 +420,13 @@ def custom_list_view():
         variety = str(next(ont.objects(subject=variety_uri, predicate=RDFS.label), ""))
         macrolanguage_uri = get_macrolanguage(variety_uri, ont, lg.isVarietyOf)
         macrolanguage_label = str(next(ont.objects(subject=macrolanguage_uri, predicate=RDFS.label), ""))
+        # Prepare list of supervisors
+        supervisor_list = []
+        for supervisor in g.subjects(predicate=rsrch.supervisor, object=row.rq):
+            supervisor_familyname = str(g.value(supervisor, FOAF.familyName))
+            supervisor_givenname = str(g.value(supervisor, FOAF.givenName))
+            supervisor_list.append(f"{supervisor_givenname} {supervisor_familyname}")
+        supervisor_string = " & ".join(supervisor_list)
 
         # Append construction details as dictionary
         constructions.append({
@@ -432,6 +438,7 @@ def custom_list_view():
             'rq': rq,
             'annotator_familyname': annotator_familyname,
             'annotator_givenname': annotator_givenname,
+            'supervisors': supervisor_string,
         })
 
     for row in results_gesture:

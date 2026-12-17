@@ -310,6 +310,7 @@ def create_abox_from_submissions():
     add_supervisor("Evert", "Badawi")
     add_supervisor("Evert", "Patel")
     add_supervisor("Evert", "Iabdounane")
+    add_supervisor("Evert", "Keßler")
 
     add_member("Fesenmeier",
                "Ludwig",
@@ -342,6 +343,7 @@ def create_abox_from_submissions():
                "Silke",
                "https://www.cxg.phil.fau.eu/faudir/prof-dr-silke-jansen/")
     add_supervisor("Jansen", "Benito Fernández")
+    add_supervisor("Jansen", "Legouté")
 
     add_member("Krauß",
                "Patrick",
@@ -358,12 +360,19 @@ def create_abox_from_submissions():
     add_supervisor("Piske", "Kligge")
     add_supervisor("Piske", "Rastegar")
 
+    add_member("Schallert",
+               "Oliver",
+               "https://www.germanistik.phil.fau.de/faudir/prof-dr-oliver-schallert/")
+    add_supervisor("Schallert", "Hutta")
+
     add_member("Sommerer",
                "Lotte",
                "https://www.cxg.phil.fau.eu/faudir/prof-dr-lotte-sommerer/")
     add_supervisor("Sommerer", "Tzimas")
     add_supervisor("Sommerer", "Montevecchio")
     add_supervisor("Sommerer", "Stampfer")
+    add_supervisor("Sommerer", "Khanoub")
+    add_supervisor("Sommerer", "Schmechel")
 
     add_member("Uhrig",
                "Peter",
@@ -373,6 +382,8 @@ def create_abox_from_submissions():
     add_supervisor("Uhrig", "Immertreu")
     add_supervisor("Uhrig", "Iabdounane")
     add_supervisor("Uhrig", "Fokashchuk")
+    add_supervisor("Uhrig", "Rohwedder")
+    add_supervisor("Uhrig", "Senger")
 
     ####################################################
     # Make useful inferences (e.g., for mirror links)
@@ -427,6 +438,11 @@ def create_abox_from_submissions():
     # If study A is relevant for construction B, then construction B is based on study A
     for subj, obj in g.subject_objects(evid.relevantFor):
         g.add((obj, evid.basedOnStudy, subj))
+
+    # If X is a supervisor of project A and project B is a subproject of project A, then X is a supervisor of project B
+    for project, subproject in g.subject_objects(predicate=rsrch.hasResearchQuestion):
+        for supervisor_iri in g.subjects(predicate=rsrch.supervisor, object=project):
+            g.add((supervisor_iri, rsrch.supervisor, subproject))
 
     ##################################################################################
     # Distinguish between the IRI that belong to cx.ttl, membr.ttl and references.ttl
