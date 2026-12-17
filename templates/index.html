@@ -67,40 +67,87 @@
 
         /* CTA section */
         .cta {
-            padding: 20px 0;
-            text-align: center;
+            padding: 20px 40px 40px 40px;
             display: flex;
-            justify-content: center;
+            flex-direction: column;
             align-items: center;
-            min-height: auto;
+            gap: 20px;
         }
 
+        /* Main button */
         .cta-button {
-        background-color: #003366;
-        color: white;
-        padding: 35px 80px;
-        border: none;
-        border-radius: 10px;
-        cursor: pointer;
-        font-weight: bold;
-        display: inline-block;
-        text-align: center;
-    }
+            background-color: #003366;
+            color: white;
+            padding: 35px 80px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: bold;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+        }
 
-    .cta-button .line1 {
-        display: block;
-        font-size: 26px;
-    }
+        .cta-button .line1 {
+            display: block;
+            font-size: 26px;
+        }
 
-    .cta-button .line2 {
-        display: block;
-        font-size: 40px;
-        margin-top: 5px;
-    }
+        .cta-button .line2 {
+            display: block;
+            font-size: 40px;
+            margin-top: 5px;
+        }
 
-    .cta-button:hover {
-        background-color: #00509e;
-    }
+        /* Secondary buttons */
+        .cta-secondary {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .cta-secondary-button {
+            background-color: #f2a900;
+            color: #003366;
+            padding: 18px 30px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            background-color: #00509e;
+        }
+
+        .cta-secondary-button:hover {
+            background-color: #ffc933;
+        }
+
+        /* Responsive layout */
+        @media (max-width: 600px) {
+            .cta-secondary {
+                flex-direction: column;
+                width: 100%;
+                align-items: center;
+            }
+
+            .cta-secondary-button {
+                width: 80%;
+            }
+
+            .cta-button {
+                padding: 25px 30px;
+            }
+
+            .cta-button .line2 {
+                font-size: 28px;
+            }
+        }
 
         /* Footer */
         .footer {
@@ -126,9 +173,7 @@
 
     <!-- Top bar -->
     <div class="topbar">
-        <a href="{{ url_for('app_form.online_form') }}">Submit a construction</a>
-        <a href="{{ url_for('app_compcon.list_view') }}">Comparative concepts</a>
-        <a href="https://www.cxg.phil.fau.eu/">Dimensions of Constructional Space</a>
+        <a href="https://www.cxg.phil.fau.eu/">RTG Dimensions of Constructional Space</a>
     </div>
 
 
@@ -142,7 +187,7 @@
     <div class="intro">
         <p>
             We developed the <b>Research Constructicon</b> as a web application that allows visitors to browse the
-            database that our young researchers in the Research Training Group of the
+            database that our young researchers in the Research Training Group
             <a href="https://www.cxg.phil.fau.eu/">Dimensions of Constructional Space</a> at FAU Erlangen-Nürnberg
             contributed to. Rooted in the framework of <b>Construction Grammar</b>, this new tool illustrates how
             we can represent constructions, their formal and semantic properties and connect them to the corpus data,
@@ -154,11 +199,28 @@
 
     <!-- CTA -->
     <div class="cta">
-        <button class="cta-button"
-                onclick="window.location.href='{{ url_for('app_entries.list_view') }}'">
+
+        <!-- Main button -->
+        <a href="{{ url_for('app_entries.list_view') }}" class="cta-button">
             <span class="line1">Enter the</span>
             <span class="line2">Research Constructicon</span>
-        </button>
+        </a>
+
+        <!-- Secondary buttons -->
+        <div class="cta-secondary">
+
+            <a href="{{ url_for('app_form.online_form') }}"
+               class="cta-secondary-button">
+                Submit a construction
+            </a>
+
+            <a href="{{ url_for('app_compcon.list_view') }}"
+               class="cta-secondary-button">
+                List of Comparative Concepts
+            </a>
+
+        </div>
+
     </div>
 
     <!-- More text -->
@@ -197,3 +259,4 @@
     </div>
 
     {% endblock %}
+
