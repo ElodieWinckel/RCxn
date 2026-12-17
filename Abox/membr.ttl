@@ -45,7 +45,13 @@ membr:Boos a FOAF:Person ;
 membr:Dabrowska a FOAF:Person ;
     FOAF:familyName "Dąbrowska" ;
     FOAF:givenName "Ewa" ;
-    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-ewa-dabrowska/> .
+    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-ewa-dabrowska/> ;
+    rsrch:supervisor membr:Project_BenitoFernandez,
+        membr:Project_Boos,
+        membr:Project_FernandezSantos,
+        membr:Project_Gromadsky,
+        membr:Project_Kligge,
+        membr:Project_Ramezani .
 
 <https://bdlweb.phil.uni-erlangen.de/RCxn/Abox/membr#Dell'Erba> a FOAF:Person ;
     FOAF:currentProject <https://bdlweb.phil.uni-erlangen.de/RCxn/Abox/membr#Project_Dell'Erba> ;
@@ -56,12 +62,19 @@ membr:Dabrowska a FOAF:Person ;
 membr:Edzard a FOAF:Person ;
     FOAF:familyName "Edzard" ;
     FOAF:givenName "Lutz" ;
-    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-lutz-edzard/> .
+    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-lutz-edzard/> ;
+    rsrch:supervisor membr:Project_Alhabyan,
+        membr:Project_Bayer,
+        membr:Project_Makhanina,
+        membr:Project_Rastegar .
 
 membr:Evert a FOAF:Person ;
     FOAF:familyName "Evert" ;
     FOAF:givenName "Stephanie" ;
-    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-stephanie-evert/> .
+    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-stephanie-evert/> ;
+    rsrch:supervisor membr:Project_Badawi,
+        membr:Project_Iabdounane,
+        membr:Project_Patel .
 
 membr:FernandezSantos a FOAF:Person ;
     FOAF:currentProject membr:Project_FernandezSantos ;
@@ -72,7 +85,10 @@ membr:FernandezSantos a FOAF:Person ;
 membr:Fesenmeier a FOAF:Person ;
     FOAF:familyName "Fesenmeier" ;
     FOAF:givenName "Ludwig" ;
-    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-ludwig-fesenmeier/> .
+    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-ludwig-fesenmeier/> ;
+    rsrch:supervisor <https://bdlweb.phil.uni-erlangen.de/RCxn/Abox/membr#Project_Dell'Erba>,
+        membr:Project_Fuehrer,
+        membr:Project_Trombetta .
 
 membr:Fokashchuk a FOAF:Person ;
     FOAF:currentProject membr:Project_Fokashchuk ;
@@ -98,12 +114,24 @@ membr:Gromadsky a FOAF:Person ;
 membr:Habermann a FOAF:Person ;
     FOAF:familyName "Habermann" ;
     FOAF:givenName "Mechthild" ;
-    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-mechthild-habermann/> .
+    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-mechthild-habermann/> ;
+    rsrch:supervisor membr:Project_Fokashchuk,
+        membr:Project_Fuehrer,
+        membr:Project_Hutta,
+        membr:Project_Trombetta,
+        membr:Project_Weigelt .
 
 membr:Herbst a FOAF:Person ;
     FOAF:familyName "Herbst" ;
     FOAF:givenName "Thomas" ;
-    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-thomas-herbst/> .
+    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-thomas-herbst/> ;
+    rsrch:supervisor membr:Project_Alhabyan,
+        membr:Project_Badawi,
+        membr:Project_Bayer,
+        membr:Project_Kashigin,
+        membr:Project_Kissane,
+        membr:Project_Patel,
+        membr:Project_Stampfer .
 
 membr:Hutta a FOAF:Person ;
     FOAF:currentProject membr:Project_Hutta,
@@ -127,7 +155,8 @@ membr:Immertreu a FOAF:Person ;
 membr:Jansen a FOAF:Person ;
     FOAF:familyName "Jansen" ;
     FOAF:givenName "Silke" ;
-    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-silke-jansen/> .
+    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-silke-jansen/> ;
+    rsrch:supervisor membr:Project_BenitoFernandez .
 
 membr:Kashigin a FOAF:Person ;
     FOAF:currentProject membr:Project_Kashigin ;
@@ -170,7 +199,10 @@ membr:Kligge a FOAF:Person ;
 membr:Krauss a FOAF:Person ;
     FOAF:familyName "Krauß" ;
     FOAF:givenName "Patrick" ;
-    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/pd-dr-habil-patrick-krauss/> .
+    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/pd-dr-habil-patrick-krauss/> ;
+    rsrch:supervisor membr:Project_Immertreu,
+        membr:Project_Kissane,
+        membr:Project_Ramezani .
 
 membr:Lee a FOAF:Person ;
     FOAF:currentProject membr:Project_Lee ;
@@ -212,7 +244,11 @@ membr:Petrenko a FOAF:Person ;
 membr:Piske a FOAF:Person ;
     FOAF:familyName "Piske" ;
     FOAF:givenName "Thorsten" ;
-    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-thorsten-piske/> .
+    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-thorsten-piske/> ;
+    rsrch:supervisor <https://bdlweb.phil.uni-erlangen.de/RCxn/Abox/membr#Project_Dell'Erba>,
+        membr:Project_Kligge,
+        membr:Project_Makhanina,
+        membr:Project_Rastegar .
 
 membr:Prela a FOAF:Person ;
     FOAF:currentProject membr:Project_Prela ;
@@ -691,7 +727,10 @@ membr:Senger a FOAF:Person ;
 membr:Sommerer a FOAF:Person ;
     FOAF:familyName "Sommerer" ;
     FOAF:givenName "Lotte" ;
-    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-lotte-sommerer/> .
+    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-lotte-sommerer/> ;
+    rsrch:supervisor membr:Project_Montevecchio,
+        membr:Project_Stampfer,
+        membr:Project_Tzimas .
 
 membr:Stampfer a FOAF:Person ;
     FOAF:currentProject membr:Project_Stampfer ;
@@ -714,7 +753,12 @@ membr:Tzimas a FOAF:Person ;
 membr:Uhrig a FOAF:Person ;
     FOAF:familyName "Uhrig" ;
     FOAF:givenName "Peter" ;
-    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-peter-uhrig/> .
+    FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/prof-dr-peter-uhrig/> ;
+    rsrch:supervisor membr:Project_Fokashchuk,
+        membr:Project_Gromadsky,
+        membr:Project_Iabdounane,
+        membr:Project_Immertreu,
+        membr:Project_Petrenko .
 
 membr:Weigelt a FOAF:Person ;
     FOAF:currentProject membr:Project_Weigelt ;
@@ -729,17 +773,9 @@ membr:Winckel a FOAF:Person ;
     FOAF:givenName "Elodie" ;
     FOAF:homepage <https://www.cxg.phil.fau.eu/faudir/dr-elodie-winckel/> .
 
-membr:Project_Alhabyan a rsrch:Project ;
-    rsrch:hasResearchQuestion membr:Project_Alhabyan_2611021636 ;
-    rsrch:projectName "Valency, preposition governing, and phrasal verbs in Arabic and Semitic"@en .
-
 membr:Project_Alhabyan_2611021636_F2611021636 a rsrch:Finding ;
     RDFS:label "Provisional: Form I (faʾala) verbs of the CaCaCa vocalic pattern, and some others in Form IV and Form VII, of the motion schema, denoting horizontal (or vertical) 'directed' motion, combine with the valency-increasing bound stem preposition [bi-] to denote a general notion of 'movement with' exhibited between the two participants in the event. The same construction expanded into the more semantically specific 'bring with' notion, whereby the first participant becomes more agentive, and the second assumes a more patient-like/passive character in the event. From this latter semantics developed more lexically specified combinations, whereby the V+P combinations exhibit further unitary and noncompositional meanings, unpredictable from the elements of the construction. These \"idiomatic constructions\" are conditioned by the meaning of the verbal element, but also by the semantic features of the prepositional complement." ;
     rsrch:basedOn cx:araCla_ComitativeConstruction .
-
-membr:Project_Badawi a rsrch:Project ;
-    rsrch:hasResearchQuestion membr:Project_Badawi_2611021640 ;
-    rsrch:projectName "Corpus-based measures of constructionhood"@en .
 
 membr:Project_Badawi_2611021640_F2611021640 a rsrch:Finding ;
     RDFS:label """1. The object slot of earn is strongly restricted lexically and semantically, while the subject slot is open. Against a whole-corpus baseline, the strongest object collexemes are living (G² = 3,130), money (1,799), wage, reputation, nickname, keep, respect and profit.\r\r
@@ -749,12 +785,6 @@ membr:Project_Badawi_2611021640_F2611021640 a rsrch:Finding ;
 Overall, the construction is  partially schematic: open in its subject, partially lexicalised in its object, with earn a living as its most strongly associated sub-pattern.\r\r
 """ ;
     rsrch:basedOn cx:engLME_EarnConstruction .
-
-membr:Project_Bayer a rsrch:Project ;
-    rsrch:hasResearchQuestion membr:Project_Bayer_2611042245,
-        membr:Project_Bayer_2611042301,
-        membr:Project_Bayer_2611042311 ;
-    rsrch:projectName "Differential argument marking in Arabic"@en .
 
 membr:Project_Bayer_2611042245_F2611042245 a rsrch:Finding ;
     RDFS:label "The prepositional dative construction is used for ditransitive verbs if the recipient is expressed by a full NP, while the theme is pronominal or if both arguments are pronominal. The ditransitive construction cannot be used in these cases. In other constellations the constructions alternate." ;
@@ -768,18 +798,9 @@ membr:Project_Bayer_2611042311_F2611042311 a rsrch:Finding ;
     RDFS:label "The dative construction alternates with the prepositional dative construction and the ditransitive construction if the recipient is nominal or pronominal and the theme is expressed by a full NP." ;
     rsrch:basedOn cx:arzCai_Dativeconstruction .
 
-membr:Project_BenitoFernandez a rsrch:Project ;
-    rsrch:hasResearchQuestion membr:Project_BenitoFernandez_2610301550 ;
-    rsrch:projectName "Spanish quotative constructions in oral narratives — an Interactional Construction Grammar approach"@en .
-
 membr:Project_BenitoFernandez_2610301550_F2610301550 a rsrch:Finding ;
     RDFS:label "" ;
     rsrch:basedOn cx:spa_Decirquotativeconstruction .
-
-membr:Project_Boos a rsrch:Project ;
-    rsrch:hasResearchQuestion membr:Project_Boos_2611051416,
-        membr:Project_Boos_2611051450 ;
-    rsrch:projectName "Entrenchment meets literacy: How the development of reading ability affects child and adult language processing"@en .
 
 membr:Project_Boos_2611051416_F2611051416 a rsrch:Finding ;
     RDFS:label "Research shows that subject relative clauses are typically more easily and faster processed than object relative clauses in right-branching languages like Spanish. Even in subject relatives where two NPs semantically compete for subject interpretation, speakers have no problem interpreting the syntactic structure of the clause. Conversely, interpretation of object relatives pose more problems to native speakers." ;
@@ -789,13 +810,6 @@ membr:Project_Boos_2611051450_F2611051450 a rsrch:Finding ;
     RDFS:label "Research shows that object relative clauses are typically more difficult to process than subject relative clauses in right-branching languages like Spanish. In spoken language, object relatives follow a fairly stereotypical pattern: the second NP (Element 5) typically realised as a pronoun and the head NP (Element 1), i.e. the object of the relative clause, is usually an inanimate object. These factors can facilitate object relative clause processing. Object relatives, however, remain difficult to interpret when the two noun phrases semantically compete for subject/object interpretation. " ;
     rsrch:basedOn cx:spa_Objectrelativeclause .
 
-<https://bdlweb.phil.uni-erlangen.de/RCxn/Abox/membr#Project_Dell'Erba> a rsrch:Project ;
-    rsrch:projectName "Pseudo-coordination with motion verbs in the Romance Languages: a CxG-Perspective"@en .
-
-membr:Project_FernandezSantos a rsrch:Project ;
-    rsrch:hasResearchQuestion membr:Project_FernandezSantos_241125 ;
-    rsrch:projectName "Artificial language learning as a window to the early entrenchment of constructions"@en .
-
 membr:Project_FernandezSantos_241125 a rsrch:Project ;
     rsrch:hasFindings membr:Project_FernandezSantos_241125_F250218 ;
     rsrch:projectName "The relative role of verb position and additional morphological markers in comprehension" .
@@ -803,15 +817,6 @@ membr:Project_FernandezSantos_241125 a rsrch:Project ;
 membr:Project_FernandezSantos_241125_F250218 a rsrch:Finding ;
     RDFS:label "The late disambiguation of verb-medial plain-variant (no a + article) object relative can lead to shallow processing. This in combination with high phonetic similarity with a canonical SR could lead to predictive processing overriding perceptual information (at the point of the last NP an object is expected so it’s more likely to hear \"al\" rather than \"el\"). In more general terms, expectations of canonical linguistic input in locally ambiguous structures can override acoustic perception." ;
     rsrch:basedOn cx:spaSpoPen_Potentiallyambiguousobjectrelativeclause .
-
-membr:Project_Fokashchuk a rsrch:Project ;
-    rsrch:projectName "Functions and cognitive semantics of prepositions in complex constructions"@en .
-
-membr:Project_Fuehrer a rsrch:Project ;
-    rsrch:hasFindings membr:Project_Fuehrer_F2512191334,
-        membr:Project_Fuehrer_F2512191344,
-        membr:Project_Fuehrer_F2512191440 ;
-    rsrch:projectName "German verbs with particles or prefixes in language change: Form, meaning, and syntax"@en .
 
 membr:Project_Fuehrer_F2512191334 a rsrch:Finding ;
     RDFS:label """Subject is mostly animate (~85%), and sometimes inanimate (~15%).\r\r
@@ -827,26 +832,14 @@ membr:Project_Fuehrer_F2512191440 a rsrch:Finding ;
     RDFS:label "directional information seemingly two times present, thus redundant" ;
     rsrch:basedOn cx:gmh12C_PräfixverbkonstruktionlokalistischeTätigkeit .
 
-membr:Project_Gromadsky a rsrch:Project ;
-    rsrch:hasResearchQuestion membr:Project_Gromadsky_2611031634 ;
-    rsrch:projectName "Constructions in communication"@en .
-
 membr:Project_Gromadsky_2611031634_F2611031634 a rsrch:Finding ;
     RDFS:label "To signal that a referent does not match the canonical meaning of a word, interlocutors tend to use that word as a modifier of the general noun thing (occasionally type), as in a monster thing or a styrofoam thing." ;
     rsrch:basedOn cx:engUkSpo_Xthingconstruction .
-
-membr:Project_Hutta a rsrch:Project ;
-    rsrch:hasResearchQuestion membr:Project_Hutta_2610271233 ;
-    rsrch:projectName "Project Hutta"@en .
 
 membr:Project_Hutta_2610271233_F2610271233 a rsrch:Finding ;
     RDFS:label """In dialects of German umlaut can be an obligatory element in a nominal plural construction, as well as an optional one. This means that depending on the specific regional variation, umlaut can serve as a singular element to form a nominal plural construction, it can be combined with a plural suffix to form a nominal plural construction, or the plural construction is only formed with a suffix. However,for 'Töchter' (dauchters) one element that forms plural is obligatory. \r\r
 Aside from the number of elements that form the construction, there are a number of allomorphemic variants of each element, which are specific to the dialect or regional variation of German. """ ;
     rsrch:basedOn cx:deu_Toechter .
-
-membr:Project_Iabdounane a rsrch:Project ;
-    rsrch:hasResearchQuestion membr:Project_Iabdounane_20260717 ;
-    rsrch:projectName "Multimodal constructional space"@en .
 
 membr:Project_Iabdounane_20260717 a rsrch:Project ;
     rsrch:hasFindings membr:Project_Iabdounane_F250218,
@@ -876,17 +869,9 @@ membr:Project_Iabdounane_Fthiscloseto a rsrch:Finding ;
     RDFS:label "This close to is an example of a multimodal construction in which the verbal form and the gesture are fixed and frequently co-occur. As such, it presents no significant challenges for modeling within Construction Grammar." ;
     rsrch:basedOn cx:eng_ThisclosetoVingconstruction .
 
-membr:Project_Immertreu a rsrch:Project ;
-    rsrch:hasFindings membr:Project_Immertreu_F2611031114 ;
-    rsrch:projectName "Multimodal cognitive maps for cross-domain constructional networks"@en .
-
 membr:Project_Immertreu_F2611031114 a rsrch:Finding ;
     RDFS:label "SR based cognitive maps differentiate unit from date constructions" ;
     rsrch:basedOn cx:engLME_UnitConstruction .
-
-membr:Project_Kashigin a rsrch:Project ;
-    rsrch:hasFindings membr:Project_Kashigin_F2611032248 ;
-    rsrch:projectName "Contrastive Construction Grammar: The interaction of argument-structure constructions and sentence-type constructions in english, Dutch and German"@en .
 
 membr:Project_Kashigin_F2611032248 a rsrch:Finding ;
     RDFS:label "" ;
@@ -922,13 +907,6 @@ membr:Project_Khanoub_2610191625_F2610191625 a rsrch:Finding ;
     RDFS:label "The construction shows a clear shift from predominantly lexical/literal uses towards more generalized quantification. While earlier historical uses often retain source meanings, later examples increasingly express well-established generalized quantity." ;
     rsrch:basedOn cx:eng_alotofPLUSNconstruction .
 
-membr:Project_Kissane a rsrch:Project ;
-    rsrch:projectName "Form and meaning as factors in the identification and learning of constructional slots – English phrasal verbs and verb-preposition combinations"@en .
-
-membr:Project_Kligge a rsrch:Project ;
-    rsrch:hasFindings membr:Project_Kligge_F2612141138 ;
-    rsrch:projectName "Representation and acquisition of agreement relations in a usage-based framework"@en .
-
 membr:Project_Kligge_F2612141138 a rsrch:Finding ;
     RDFS:label "PLACEHOLDER" ;
     rsrch:basedOn cx:deuPRE_NPagreementsingulardativemasculineANDneuter .
@@ -957,25 +935,13 @@ membr:Project_Legoute_241128_F250218 a rsrch:Finding ;
     RDFS:label "POU provokes a NP to become a beneficiary" ;
     rsrch:basedOn cx:hat_POUbeneficiaryconstruction .
 
-membr:Project_Makhanina a rsrch:Project ;
-    rsrch:hasFindings membr:Project_Makhanina_F2611020737 ;
-    rsrch:projectName "Representation and acquisition of idiomatic constructions in L1 and L2 learners"@en .
-
 membr:Project_Makhanina_F2611020737 a rsrch:Finding ;
     RDFS:label "As an ergative language, Chechen uses ergative constructions in transitive clauses. Ergative construction gets constrained by progressive construction, i.e. in progressive the language employs neutral construction even in transitive clauses (encodes both subject and object with the same case - absolutive)" ;
     rsrch:basedOn cx:che_Ergativeconstruction .
 
-membr:Project_Montevecchio a rsrch:Project ;
-    rsrch:hasResearchQuestion membr:Project_Montevecchio_2611041733 ;
-    rsrch:projectName "A constructional account of Prepositions and Prepositional Phrases in Early and Late Modern English"@en .
-
 membr:Project_Montevecchio_2611041733_F2611041733 a rsrch:Finding ;
     RDFS:label "Preposition phrases with metaphorical meanings using the preposition OVER in Legal % Administrative texts in Early Modern English tend to be mostly used with regards to the Restraint Image Schema." ;
     rsrch:basedOn cx:engEME_Figurativecontrolconstruction .
-
-membr:Project_Patel a rsrch:Project ;
-    rsrch:hasResearchQuestion membr:Project_Patel_241128 ;
-    rsrch:projectName "Corpus evidence for delineating constructions"@en .
 
 membr:Project_Patel_241128 a rsrch:Project ;
     rsrch:hasFindings membr:Project_Patel_241128_F2608271115 ;
@@ -984,11 +950,6 @@ membr:Project_Patel_241128 a rsrch:Project ;
 membr:Project_Patel_241128_F2608271115 a rsrch:Finding ;
     RDFS:label "[provisional] In addition to demonstrating the usefulness of the QuACC analysis tool, the case study has shown ways in which measures of productivity, t-SNE plots of slot filler embeddings, and different kinds of collexeme analysis can help identify which sub-patterns are likely construction candidates. In particular, it has demonstrated how quantitative analyses can determine which slot restrictions are relevant for delineating a candidate, at which level(s) of schematicity they can be posited, and how restrictions on different slots co-vary." ;
     rsrch:basedOn cx:comePLUSnoisemannerofmovementVing .
-
-membr:Project_Petrenko a rsrch:Project ;
-    rsrch:hasFindings membr:Project_Petrenko_F2603061532,
-        membr:Project_Petrenko_F2611031710 ;
-    rsrch:projectName "Comparing constructions cross-linguistically — Connecting constructicons"@en .
 
 membr:Project_Petrenko_F2603061532 a rsrch:Finding ;
     RDFS:label "Comparative concepts can partially be applied to CASA Constructicon." ;
@@ -1010,10 +971,6 @@ membr:Project_Petrenko_F2611031710 a rsrch:Finding ;
 membr:Project_Prela a rsrch:Project ;
     rsrch:projectName "Project Prela"@en .
 
-membr:Project_Ramezani a rsrch:Project ;
-    rsrch:hasFindings membr:Project_Ramezani_250214_F250218 ;
-    rsrch:projectName "Representation and processing of constructions in the brain"@en .
-
 membr:Project_Ramezani_250214_F250218 a rsrch:Finding ;
     RDFS:label "The construction samples used in the computational models and the human EEG study showed both similarities and differences. In both, the focus was on English Argument Structure Constructions (ASCs), examining how different construction types are represented and processed. The LSTM and BERT models captured constructional information from linguistic input, with representations emerging across different levels of abstraction. The human EEG study showed that these constructional patterns were also reflected in distinct neural activity during processing. Overall, the findings suggest that constructional representations emerge through learning in both artificial and biological systems, although they are observed through different measures." ;
     rsrch:basedOn cx:engLME_Argumentstructureconstruction,
@@ -1021,9 +978,6 @@ membr:Project_Ramezani_250214_F250218 a rsrch:Finding ;
         cx:engLME_Resultativeconstruction,
         cx:engLME_Transitiveconstruction,
         cx:eng_CauseMotionconstruction .
-
-membr:Project_Rastegar a rsrch:Project ;
-    rsrch:projectName "Representation and acquisition of idiomatic constructions in L1 and L2 learners"@en .
 
 membr:Project_Rohwedder a rsrch:Project ;
     rsrch:hasResearchQuestion membr:Project_Rohwedder_2611021659 ;
@@ -1049,29 +1003,13 @@ membr:Project_Senger_2610301632_F2610301632 a rsrch:Finding ;
     RDFS:label "(provisional) In American English, the frequency of some of the so-called “GenX so” constructions seem to be declining continuously (Stange 2023). The findings of the project are expected to show how the linguistic behaviour of an individual speaker develops over time in relation to this observed community-level change, and to provide more detailed insights into patterns of age-grading, lifespan change, and retrograde change in the linguistic individual." ;
     rsrch:basedOn cx:engUsSpo_XissoNP .
 
-membr:Project_Stampfer a rsrch:Project ;
-    rsrch:projectName "Semantically related argument structures in the history of English"@en .
-
-membr:Project_Trombetta a rsrch:Project ;
-    rsrch:hasFindings membr:Project_Trombetta_F250218 ;
-    rsrch:projectName "Constructions beyond the sentence: text-structuring in (esp.) sixteenth-century historiographical texts"@en .
-
 membr:Project_Trombetta_F250218 a rsrch:Finding ;
     RDFS:label "The text reveals various types of text-level constructions, i.e., constructions capable of structuring and organizing the text. These structures, while formally appearing as sentences or phrases, operate at the textual level." ;
     rsrch:basedOn cx:itaStoria_RelativeTopicShiftConstruction .
 
-membr:Project_Tzimas a rsrch:Project ;
-    rsrch:hasFindings membr:Project_Tzimas_F2611021411 ;
-    rsrch:projectName "Subject-inversion throughout Early Modern English: changing relations in individual and communal constructions"@en .
-
 membr:Project_Tzimas_F2611021411 a rsrch:Finding ;
     RDFS:label "The FVI construction follows an XVS word order where X is an Adverb Phrase, a Prepositional Phrase, an Adjective Phrase or a Noun Phrase. V can be any full verb, excluding be and have when they are in auxiliary form, and modal verbs such as must, can, should etc. S is any noun phrase in subject position. Findings so far indicate that this construction splits in two different sub-constructions, Locative and Temporal FVI, according to the semantics of X. These sub constructions have separate formal and pragmatic preferences and roles." ;
     rsrch:basedOn cx:engEME_TheFVIconstruction .
-
-membr:Project_Weigelt a rsrch:Project ;
-    rsrch:hasFindings membr:Project_Weigelt_F2610211337,
-        membr:Project_Weigelt_F2611111011 ;
-    rsrch:projectName "Project Weigelt"@en .
 
 membr:Project_Weigelt_F2610211337 a rsrch:Finding ;
     RDFS:label "Attaching {los} to a base verb marks ingressive aspect in Present Day German. {los} has marked ingressive aspect in base verbs since Early New High German. The construction further marks agentiveness, and requires an AGENS as argument role. The Argument Structure is monovalent/intransitive." ;
@@ -1127,6 +1065,11 @@ membr:Project_BenitoFernandez_2610301550 a rsrch:Project ;
     rsrch:hasFindings membr:Project_BenitoFernandez_2610301550_F2610301550 ;
     rsrch:projectName "Is stance encoded in the constructional representation of quotative constructions?" .
 
+membr:Project_Boos a rsrch:Project ;
+    rsrch:hasResearchQuestion membr:Project_Boos_2611051416,
+        membr:Project_Boos_2611051450 ;
+    rsrch:projectName "Entrenchment meets literacy: How the development of reading ability affects child and adult language processing"@en .
+
 membr:Project_Boos_2611051416 a rsrch:Project ;
     rsrch:hasFindings membr:Project_Boos_2611051416_F2611051416 ;
     rsrch:projectName "Which factors influence relative clause interpretation, especially object relative clause processing?" .
@@ -1135,13 +1078,25 @@ membr:Project_Boos_2611051450 a rsrch:Project ;
     rsrch:hasFindings membr:Project_Boos_2611051450_F2611051450 ;
     rsrch:projectName "Which factors influence relative clause interpretation, especially object relative clause processing?" .
 
+membr:Project_FernandezSantos a rsrch:Project ;
+    rsrch:hasResearchQuestion membr:Project_FernandezSantos_241125 ;
+    rsrch:projectName "Artificial language learning as a window to the early entrenchment of constructions"@en .
+
 membr:Project_Gromadsky_2611031634 a rsrch:Project ;
     rsrch:hasFindings membr:Project_Gromadsky_2611031634_F2611031634 ;
     rsrch:projectName "What strategies do speakers use to signal that a word is being used in a non-canonical sense?" .
 
+membr:Project_Hutta a rsrch:Project ;
+    rsrch:hasResearchQuestion membr:Project_Hutta_2610271233 ;
+    rsrch:projectName "Project Hutta"@en .
+
 membr:Project_Hutta_2610271233 a rsrch:Project ;
     rsrch:hasFindings membr:Project_Hutta_2610271233_F2610271233 ;
     rsrch:projectName "What role does umlaut play in forming plural constructions in dialects?" .
+
+membr:Project_Kashigin a rsrch:Project ;
+    rsrch:hasFindings membr:Project_Kashigin_F2611032248 ;
+    rsrch:projectName "Contrastive Construction Grammar: The interaction of argument-structure constructions and sentence-type constructions in english, Dutch and German"@en .
 
 membr:Project_Khanoub_2610141629 a rsrch:Project ;
     rsrch:hasFindings membr:Project_Khanoub_2610141629_F2610141629_A,
@@ -1152,9 +1107,18 @@ membr:Project_Khanoub_2610191625 a rsrch:Project ;
     rsrch:hasFindings membr:Project_Khanoub_2610191625_F2610191625 ;
     rsrch:projectName "How did the binominal quantifier (a) lot(s) of develop into a general quantifier, and how has its role within the English quantifier system changed over time?" .
 
+membr:Project_Montevecchio a rsrch:Project ;
+    rsrch:hasResearchQuestion membr:Project_Montevecchio_2611041733 ;
+    rsrch:projectName "A constructional account of Prepositions and Prepositional Phrases in Early and Late Modern English"@en .
+
 membr:Project_Montevecchio_2611041733 a rsrch:Project ;
     rsrch:hasFindings membr:Project_Montevecchio_2611041733_F2611041733 ;
     rsrch:projectName "What metaphorical uses has the preposition OVER developed?" .
+
+membr:Project_Petrenko a rsrch:Project ;
+    rsrch:hasFindings membr:Project_Petrenko_F2603061532,
+        membr:Project_Petrenko_F2611031710 ;
+    rsrch:projectName "Comparing constructions cross-linguistically — Connecting constructicons"@en .
 
 membr:Project_Rohwedder_2611021659 a rsrch:Project ;
     rsrch:hasFindings membr:Project_Rohwedder_2611021659_F2611021659 ;
@@ -1167,6 +1131,86 @@ membr:Project_Schmechel_2610160927 a rsrch:Project ;
 membr:Project_Senger_2610301632 a rsrch:Project ;
     rsrch:hasFindings membr:Project_Senger_2610301632_F2610301632 ;
     rsrch:projectName "How does the linguistic behaviour of an individual speaker develop over time and how do such individual trajectories relate to community-level patterns of variation and change?" .
+
+membr:Project_Tzimas a rsrch:Project ;
+    rsrch:hasFindings membr:Project_Tzimas_F2611021411 ;
+    rsrch:projectName "Subject-inversion throughout Early Modern English: changing relations in individual and communal constructions"@en .
+
+membr:Project_Weigelt a rsrch:Project ;
+    rsrch:hasFindings membr:Project_Weigelt_F2610211337,
+        membr:Project_Weigelt_F2611111011 ;
+    rsrch:projectName "Project Weigelt"@en .
+
+membr:Project_Alhabyan a rsrch:Project ;
+    rsrch:hasResearchQuestion membr:Project_Alhabyan_2611021636 ;
+    rsrch:projectName "Valency, preposition governing, and phrasal verbs in Arabic and Semitic"@en .
+
+membr:Project_Badawi a rsrch:Project ;
+    rsrch:hasResearchQuestion membr:Project_Badawi_2611021640 ;
+    rsrch:projectName "Corpus-based measures of constructionhood"@en .
+
+membr:Project_Bayer a rsrch:Project ;
+    rsrch:hasResearchQuestion membr:Project_Bayer_2611042245,
+        membr:Project_Bayer_2611042301,
+        membr:Project_Bayer_2611042311 ;
+    rsrch:projectName "Differential argument marking in Arabic"@en .
+
+membr:Project_BenitoFernandez a rsrch:Project ;
+    rsrch:hasResearchQuestion membr:Project_BenitoFernandez_2610301550 ;
+    rsrch:projectName "Spanish quotative constructions in oral narratives — an Interactional Construction Grammar approach"@en .
+
+<https://bdlweb.phil.uni-erlangen.de/RCxn/Abox/membr#Project_Dell'Erba> a rsrch:Project ;
+    rsrch:projectName "Pseudo-coordination with motion verbs in the Romance Languages: a CxG-Perspective"@en .
+
+membr:Project_Fokashchuk a rsrch:Project ;
+    rsrch:projectName "Functions and cognitive semantics of prepositions in complex constructions"@en .
+
+membr:Project_Fuehrer a rsrch:Project ;
+    rsrch:hasFindings membr:Project_Fuehrer_F2512191334,
+        membr:Project_Fuehrer_F2512191344,
+        membr:Project_Fuehrer_F2512191440 ;
+    rsrch:projectName "German verbs with particles or prefixes in language change: Form, meaning, and syntax"@en .
+
+membr:Project_Gromadsky a rsrch:Project ;
+    rsrch:hasResearchQuestion membr:Project_Gromadsky_2611031634 ;
+    rsrch:projectName "Constructions in communication"@en .
+
+membr:Project_Iabdounane a rsrch:Project ;
+    rsrch:hasResearchQuestion membr:Project_Iabdounane_20260717 ;
+    rsrch:projectName "Multimodal constructional space"@en .
+
+membr:Project_Immertreu a rsrch:Project ;
+    rsrch:hasFindings membr:Project_Immertreu_F2611031114 ;
+    rsrch:projectName "Multimodal cognitive maps for cross-domain constructional networks"@en .
+
+membr:Project_Kissane a rsrch:Project ;
+    rsrch:projectName "Form and meaning as factors in the identification and learning of constructional slots – English phrasal verbs and verb-preposition combinations"@en .
+
+membr:Project_Kligge a rsrch:Project ;
+    rsrch:hasFindings membr:Project_Kligge_F2612141138 ;
+    rsrch:projectName "Representation and acquisition of agreement relations in a usage-based framework"@en .
+
+membr:Project_Makhanina a rsrch:Project ;
+    rsrch:hasFindings membr:Project_Makhanina_F2611020737 ;
+    rsrch:projectName "Representation and acquisition of idiomatic constructions in L1 and L2 learners"@en .
+
+membr:Project_Patel a rsrch:Project ;
+    rsrch:hasResearchQuestion membr:Project_Patel_241128 ;
+    rsrch:projectName "Corpus evidence for delineating constructions"@en .
+
+membr:Project_Ramezani a rsrch:Project ;
+    rsrch:hasFindings membr:Project_Ramezani_250214_F250218 ;
+    rsrch:projectName "Representation and processing of constructions in the brain"@en .
+
+membr:Project_Rastegar a rsrch:Project ;
+    rsrch:projectName "Representation and acquisition of idiomatic constructions in L1 and L2 learners"@en .
+
+membr:Project_Stampfer a rsrch:Project ;
+    rsrch:projectName "Semantically related argument structures in the history of English"@en .
+
+membr:Project_Trombetta a rsrch:Project ;
+    rsrch:hasFindings membr:Project_Trombetta_F250218 ;
+    rsrch:projectName "Constructions beyond the sentence: text-structuring in (esp.) sixteenth-century historiographical texts"@en .
 
 membr:Project_Winckel_2601131454 a rsrch:Project ;
     rsrch:hasFindings membr:Project_Winckel_2601131454_F2601131454 ;

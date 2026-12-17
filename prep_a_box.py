@@ -111,6 +111,28 @@ def create_abox_from_submissions():
         g.add((user_uri, FOAF.currentProject, project_uri))
         g.add((project_uri, rsrch.projectName, Literal(project_name, lang="en")))
 
+    def add_supervisor(last_name_supervisor, last_name_supervisee):
+        # Find IRI of supervisor
+        last_name_supervisor_cleaned = last_name_supervisor.replace(" ", "")
+        last_name_supervisor_cleaned = last_name_supervisor_cleaned.replace("-", "")
+        last_name_supervisor_cleaned = last_name_supervisor_cleaned.replace("ß", "ss")
+        last_name_supervisor_cleaned = last_name_supervisor_cleaned.replace("á", "a")
+        last_name_supervisor_cleaned = last_name_supervisor_cleaned.replace("ą", "a")
+        last_name_supervisor_cleaned = last_name_supervisor_cleaned.replace("é", "e")
+        last_name_supervisor_cleaned = last_name_supervisor_cleaned.replace("ü", "ue")
+
+        # Find IRI of supervisee
+        last_name_supervisee_cleaned = last_name_supervisee.replace(" ", "")
+        last_name_supervisee_cleaned = last_name_supervisee_cleaned.replace("-", "")
+        last_name_supervisee_cleaned = last_name_supervisee_cleaned.replace("ß", "ss")
+        last_name_supervisee_cleaned = last_name_supervisee_cleaned.replace("á", "a")
+        last_name_supervisee_cleaned = last_name_supervisee_cleaned.replace("ą", "a")
+        last_name_supervisee_cleaned = last_name_supervisee_cleaned.replace("é", "e")
+        last_name_supervisee_cleaned = last_name_supervisee_cleaned.replace("ü", "ue")
+
+        # Add triplet
+        g.add((membr[last_name_supervisor_cleaned], rsrch.supervisor, membr[f'Project_{last_name_supervisee_cleaned}']))
+
     ################################
     # ADD RTG doctoral candidates to the graph
     #################################
@@ -267,36 +289,90 @@ def create_abox_from_submissions():
     add_member("Dąbrowska",
                "Ewa",
                "https://www.cxg.phil.fau.eu/faudir/prof-dr-ewa-dabrowska/")
+    add_supervisor("Dąbrowska","Gromadsky")
+    add_supervisor("Dąbrowska", "Benito Fernández")
+    add_supervisor("Dąbrowska", "Boos")
+    add_supervisor("Dąbrowska", "Ramezani")
+    add_supervisor("Dąbrowska", "Kligge")
+    add_supervisor("Dąbrowska", "Fernández Santos")
+
     add_member("Edzard",
                "Lutz",
                "https://www.cxg.phil.fau.eu/faudir/prof-dr-lutz-edzard/")
+    add_supervisor("Edzard", "Makhanina")
+    add_supervisor("Edzard", "Alhabyan")
+    add_supervisor("Edzard", "Rastegar")
+    add_supervisor("Edzard", "Bayer")
+
     add_member("Evert",
                "Stephanie",
                "https://www.cxg.phil.fau.eu/faudir/prof-dr-stephanie-evert/")
+    add_supervisor("Evert", "Badawi")
+    add_supervisor("Evert", "Patel")
+    add_supervisor("Evert", "Iabdounane")
+
     add_member("Fesenmeier",
                "Ludwig",
                "https://www.cxg.phil.fau.eu/faudir/prof-dr-ludwig-fesenmeier/")
+    add_supervisor("Fesenmeier", "Dell'Erba")
+    add_supervisor("Fesenmeier", "Führer")
+    add_supervisor("Fesenmeier", "Trombetta")
+
     add_member("Habermann",
                "Mechthild",
                "https://www.cxg.phil.fau.eu/faudir/prof-dr-mechthild-habermann/")
+    add_supervisor("Habermann", "Weigelt")
+    add_supervisor("Habermann", "Hutta")
+    add_supervisor("Habermann", "Führer")
+    add_supervisor("Habermann", "Fokashchuk")
+    add_supervisor("Habermann", "Trombetta")
+
     add_member("Herbst",
                "Thomas",
                "https://www.cxg.phil.fau.eu/faudir/prof-dr-thomas-herbst/")
+    add_supervisor("Herbst", "Kashigin")
+    add_supervisor("Herbst", "Alhabyan")
+    add_supervisor("Herbst", "Badawi")
+    add_supervisor("Herbst", "Patel")
+    add_supervisor("Herbst", "Kissane")
+    add_supervisor("Herbst", "Bayer")
+    add_supervisor("Herbst", "Stampfer")
+
     add_member("Jansen",
                "Silke",
                "https://www.cxg.phil.fau.eu/faudir/prof-dr-silke-jansen/")
+    add_supervisor("Jansen", "Benito Fernández")
+
     add_member("Krauß",
                "Patrick",
                "https://www.cxg.phil.fau.eu/faudir/pd-dr-habil-patrick-krauss/")
+    add_supervisor("Krauß", "Immertreu")
+    add_supervisor("Krauß", "Kissane")
+    add_supervisor("Krauß", "Ramezani")
+
     add_member("Piske",
                "Thorsten",
                "https://www.cxg.phil.fau.eu/faudir/prof-dr-thorsten-piske/")
+    add_supervisor("Piske", "Makhanina")
+    add_supervisor("Piske", "Dell'Erba")
+    add_supervisor("Piske", "Kligge")
+    add_supervisor("Piske", "Rastegar")
+
     add_member("Sommerer",
                "Lotte",
                "https://www.cxg.phil.fau.eu/faudir/prof-dr-lotte-sommerer/")
+    add_supervisor("Sommerer", "Tzimas")
+    add_supervisor("Sommerer", "Montevecchio")
+    add_supervisor("Sommerer", "Stampfer")
+
     add_member("Uhrig",
                "Peter",
                "https://www.cxg.phil.fau.eu/faudir/prof-dr-peter-uhrig/")
+    add_supervisor("Uhrig", "Gromadsky")
+    add_supervisor("Uhrig", "Petrenko")
+    add_supervisor("Uhrig", "Immertreu")
+    add_supervisor("Uhrig", "Iabdounane")
+    add_supervisor("Uhrig", "Fokashchuk")
 
     ####################################################
     # Make useful inferences (e.g., for mirror links)
