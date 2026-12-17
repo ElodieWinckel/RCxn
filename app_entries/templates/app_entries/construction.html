@@ -480,19 +480,25 @@ container.appendChild(table);
     {% endif %}
 
 
-    <h2>Research</h2>
-    <table border="1">
+<h2>Research</h2>
+<table class="research-table">
+    <tr>
+        <th>Research Question</th>
+        <th>Findings</th>
+    </tr>
+    {% for rq, findings in research|groupby('RQ') %}
         <tr>
-            <th>Research Question</th>
-            <th>Finding</th>
+            <td>{{ rq }}</td>
+            <td>
+                {% for finding in findings %}
+                    <div class="finding">
+                        {{ finding.Findings }}
+                    </div>
+                {% endfor %}
+            </td>
         </tr>
-        {% for triple in research %}
-            <tr>
-                <td>{{ triple.RQ }}</td>
-                <td>{{ triple.Findings }}</td>
-            </tr>
-        {% endfor %}
-    </table>
+    {% endfor %}
+</table>
 
     {% if research_data %}
     <h3>Evidence</h3>
