@@ -312,6 +312,9 @@ def list_view():
 ########################################################
 ### CREATE A LIST OF CONSTRUCTIONS FOR ONE PROJECT ONLY
 ########################################################
+# We look for each research question of contributor, then the findings associated and what construction it is based on.
+# This filters out "dummy" constructions.
+# The alternative (looking for constructions that have the contributor as annotator) would also list the dummy entries.
 # TODO: for the moment, that's for project 10 (Elizaveta), best would be to filter by project on demand
 
 @app_entries_blueprint.route("/project/Petrenko")
@@ -319,38 +322,24 @@ def project_list_view():
     constructions = []
 
     # SPARQL queries to get the title for each construction
-    query_nongesture = """
+    query = """
     PREFIX rcxn: <https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/rcxn#>
     PREFIX lg: <https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/lg#>
     SELECT ?construction ?title ?language
     WHERE {
-        ?construction a rcxn:Construction .
+        membr:Petrenko FOAF:currentProject ?project .
+        ?project rsrch:hasFindings ?finding .
+        ?finding rsrch:basedOn ?construction .
         ?construction rcxn:hasTitle ?title .
         ?construction lg:partOfLanguage ?language .
-        ?construction rcxn:hasMetadata ?meta .
-        ?meta rcxn:annotator membr:Petrenko .
     }
     """
 
-    query_gesture = """
-        PREFIX rcxn: <https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/rcxn#>
-        PREFIX lg: <https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/lg#>
-        SELECT ?construction ?title ?language
-        WHERE {
-            ?construction a gest:GestureConstruction .
-            ?construction rcxn:hasTitle ?title .
-            ?construction lg:partOfLanguage ?language .
-            ?construction rcxn:hasMetadata ?meta .
-            ?meta rcxn:annotator membr:Petrenko .
-        }
-        """
-
     # Execute the SPARQL queries
-    results_nongesture = g.query(query_nongesture)
-    results_gesture = g.query(query_gesture)
+    results = g.query(query)
 
     # Prepare list of constructions to pass to html
-    for row in results_nongesture:
+    for row in results:
         construction_uri = str(row.construction)
         title = str(row.title)
         variety_uri = row.language
@@ -365,22 +354,6 @@ def project_list_view():
             'variety': variety,
             'macrolanguage': macrolanguage_label,
             'type': "nongesture"
-        })
-    for row in results_gesture:
-        construction_uri = str(row.construction)
-        title = str(row.title)
-        variety_uri = row.language
-        variety = str(next(ont.objects(subject=variety_uri, predicate=RDFS.label), ""))
-        macrolanguage_uri = get_macrolanguage(variety_uri, ont, lg.isVarietyOf)
-        macrolanguage_label = str(next(ont.objects(subject=macrolanguage_uri, predicate=RDFS.label), ""))
-
-        # Append construction details as dictionary
-        constructions.append({
-            'uri': construction_uri,
-            'title': title,
-            'variety': variety,
-            'macrolanguage': macrolanguage_label,
-            'type': "gesture"
         })
 
     # Sorting in alphabetical order

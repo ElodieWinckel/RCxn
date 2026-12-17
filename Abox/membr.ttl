@@ -742,11 +742,11 @@ membr:Project_Badawi a rsrch:Project ;
     rsrch:projectName "Corpus-based measures of constructionhood"@en .
 
 membr:Project_Badawi_2611021640_F2611021640 a rsrch:Finding ;
-    RDFS:label """1. The object slot of earn is strongly restricted lexically and semantically, while the subject slot is open. Against a whole-corpus baseline, the strongest object collexemes are living (G² = 3,130), money (1,799), wage, reputation, nickname, keep, respect and profit.\r
-2. Semantically, money objects occur 8.3 times more often with earn than with verbs in general (10.7 times at the level of the money-and-business field).\r
-3. Semantically, money objects occur 8.3 times more often with earn than with verbs in general (10.7 times at the level of the money-and-business field).\r
-4. The money reading is preferred with I (G² = 43.9; where G² is the log-likelihood), you (G² = 19.3) and she (G² = 10.1), not with he, they, we or it.\r
-Overall, the construction is  partially schematic: open in its subject, partially lexicalised in its object, with earn a living as its most strongly associated sub-pattern.\r
+    RDFS:label """1. The object slot of earn is strongly restricted lexically and semantically, while the subject slot is open. Against a whole-corpus baseline, the strongest object collexemes are living (G² = 3,130), money (1,799), wage, reputation, nickname, keep, respect and profit.\r\r
+2. Semantically, money objects occur 8.3 times more often with earn than with verbs in general (10.7 times at the level of the money-and-business field).\r\r
+3. Semantically, money objects occur 8.3 times more often with earn than with verbs in general (10.7 times at the level of the money-and-business field).\r\r
+4. The money reading is preferred with I (G² = 43.9; where G² is the log-likelihood), you (G² = 19.3) and she (G² = 10.1), not with he, they, we or it.\r\r
+Overall, the construction is  partially schematic: open in its subject, partially lexicalised in its object, with earn a living as its most strongly associated sub-pattern.\r\r
 """ ;
     rsrch:basedOn cx:engLME_EarnConstruction .
 
@@ -840,7 +840,7 @@ membr:Project_Hutta a rsrch:Project ;
     rsrch:projectName "Project Hutta"@en .
 
 membr:Project_Hutta_2610271233_F2610271233 a rsrch:Finding ;
-    RDFS:label """In dialects of German umlaut can be an obligatory element in a nominal plural construction, as well as an optional one. This means that depending on the specific regional variation, umlaut can serve as a singular element to form a nominal plural construction, it can be combined with a plural suffix to form a nominal plural construction, or the plural construction is only formed with a suffix. However,for 'Töchter' (dauchters) one element that forms plural is obligatory. \r
+    RDFS:label """In dialects of German umlaut can be an obligatory element in a nominal plural construction, as well as an optional one. This means that depending on the specific regional variation, umlaut can serve as a singular element to form a nominal plural construction, it can be combined with a plural suffix to form a nominal plural construction, or the plural construction is only formed with a suffix. However,for 'Töchter' (dauchters) one element that forms plural is obligatory. \r\r
 Aside from the number of elements that form the construction, there are a number of allomorphemic variants of each element, which are specific to the dialect or regional variation of German. """ ;
     rsrch:basedOn cx:deu_Toechter .
 
