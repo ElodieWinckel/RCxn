@@ -24602,7 +24602,7 @@ cx:spa_Subjectrelativeclause a rcxn:Construction ;
     rcxn:hasSlots cx:spa_Subjectrelativeclause_slots ;
     rcxn:hasTitle "Subject relative clause" .
 
-cx:Ramezani_20261214_629470 a evid:LLMStudy ;
+cx:Ramezani_20261214_629470 a evid:RNNStudy ;
     evid:publishedIn references:08c9d8b7-af8413-45e16f-746e5f49b3f9-2 ;
     evid:relevantFor cx:engLME_Argumentstructureconstruction,
         cx:engLME_Ditransitiveconstruction,
@@ -24610,7 +24610,7 @@ cx:Ramezani_20261214_629470 a evid:LLMStudy ;
         cx:engLME_Transitiveconstruction,
         cx:eng_CauseMotionconstruction .
 
-cx:Ramezani_20261214_629471 a evid:LLMStudy ;
+cx:Ramezani_20261214_629471 a evid:RNNStudy ;
     evid:publishedIn references:08c9d8b7-af8413-45e16f-746e5f49b3f9-3 ;
     evid:relevantFor cx:engLME_Argumentstructureconstruction,
         cx:engLME_Ditransitiveconstruction,

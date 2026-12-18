@@ -1,7 +1,7 @@
 from flask import Blueprint, render_template
 from rdflib import Graph, URIRef
 from datetime import date
-from graph_loader import (g, cx, membr)
+from graph_loader import (g, cx, membr, lg, rcxn, RDF)
 
 # Create the blueprint for the main app
 main_blueprint = Blueprint('main', __name__, template_folder='../templates')
@@ -64,29 +64,29 @@ def stats():
     prop_result = ont.query(properties_query)
     num_properties = prop_result.bindings[0]['count'].value
 
-    # Count triplets for cx.ttl
+    # --- Count triplets for cx.ttl ---
     counter_cx = 0
     for s, p, o in g:
         if isinstance(s, URIRef) and str(s).startswith(cx):
             counter_cx = counter_cx + 1
 
-    # Count triplets for membr.ttl
+    # --- Count triplets for membr.ttl ---
     counter_membr = 0
     for s, p, o in g:
         # Check if the subject starts with the desired prefix
         if isinstance(s, URIRef) and str(s).startswith(membr):
             counter_membr = counter_membr + 1
 
-    # Count triplets in reference.ttl
+    # --- Count triplets in reference.ttl ---
     counter_references = 0
     for subject, reference in g.subject_objects(cx.hasLiterature):
         for p, o in g.predicate_objects(reference):
             counter_references = counter_references + 1
 
-    # Count total of triplets
+    # --- Count total of triplets ---
     counter = counter_cx + counter_membr + counter_references
 
-    # Count the non-gesture constructions
+    # --- Count the non-gesture constructions ---
     query_nongesture = """
         PREFIX rcxn: <https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/rcxn#>
         SELECT DISTINCT ?construction
@@ -109,7 +109,7 @@ def stats():
 
     num_constructions = num_nongesture + num_gesture
 
-    # Count the contributors
+    # --- Count the contributors ---
     query_contributors = """
             PREFIX rcxn: <https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/rcxn#>
             SELECT DISTINCT ?contributor
@@ -121,6 +121,20 @@ def stats():
             """
     results_contributors = g.query(query_contributors)
     num_contributors = len(results_contributors)
+
+    # --- Count the macrolanguages ---
+    macro_list = []
+    for construction in g.subjects(predicate=RDF.type, object=rcxn.Construction):
+        for lang in g.objects(subject=construction, predicate=lg.partOfLanguage):
+            if lang in ont.subjects(predicate=RDF.type, object=lg.macrolanguage):
+                macro_list.append(lang)
+            else:
+                lang2 = ont.value(subject=lang, predicate=lg.isVarietyOf)
+                if lang2 in ont.subjects(predicate=RDF.type, object=lg.macrolanguage):
+                    macro_list.append(lang2)
+
+    counter_macrolg = len(set(macro_list))
+    print(counter_macrolg)
 
     # Date of call
     last_updated = date.today().strftime("%dth of %B %Y")
@@ -136,4 +150,5 @@ def stats():
                            num_nongesture=num_nongesture,
                            num_gesture=num_gesture,
                            num_contributors=num_contributors,
-                           last_updated=last_updated)
+                           last_updated=last_updated,
+                           counter_macrolg=counter_macrolg)
