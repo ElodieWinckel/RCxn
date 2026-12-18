@@ -1,7 +1,7 @@
 from flask import Blueprint, render_template
 from rdflib import Graph, URIRef
 from datetime import date
-from graph_loader import (g, cx, membr, lg, rcxn, RDF)
+from graph_loader import (g, cx, membr, lg, rcxn, RDF, references)
 
 # Create the blueprint for the main app
 main_blueprint = Blueprint('main', __name__, template_folder='../templates')
@@ -79,9 +79,10 @@ def stats():
 
     # --- Count triplets in reference.ttl ---
     counter_references = 0
-    for subject, reference in g.subject_objects(cx.hasLiterature):
-        for p, o in g.predicate_objects(reference):
-            counter_references = counter_references + 1
+    for s, p, o in g:
+        # Check if the subject starts with the desired prefix
+        if isinstance(s, URIRef) and str(s).startswith(references):
+            counter_references = counter_membr + 1
 
     # --- Count total of triplets ---
     counter = counter_cx + counter_membr + counter_references
