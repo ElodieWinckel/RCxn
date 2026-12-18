@@ -175,6 +175,14 @@
         <rdfs:label xml:lang="en">LLM study</rdfs:label>
     </owl:Class>
 
+    <!-- https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/evid#RNNStudy -->
+
+    <owl:Class rdf:about="https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/evid#RNNStudy">
+        <rdfs:subClassOf rdf:resource="https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/evid#Study"/>
+        <rdfs:comment xml:lang="en">An empirical study in linguistics that uses computational language models, specifically deep recurrent neural networks (RNNs), to investigate language generation in computational systems.</rdfs:comment>
+        <rdfs:label xml:lang="en">Computational language model study</rdfs:label>
+    </owl:Class>
+
 
     <!-- https://bdlweb.phil.uni-erlangen.de/RCxn/ontologies/evid#Study -->
 

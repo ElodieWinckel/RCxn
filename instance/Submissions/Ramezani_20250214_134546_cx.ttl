@@ -126,11 +126,11 @@ membr:Project_Ramezani_250214_F250218 a rsrch:Finding ;
 
 # RESEARCH DATA
 
-cx:Ramezani_20261214_629470 a evid:LLMStudy ;
+cx:Ramezani_20261214_629470 a evid:RNNStudy ;
     evid:relevantFor cx:engLME_Argumentstructureconstruction , cx:eng_CauseMotionconstruction , cx:engLME_Ditransitiveconstruction , cx:engLME_Resultativeconstruction , cx:engLME_Transitiveconstruction ;
     evid:publishedIn references:08c9d8b7-af8413-45e16f-746e5f49b3f9-2 .
 
-cx:Ramezani_20261214_629471 a evid:LLMStudy ;
+cx:Ramezani_20261214_629471 a evid:RNNStudy ;
     evid:relevantFor cx:engLME_Argumentstructureconstruction , cx:eng_CauseMotionconstruction , cx:engLME_Ditransitiveconstruction , cx:engLME_Resultativeconstruction , cx:engLME_Transitiveconstruction ;
     evid:publishedIn references:08c9d8b7-af8413-45e16f-746e5f49b3f9-3 .
 

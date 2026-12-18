@@ -481,6 +481,12 @@ Example code snippet:
 | definition | An empirical study in linguistics that uses controlled, systematic tasks to investigate linguistic behavior in human participants. |
 | subclass of | evid\#Study |
 
+| Class evid\#RNNStudy |  |
+| :---- | :---- |
+| label | Computational language model study |
+| definition | An empirical study in linguistics that uses computational language models, specifically deep recurrent neural networks (RNNs), to investigate language generation in computational systems. |
+| subclass of | evid\#Study |
+
 | Class evid\#EEGStudy |  |
 | :---- | :---- |
 | label | EEG study |
